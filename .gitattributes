@@ -1,0 +1,18 @@
+# Окончания строк одинаковы на всех системах.
+# Причина: в метаданные контракта Solidity входит хеш исходного файла.
+# Если Windows заменит LF на CRLF, хеш изменится, и проверка исходного кода
+# развёрнутого контракта даст неполное совпадение (требование НФ4).
+* text=auto eol=lf
+
+*.sol  text eol=lf
+*.rs   text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.sh   text eol=lf
+
+*.png binary
+*.jpg binary
+*.pdf binary
