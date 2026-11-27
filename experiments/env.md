@@ -28,3 +28,22 @@ apt-get update && apt-get install -y build-essential pkg-config libssl-dev libud
 
 - `OpenZeppelin/openzeppelin-contracts`: тег `v5.7.0` (коммит `cab19933`), субмодуль `evm/lib/openzeppelin-contracts`
 - `foundry-rs/forge-std`: тег `v1.17.0` (коммит `f3dae6e`), субмодуль `evm/lib/forge-std`
+
+## Инструменты этапа 2 (Solana / Anchor)
+
+| Инструмент | Версия | Команда установки | Примечание |
+| --- | --- | --- | --- |
+| Solana CLI (Agave) | `solana-cli 4.1.2 (src:182084b8; feat:c763ae0a, client:Agave)` | `curl -sSfL https://release.anza.xyz/v4.1.2/install \| sh` | Установлен в `~/.local/share/solana/install/active_release/bin` |
+| Anchor CLI | `anchor-cli 1.2.2` | `curl -sSfL https://github.com/otter-sec/anchor/releases/download/v1.2.2/anchor-1.2.2-x86_64-unknown-linux-gnu -o ~/.local/bin/anchor && chmod +x ~/.local/bin/anchor` | Репозиторий `otter-sec/anchor`, бинарная сборка |
+| Surfpool | `surfpool 1.8.0` | `curl -sSfL https://run.surfpool.run/ \| bash` | Установлен в `~/.local/bin/surfpool` (установщик поставил актуальный релиз 1.8.0) |
+| Docker и Docker Compose | `Docker 29.1.3`, `Docker Compose 2.40.3` | `apt-get install -y docker.io docker-compose-v2` | Требуется для запуска Radar |
+| Radar | коммит `3439053d8da6339606ec6aee604cf2e1855e43e0` | `curl -sSfL https://raw.githubusercontent.com/auditware/radar/3439053d8da6/install-radar.sh \| bash && git -C ~/.radar checkout 3439053d8da6339606ec6aee604cf2e1855e43e0` | Образ от 2026-09-07, 45 шаблонов |
+| mewt | `mewt 4.0.0` | `curl -sSfL https://github.com/trailofbits/mewt/releases/download/v4.0.0/mewt-x86_64-unknown-linux-gnu.tar.xz` -> `~/.local/bin/mewt` | Репозиторий `trailofbits/mewt` |
+| Trident | `trident-cli 0.12.0` | `cargo install trident-cli --version 0.12.0 --locked` | Установился, но `trident fuzz run` падает с `BadWorkspace` на Anchor 1.2.2 |
+
+## Закреплённые зависимости каркаса `solana/` (этап 2)
+
+- `anchor-lang`: `1.2.2` (фича `event-cpi`)
+- `litesvm`: `0.15.0`
+- `proptest`: `1.12.0`
+- `solana-message`: `4`, `solana-transaction`: `4`, `solana-signer`: `3`, `solana-keypair`: `3`, `wincode`: `0.5`, `bs58`: `0.5`

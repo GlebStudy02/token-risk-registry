@@ -1,0 +1,8 @@
+ Target: /root/trr-tooling-check/solana/programs/probe/src/lib.rs (rust)
+   Uncaught  | [CR 10] Line 12: 'let counter = &mut ctx.accounts.counter;' -> '/* let counter = &mut ctx.accounts.counter; */'
+   Uncaught  | [CR 12] Line 14: 'counter.value = 0;' -> '/* counter.value = 0; */'
+ High severity caught: 0.0% (0 / 0)
+ Medium severity caught: 0.0% (0 / 2)
+ Low severity caught: 0.0% (0 / 0)
+ Total caught: 0.0% (0 / 2)
+ 

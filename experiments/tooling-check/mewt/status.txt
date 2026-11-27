@@ -1,0 +1,16 @@
+ Campaign Status Report
+ 
+ Per-Target Breakdown:
+ =====================
+ 
+ Target: /root/trr-tooling-check/solana/programs/probe/src/lib.rs
+   Mutants: 16 total, 16 tested, 0 untested
+   Outcomes: 14 caught, 2 uncaught, 0 timeout, 0 skipped
+   Catch rates: High: 100.0%, Medium: 75.0%, Low: N/A
+ 
+ Campaign-Wide Summary:
+ ======================
+ Targets: 1
+ Mutants: 16 total, 16 tested (100.0% complete), 0 untested
+ Outcomes: 14 caught, 2 uncaught, 0 timeout, 0 skipped
+ Catch rates by severity: High: 100.0%, Medium: 75.0%, Low: N/A

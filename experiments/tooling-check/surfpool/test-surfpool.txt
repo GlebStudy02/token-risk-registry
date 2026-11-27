@@ -1,0 +1,12 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.24s
+     Running tests/test_surfpool.rs (target/debug/deps/test_surfpool-5500ba104de01e8a)
+
+running 1 test
+init_sig=4SB9uSRDGW8sYTFyueBqpxJJt3qBfENcc6hVYnawFReYy5497CNhN2oXCTtXm8HjXLf8UcSXLLiCSQecxCB2aWdD
+increment_sig=4yPsUUWks5HCy3juDKR7fPU2xXKyxz19G5sGjLANy7mmMaDdXM7gYqnNRTsccm4NntuuVmFxqHyamcNYV16ULgbK
+getAccountInfo OK: authority=EUiwyygcgLrbDtckK618NGcUsEKhvKcJmXLMW3Lbtmhi value=1 bump=255
+emit_cpi! verified in getTransaction innerInstructions: CounterIncremented { authority: EUiwyygcgLrbDtckK618NGcUsEKhvKcJmXLMW3Lbtmhi, value: 1 }
+test test_surfpool_end_to_end ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.56s
+

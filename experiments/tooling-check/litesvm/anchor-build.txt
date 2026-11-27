@@ -1,0 +1,6 @@
+    Finished `release` profile [optimized] target(s) in 0.35s
+   Compiling probe v0.1.0 (/root/trr-tooling-check/solana/programs/probe)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.18s
+     Running unittests src/lib.rs (/root/trr-tooling-check/solana/target/debug/deps/probe-6e3428cb955c974c)
+     Running tests/test_probe.rs (/root/trr-tooling-check/solana/target/debug/deps/test_probe-d4ed3e16c4dacaee)
+     Running tests/test_proptest.rs (/root/trr-tooling-check/solana/target/debug/deps/test_proptest-fbeea10bff9492fe)

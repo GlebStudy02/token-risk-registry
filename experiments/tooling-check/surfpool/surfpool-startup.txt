@@ -1,0 +1,5 @@
+Nov 27 11:12:15.614 [32mINFO[0m Binding studio server to 127.0.0.1:18488
+Nov 27 11:12:15.715 [32mINFO[0m Datasource connection successful. Epoch 1098 / Slot index 192910 / Slot 474528910.
+Nov 27 11:12:15.715 [32mINFO[0m Account FBNFCxDyHM4WJthNy9EuZVGZ5Y4Yjxo1FgrUJEzDCDvR updated.
+Nov 27 11:12:15.715 [32mINFO[0m Genesis airdrop successful FBNFCxDyHM4WJthNy9EuZVGZ5Y4Yjxo1FgrUJEzDCDvR: 10000000000000
+Nov 27 11:12:22.492 [32mINFO[0m Account EUiwyygcgLrbDtckK618NGcUsEKhvKcJmXLMW3Lbtmhi updated.

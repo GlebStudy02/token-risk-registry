@@ -1,0 +1,12 @@
+--- /tmp/probe_lib_clean.rs	2026-11-27 11:07:03.045697321 +0000
++++ solana/programs/probe/src/lib.rs	2026-11-27 11:07:03.123698503 +0000
+@@ -48,7 +48,8 @@
+ #[event_cpi]
+ #[derive(Accounts)]
+ pub struct Increment<'info> {
+-    pub authority: Signer<'info>,
++    /// CHECK: intentional missing signer test for Radar
++    pub authority: UncheckedAccount<'info>,
+     #[account(
+         mut,
+         seeds = [COUNTER_SEED, authority.key().as_ref()],

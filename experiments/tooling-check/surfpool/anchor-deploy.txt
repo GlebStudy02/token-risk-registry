@@ -1,0 +1,8 @@
+Warning: 'anchor deploy' is deprecated. Use 'anchor program deploy' instead.
+Deploying cluster: http://127.0.0.1:8899
+Upgrade authority: /root/.config/solana/id.json
+Deploying program "probe"...
+Program path: /root/trr-tooling-check/solana/target/deploy/probe.so...
+Program ID: 5AiQYgdeL5bqBtKzsxoLLYD5CHR4n7mEhrq9PtgVrccw
+Skipping IDL deployment on localnet
+Deploy success
