@@ -5,9 +5,9 @@
   "registryChainId": "31337",
   "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
   "implementation": null,
-  "deployTx": "0x4738dde115e54433438398c602130681f357c42f940ba30f5a5351bf14908ef1",
+  "deployTx": "0x5abe13fdb1bfd6b6299aca5d3ee1575843747f91f075c60a06bc084074a07107",
   "deployBlock": "1",
-  "deployBlockHash": "0xd8c3938e5121eea35addf973448ce14e3f8767a94b88a910d65b27729a2e95b3",
+  "deployBlockHash": "0xefbecacbcfadfe95ce5d248c41954899d76ea6de95fe0423b4ee5d504ece4375",
   "abiSha256": "ffd2cb0d505791b4501f3b3f86c2df08ca4eb8ddd4190d3da48b36bdf5fb6c1c",
   "contractVersion": "registry-v1.0.0"
 }

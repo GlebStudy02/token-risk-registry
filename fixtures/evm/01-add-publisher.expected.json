@@ -1,0 +1,18 @@
+{
+  "case": "01-add-publisher",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0x52c0ef67c7a6870985a4b112747ef5aefc3b54e173f034b0dd1bc5f44f2121ce",
+  "blockNumber": "2",
+  "blockHash": "0x4609099dd477913d1873ecf605369b7ace916e0d63f0763e6a6c1da73b778661",
+  "accept": true,
+  "rejectReason": null,
+  "expectedEvents": [
+    {
+      "name": "PublisherAdded",
+      "args": {
+        "publisher": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      }
+    }
+  ]
+}

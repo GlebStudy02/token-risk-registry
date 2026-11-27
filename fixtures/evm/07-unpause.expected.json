@@ -1,0 +1,18 @@
+{
+  "case": "07-unpause",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0xa6ed66d90292daa703e8e8bb79785728599c01f34cb0f2968d029e7991ab5c3f",
+  "blockNumber": "8",
+  "blockHash": "0xa03d70db06d2713030e1982e7dec9a6f96806b9efcfcf6827a45a34cf9b5f4bf",
+  "accept": true,
+  "rejectReason": null,
+  "expectedEvents": [
+    {
+      "name": "Unpaused",
+      "args": {
+        "account": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+      }
+    }
+  ]
+}

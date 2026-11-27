@@ -1,0 +1,11 @@
+{
+  "case": "11-reject-wrong-emitter",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0xb645dfeec09921ab73855ecc9b4f38dba8844c91f377cbd50c63b006e47dc21b",
+  "blockNumber": "13",
+  "blockHash": "0xd52a2d161ff61640551fc038a7e06908073b0722ccaae7e0e624b9e7dd43d64b",
+  "accept": false,
+  "rejectReason": "wrong_emitter",
+  "expectedEvents": []
+}

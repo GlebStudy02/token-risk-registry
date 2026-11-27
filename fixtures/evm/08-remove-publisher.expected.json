@@ -1,0 +1,18 @@
+{
+  "case": "08-remove-publisher",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0xd256583e40f24a989911b014a32a125557f5160a9c67f616ef63c4cd6dec619b",
+  "blockNumber": "9",
+  "blockHash": "0x51fc541802c12d7eb132e27bf733f36ab3822683bd6b45f09ca7cbc99aaad82c",
+  "accept": true,
+  "rejectReason": null,
+  "expectedEvents": [
+    {
+      "name": "PublisherRemoved",
+      "args": {
+        "publisher": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      }
+    }
+  ]
+}
