@@ -1,0 +1,141 @@
+{
+  "utc": "2026-11-27T12:57:59Z",
+  "runs_per_suite": 3,
+  "suites": {
+    "forge_unit": {
+      "cwd": "evm",
+      "cmd": "forge test --match-path test/AssessmentRegistry.t.sol",
+      "runs_sec": [
+        1.091,
+        0.187,
+        0.194
+      ],
+      "median_sec": 0.194,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "forge_gas": {
+      "cwd": "evm",
+      "cmd": "forge test --match-path test/AssessmentRegistry.gas.t.sol",
+      "runs_sec": [
+        0.459,
+        0.418,
+        0.559
+      ],
+      "median_sec": 0.459,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "forge_invariant": {
+      "cwd": "evm",
+      "cmd": "forge test --match-path test/AssessmentRegistry.invariant.t.sol",
+      "runs_sec": [
+        14.486,
+        13.307,
+        13.468
+      ],
+      "median_sec": 13.468,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "forge_incident": {
+      "cwd": "evm",
+      "cmd": "forge test --match-path test/AssessmentRegistry.incident.t.sol",
+      "runs_sec": [
+        0.219,
+        0.224,
+        0.247
+      ],
+      "median_sec": 0.224,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "cargo_unit": {
+      "cwd": "solana",
+      "cmd": "cargo test --test test_unit_ops --test test_unit_security --test test_incident",
+      "runs_sec": [
+        27.717,
+        28.121,
+        28.853
+      ],
+      "median_sec": 28.121,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "cargo_proptest": {
+      "cwd": "solana",
+      "cmd": "cargo test --test test_proptest",
+      "runs_sec": [
+        128.366,
+        127.354,
+        129.14
+      ],
+      "median_sec": 128.366,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "slither": {
+      "cwd": "evm",
+      "cmd": "slither .",
+      "runs_sec": [
+        1.387,
+        1.157,
+        1.097
+      ],
+      "median_sec": 1.157,
+      "exit_codes": [
+        255,
+        255,
+        255
+      ]
+    },
+    "radar": {
+      "cwd": "solana",
+      "cmd": "radar -p .",
+      "runs_sec": [
+        59.917,
+        59.416,
+        59.181
+      ],
+      "median_sec": 59.416,
+      "exit_codes": [
+        1,
+        1,
+        1
+      ]
+    },
+    "clippy_recheck": {
+      "cwd": "solana",
+      "cmd": "bash -lc touch programs/assessment_registry/src/lib.rs && cargo clippy --all-targets",
+      "runs_sec": [
+        39.673,
+        1.588,
+        1.64
+      ],
+      "median_sec": 1.64,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

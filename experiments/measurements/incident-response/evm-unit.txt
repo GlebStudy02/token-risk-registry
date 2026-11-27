@@ -1,0 +1,9 @@
+Compiling 1 files with Solc 0.8.39
+Solc 0.8.39 finished in 1.31s
+Compiler run successful!
+
+Ran 1 test for test/AssessmentRegistry.incident.t.sol:AssessmentRegistryIncidentTest
+[PASS] test_Incident_PublisherKeyCompromise_FullResponse() (gas: 1344078)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 27.54ms (3.30ms CPU time)
+
+Ran 1 test suite in 29.02ms (27.54ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

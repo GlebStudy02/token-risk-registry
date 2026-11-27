@@ -1,0 +1,77 @@
+No files changed, compilation skipped
+
+Ran 1 test for test/AssessmentRegistry.measure.t.sol:AssessmentRegistryMeasureTest
+[PASS] test_Measure_OpcodeGasProbe() (gas: 433079)
+Logs:
+  opcode_sstore_0_to_nz_gasleft: 22180
+  frame_sstore_0_to_nz_regular: 43929
+  frame_sstore_0_to_nz_state: 0
+  frame_sstore_0_to_nz_refund: 0
+  frame_sstore_0_to_nz_total_net: 43929
+  frame_sstore_0_to_nz_total_gross: 43929
+  opcode_sstore_nz_to_nz_gasleft: 5080
+  frame_sstore_nz_to_nz_regular: 26830
+  frame_sstore_nz_to_nz_state: 0
+  frame_sstore_nz_to_nz_refund: 0
+  frame_sstore_nz_to_nz_total_net: 26830
+  frame_sstore_nz_to_nz_total_gross: 26830
+  opcode_cold_sload_zero: 2182
+  opcode_cold_sload_nonzero: 2182
+  opcode_warm_sload: 182
+  opcode_cold_balance_empty: 2617
+  opcode_cold_balance_contract: 2617
+  opcode_cold_extcodesize_contract: 2617
+
+Traces:
+  [433079] AssessmentRegistryMeasureTest::test_Measure_OpcodeGasProbe()
+    ├─ [200051] → new OpcodeProbe@0x2e234DAe75C793f67A35089C9d99245E1C58470b
+    │   └─ ← [Return] 679 bytes of code
+    ├─ [43929] OpcodeProbe::sstoreZeroToNonZero(10, 43690 [4.369e4])
+    │   └─ ← [Return] 22180 [2.218e4]
+    ├─ [43929] OpcodeProbe::sstoreZeroToNonZero(1, 4660)
+    │   └─ ← [Return] 22180 [2.218e4]
+    ├─ emit log_named_uint(key: "opcode_sstore_0_to_nz_gasleft", val: 22180 [2.218e4])
+    ├─ [0] VM::lastFrameGas() [staticcall]
+    │   └─ ← [Return] (1056671125 [1.056e9], 43929 [4.392e4], 0, 0, 1056627196 [1.056e9], 0)
+    ├─ emit log_named_uint(key: "frame_sstore_0_to_nz_regular", val: 43929 [4.392e4])
+    ├─ emit log_named_int(key: "frame_sstore_0_to_nz_state", val: 0)
+    ├─ emit log_named_int(key: "frame_sstore_0_to_nz_refund", val: 0)
+    ├─ emit log_named_int(key: "frame_sstore_0_to_nz_total_net", val: 43929 [4.392e4])
+    ├─ emit log_named_int(key: "frame_sstore_0_to_nz_total_gross", val: 43929 [4.392e4])
+    ├─ [26830] OpcodeProbe::sstoreNonZeroToNonZero(1, 22136 [2.213e4])
+    │   └─ ← [Return] 5080
+    ├─ emit log_named_uint(key: "opcode_sstore_nz_to_nz_gasleft", val: 5080)
+    ├─ [0] VM::lastFrameGas() [staticcall]
+    │   └─ ← [Return] (1056610496 [1.056e9], 26830 [2.683e4], 0, 0, 1056583666 [1.056e9], 0)
+    ├─ emit log_named_uint(key: "frame_sstore_nz_to_nz_regular", val: 26830 [2.683e4])
+    ├─ emit log_named_int(key: "frame_sstore_nz_to_nz_state", val: 0)
+    ├─ emit log_named_int(key: "frame_sstore_nz_to_nz_refund", val: 0)
+    ├─ emit log_named_int(key: "frame_sstore_nz_to_nz_total_net", val: 26830 [2.683e4])
+    ├─ emit log_named_int(key: "frame_sstore_nz_to_nz_total_gross", val: 26830 [2.683e4])
+    ├─ [2631] OpcodeProbe::coldSload(2) [staticcall]
+    │   └─ ← [Return] 2182, 0
+    ├─ emit log_named_uint(key: "opcode_cold_sload_zero", val: 2182)
+    ├─ [2631] OpcodeProbe::coldSload(10) [staticcall]
+    │   └─ ← [Return] 2182, 43690 [4.369e4]
+    ├─ emit log_named_uint(key: "opcode_cold_sload_nonzero", val: 2182)
+    ├─ [2799] OpcodeProbe::warmSload(2) [staticcall]
+    │   └─ ← [Return] 182, 0
+    ├─ emit log_named_uint(key: "opcode_warm_sload", val: 182)
+    ├─ [0] VM::addr(<pk>) [staticcall]
+    │   └─ ← [Return] coldAcc: [0x1128a1F8b9cD6Ff6f22D87192cd504E8bdA5a219]
+    ├─ [0] VM::label(coldAcc: [0x1128a1F8b9cD6Ff6f22D87192cd504E8bdA5a219], "coldAcc")
+    │   └─ ← [Return]
+    ├─ [3090] OpcodeProbe::coldBalance(coldAcc: [0x1128a1F8b9cD6Ff6f22D87192cd504E8bdA5a219]) [staticcall]
+    │   └─ ← [Return] 2617, 0
+    ├─ emit log_named_uint(key: "opcode_cold_balance_empty", val: 2617)
+    ├─ [3090] OpcodeProbe::coldBalance(AssessmentRegistry: [0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f]) [staticcall]
+    │   └─ ← [Return] 2617, 0
+    ├─ emit log_named_uint(key: "opcode_cold_balance_contract", val: 2617)
+    ├─ [3113] OpcodeProbe::coldExtCodeSize(AssessmentRegistry: [0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f]) [staticcall]
+    │   └─ ← [Return] 2617, 5337
+    ├─ emit log_named_uint(key: "opcode_cold_extcodesize_contract", val: 2617)
+    └─ ← [Stop]
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 23.02ms (2.33ms CPU time)
+
+Ran 1 test suite in 25.73ms (23.02ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

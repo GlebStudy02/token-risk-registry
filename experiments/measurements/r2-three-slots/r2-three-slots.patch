@@ -1,0 +1,32 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..2862d58 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -55,6 +55,8 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+         uint16 methodVersion;
+         uint8 riskLevel;
+         uint8 revokeReason;
++        address revokedBy;
++        uint64 publishedBlock;
+     }
+ 
+     // -------------------------------------------------------------------------
+@@ -199,7 +201,9 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+             observedBlock: observedBlock,
+             methodVersion: methodVersion,
+             riskLevel: riskLevel,
+-            revokeReason: 0
++            revokeReason: 0,
++            revokedBy: address(0),
++            publishedBlock: uint64(block.number)
+         });
+ 
+         _subjects[key] = SubjectState({
+@@ -258,6 +262,7 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+         }
+ 
+         assessment.revokeReason = reason;
++        assessment.revokedBy = msg.sender;
+ 
+         emit AssessmentRevoked(chainId, token, index, reason, msg.sender);
+     }
