@@ -1,0 +1,32 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.56s
+     Running tests/test_incident.rs (target/debug/deps/test_incident-13ba7640989bdf62)
+
+running 2 tests
+test test_incident_publisher_key_compromise_surfpool ... ignored
+test test_incident_publisher_key_compromise_litesvm ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.69s
+
+     Running tests/test_unit_ops.rs (target/debug/deps/test_unit_ops-ecc53b1963527225)
+
+running 7 tests
+test test_account_sizes_match_spec ... ok
+test test_o1_initialize_success_and_negatives ... ok
+test test_o2a_register_subject_positive_and_negatives ... ok
+test test_o3_revoke_positive_and_all_negatives ... ok
+test test_o4_o5_publisher_management ... ok
+test test_o2_publish_positive_and_all_negatives ... ok
+test test_o6_o7_o8_o9_pause_and_ownership ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.08s
+
+     Running tests/test_unit_security.rs (target/debug/deps/test_unit_security-ef1c70e2cd162448)
+
+running 3 tests
+test test_prefunded_pda_creation_all_accounts ... ok
+test test_b13_account_substitutions ... ok
+test test_nf1_compute_units_litesvm ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.90s
+

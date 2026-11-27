@@ -1,0 +1,11 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -416,7 +416,6 @@
+         constraint = subject.chain_id == chain_id @ ErrorCode::InvalidAccountBinding,
+         constraint = subject.mint == token @ ErrorCode::InvalidAccountBinding,
+         constraint = observed_slot >= subject.last_observed_slot @ ErrorCode::ConflictObservedSlotOrder,
+-        constraint = expected_index == subject.count @ ErrorCode::ConflictUnexpectedIndex,
+         constraint = subject.count < u32::MAX @ ErrorCode::ConflictCountOverflow
+     )]
+     pub subject: Account<'info, Subject>,

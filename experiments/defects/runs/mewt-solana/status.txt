@@ -1,0 +1,16 @@
+ Campaign Status Report
+ 
+ Per-Target Breakdown:
+ =====================
+ 
+ Target: programs/assessment_registry/src/lib.rs
+   Mutants: 194 total, 194 tested, 0 untested
+   Outcomes: 176 caught, 18 uncaught, 0 timeout, 0 skipped
+   Catch rates: High: 100.0%, Medium: 87.5%, Low: 83.3%
+ 
+ Campaign-Wide Summary:
+ ======================
+ Targets: 1
+ Mutants: 194 total, 194 tested (100.0% complete), 0 untested
+ Outcomes: 176 caught, 18 uncaught, 0 timeout, 0 skipped
+ Catch rates by severity: High: 100.0%, Medium: 87.5%, Low: 83.3%

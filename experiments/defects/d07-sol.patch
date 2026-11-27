@@ -1,0 +1,14 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..12151d4 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -186,9 +186,6 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+         if (observedBlock < subject.lastObservedBlock) {
+             revert ConflictObservedBlockOrder(observedBlock, subject.lastObservedBlock);
+         }
+-        if (expectedIndex != subject.count) {
+-            revert ConflictUnexpectedIndex(expectedIndex, subject.count);
+-        }
+         if (subject.count == type(uint32).max) {
+             revert ConflictCountOverflow();
+         }

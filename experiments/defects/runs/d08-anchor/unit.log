@@ -1,0 +1,91 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.27s
+     Running tests/test_incident.rs (target/debug/deps/test_incident-13ba7640989bdf62)
+
+running 2 tests
+test test_incident_publisher_key_compromise_surfpool ... ignored
+test test_incident_publisher_key_compromise_litesvm ... FAILED
+
+failures:
+
+---- test_incident_publisher_key_compromise_litesvm stdout ----
+
+thread 'test_incident_publisher_key_compromise_litesvm' (667759) panicked at programs/assessment_registry/tests/test_incident.rs:227:6:
+called `Result::unwrap()` on an `Err` value: FailedTransactionMetadata { err: InstructionError(0, Custom(6024)), meta: TransactionMetadata { signature: 2DzmnbKqaEDiMFoy7Fz4me9HzK6kVZ6N76fUwF2MAtvrANgbcaW8X5tpVA2i62hhRuVfYpf7caSfp25BSzk9eJ8i, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: Revoke", "Program log: AnchorError caused by account: assessment. Error Code: InvalidAccountBinding. Error Number: 6024. Error Message: InvalidAccount: account fields do not match instruction arguments.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 9793 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1788"], inner_instructions: [[]], compute_units_consumed: 9793, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 } }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_incident_publisher_key_compromise_litesvm
+
+test result: FAILED. 0 passed; 1 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.50s
+
+error: test failed, to rerun pass `--test test_incident`
+     Running tests/test_unit_ops.rs (target/debug/deps/test_unit_ops-ecc53b1963527225)
+
+running 7 tests
+test test_account_sizes_match_spec ... ok
+test test_o1_initialize_success_and_negatives ... ok
+test test_o2a_register_subject_positive_and_negatives ... ok
+test test_o3_revoke_positive_and_all_negatives ... FAILED
+test test_o2_publish_positive_and_all_negatives ... FAILED
+test test_o4_o5_publisher_management ... ok
+test test_o6_o7_o8_o9_pause_and_ownership ... ok
+
+failures:
+
+---- test_o3_revoke_positive_and_all_negatives stdout ----
+
+thread 'test_o3_revoke_positive_and_all_negatives' (667785) panicked at programs/assessment_registry/tests/common/mod.rs:440:5:
+expected error containing Custom(6003), got InstructionError(0, Custom(6024))
+logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: Revoke", "Program log: AnchorError caused by account: assessment. Error Code: InvalidAccountBinding. Error Number: 6024. Error Message: InvalidAccount: account fields do not match instruction arguments.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 9793 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1788"]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- test_o2_publish_positive_and_all_negatives stdout ----
+
+thread 'test_o2_publish_positive_and_all_negatives' (667783) panicked at programs/assessment_registry/tests/test_unit_ops.rs:357:9:
+assertion `left == right` failed
+  left: 1
+ right: 0
+
+
+failures:
+    test_o2_publish_positive_and_all_negatives
+    test_o3_revoke_positive_and_all_negatives
+
+test result: FAILED. 5 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.04s
+
+error: test failed, to rerun pass `--test test_unit_ops`
+     Running tests/test_unit_security.rs (target/debug/deps/test_unit_security-ef1c70e2cd162448)
+
+running 3 tests
+test test_prefunded_pda_creation_all_accounts ... ok
+test test_b13_account_substitutions ... FAILED
+test test_nf1_compute_units_litesvm ... FAILED
+
+failures:
+
+---- test_b13_account_substitutions stdout ----
+
+thread 'test_b13_account_substitutions' (667810) panicked at programs/assessment_registry/tests/common/mod.rs:440:5:
+expected error containing Custom(6003), got InstructionError(0, Custom(6024))
+logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: Revoke", "Program log: AnchorError caused by account: assessment. Error Code: InvalidAccountBinding. Error Number: 6024. Error Message: InvalidAccount: account fields do not match instruction arguments.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 10113 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1788"]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- test_nf1_compute_units_litesvm stdout ----
+
+thread 'test_nf1_compute_units_litesvm' (667811) panicked at programs/assessment_registry/tests/test_unit_security.rs:225:143:
+called `Result::unwrap()` on an `Err` value: FailedTransactionMetadata { err: InstructionError(0, Custom(6024)), meta: TransactionMetadata { signature: 5hgrjV7kGY3QygyBYvhaQoVb5DBstwyVndVPMVd7c3Ygt8tfNmrhDmXAehAsHV1rNWniiUoA7yv1ceAmjMTUn7UX, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: Revoke", "Program log: AnchorError caused by account: assessment. Error Code: InvalidAccountBinding. Error Number: 6024. Error Message: InvalidAccount: account fields do not match instruction arguments.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 10113 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1788"], inner_instructions: [[]], compute_units_consumed: 10113, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 } }
+
+
+failures:
+    test_b13_account_substitutions
+    test_nf1_compute_units_litesvm
+
+test result: FAILED. 1 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.81s
+
+error: test failed, to rerun pass `--test test_unit_security`
+error: 3 targets failed:
+    `--test test_incident`
+    `--test test_unit_ops`
+    `--test test_unit_security`

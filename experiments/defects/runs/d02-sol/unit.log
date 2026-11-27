@@ -1,0 +1,97 @@
+No files changed, compilation skipped
+
+Ran 44 tests for test/AssessmentRegistry.t.sol:AssessmentRegistryTest
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_B11_RejectsEthAndIgnoresForcedBalance() (gas: 68342)
+[PASS] test_O10_GetAssessment_RevertNotFound() (gas: 18150)
+[PASS] test_O10_GetLatestAssessment_RevertNotFound() (gas: 17928)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O10_Reads_SuccessAndWorkOnPause() (gas: 36419)
+[PASS] test_O10_VerifyAssessment_RevertNotFound() (gas: 16739)
+[PASS] test_O1_Init_RevertInvalidInput_ZeroAdmin() (gas: 283000)
+[PASS] test_O1_Init_Success() (gas: 1318063)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertConflict_CountOverflow() (gas: 36399)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertConflict_ObservedBlockOrder() (gas: 36397)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertConflict_UnexpectedIndex() (gas: 36355)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_FutureObservedBlock() (gas: 36397)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_InvalidRiskLevel() (gas: 36376)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_WrongChainId() (gas: 36376)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_ZeroMethodVersion() (gas: 36354)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_ZeroReportHash() (gas: 36353)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_ZeroToken() (gas: 36353)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertPaused() (gas: 36398)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertUnauthorized_NotPublisher() (gas: 102064)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_Success() (gas: 36421)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_ByAdmin_AndWhilePaused_Success() (gas: 36375)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_ByPublisher_Success() (gas: 36398)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_RevertConflict_AlreadyRevoked() (gas: 36418)
+[PASS] test_O3_Revoke_RevertInvalidInput_ReasonsAndKeys() (gas: 113552)
+[PASS] test_O3_Revoke_RevertNotFound() (gas: 41067)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_RevertPaused_PublisherWhilePaused() (gas: 36398)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_RevertUnauthorized() (gas: 36419)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O4_AddPublisher_RevertConflict_AlreadyActive() (gas: 36399)
+[FAIL: Error != expected error: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF) != InvalidPublisherAddress()] test_O4_AddPublisher_RevertInvalidInput_ZeroAddress() (gas: 34493)
+[FAIL: Error != expected error: UnauthorizedPublisher(0x49052147F5D97A723DEBdf07680fFFaDAd29A5dC) != OwnableUnauthorizedAccount(0x49052147F5D97A723DEBdf07680fFFaDAd29A5dC)] test_O4_AddPublisher_RevertUnauthorized() (gas: 37207)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O4_AddPublisher_Success_AlsoWhilePaused() (gas: 85898)
+[PASS] test_O5_RemovePublisher_RevertConflict_NotActive() (gas: 39441)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O5_RemovePublisher_RevertUnauthorized() (gas: 36352)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O5_RemovePublisher_Success_PreservesRecordsAndWorksOnPause() (gas: 36354)
+[PASS] test_O6_Pause_RevertConflict_AlreadyPaused() (gas: 84313)
+[PASS] test_O6_Pause_RevertUnauthorized() (gas: 34681)
+[PASS] test_O6_Pause_Success() (gas: 62291)
+[PASS] test_O7_Unpause_RevertConflict_NotPaused() (gas: 36288)
+[PASS] test_O7_Unpause_RevertUnauthorized() (gas: 84673)
+[PASS] test_O7_Unpause_Success() (gas: 88207)
+[PASS] test_O8_TransferOwnership_RevertUnauthorized() (gas: 37224)
+[PASS] test_O8_TransferOwnership_SuccessAndCancelOnPause() (gas: 165974)
+[PASS] test_O9_AcceptOwnership_RevertUnauthorized() (gas: 138307)
+[PASS] test_O9_AcceptOwnership_SuccessOnPause() (gas: 205931)
+[PASS] test_RenounceOwnership_AlwaysReverts() (gas: 21665)
+Suite result: FAILED. 19 passed; 25 failed; 0 skipped; finished in 5.48ms (3.73ms CPU time)
+
+Ran 1 test for test/AssessmentRegistry.incident.t.sol:AssessmentRegistryIncidentTest
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] setUp() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 23.90ms (0.00ns CPU time)
+
+Ran 1 test for test/AssessmentRegistry.gas.t.sol:AssessmentRegistryGasTest
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] setUp() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 25.64ms (0.00ns CPU time)
+
+Ran 3 test suites in 26.52ms (55.02ms CPU time): 19 tests passed, 27 failed, 0 skipped (46 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/AssessmentRegistry.gas.t.sol:AssessmentRegistryGasTest
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] setUp() (gas: 0)
+
+Encountered 1 failing test in test/AssessmentRegistry.incident.t.sol:AssessmentRegistryIncidentTest
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] setUp() (gas: 0)
+
+Encountered 25 failing tests in test/AssessmentRegistry.t.sol:AssessmentRegistryTest
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_B11_RejectsEthAndIgnoresForcedBalance() (gas: 68342)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O10_Reads_SuccessAndWorkOnPause() (gas: 36419)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertConflict_CountOverflow() (gas: 36399)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertConflict_ObservedBlockOrder() (gas: 36397)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertConflict_UnexpectedIndex() (gas: 36355)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_FutureObservedBlock() (gas: 36397)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_InvalidRiskLevel() (gas: 36376)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_WrongChainId() (gas: 36376)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_ZeroMethodVersion() (gas: 36354)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_ZeroReportHash() (gas: 36353)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertInvalidInput_ZeroToken() (gas: 36353)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertPaused() (gas: 36398)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_RevertUnauthorized_NotPublisher() (gas: 102064)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O2_Publish_Success() (gas: 36421)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_ByAdmin_AndWhilePaused_Success() (gas: 36375)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_ByPublisher_Success() (gas: 36398)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_RevertConflict_AlreadyRevoked() (gas: 36418)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_RevertPaused_PublisherWhilePaused() (gas: 36398)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O3_Revoke_RevertUnauthorized() (gas: 36419)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O4_AddPublisher_RevertConflict_AlreadyActive() (gas: 36399)
+[FAIL: Error != expected error: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF) != InvalidPublisherAddress()] test_O4_AddPublisher_RevertInvalidInput_ZeroAddress() (gas: 34493)
+[FAIL: Error != expected error: UnauthorizedPublisher(0x49052147F5D97A723DEBdf07680fFFaDAd29A5dC) != OwnableUnauthorizedAccount(0x49052147F5D97A723DEBdf07680fFFaDAd29A5dC)] test_O4_AddPublisher_RevertUnauthorized() (gas: 37207)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O4_AddPublisher_Success_AlsoWhilePaused() (gas: 85898)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O5_RemovePublisher_RevertUnauthorized() (gas: 36352)
+[FAIL: UnauthorizedPublisher(0xaA10a84CE7d9AE517a52c6d5cA153b369Af99ecF)] test_O5_RemovePublisher_Success_PreservesRecordsAndWorksOnPause() (gas: 36354)
+
+Encountered a total of 27 failing tests, 19 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 27 failed tests
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger

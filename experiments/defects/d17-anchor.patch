@@ -1,0 +1,13 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -389,7 +389,8 @@
+ pub struct Publish<'info> {
+     #[account(mut)]
+     pub payer: Signer<'info>,
+-    pub publisher: Signer<'info>,
++    /// CHECK: intentional missing signer (D17)
++    pub publisher: UncheckedAccount<'info>,
+     #[account(
+         seeds = [REGISTRY_SEED],
+         bump = registry.bump,

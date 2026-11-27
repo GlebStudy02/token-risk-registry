@@ -1,0 +1,13 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -453,9 +453,6 @@
+     pub subject: Account<'info, Subject>,
+     #[account(
+         mut,
+-        seeds = [ASSESSMENT_SEED, subject.key().as_ref(), &index.to_le_bytes()],
+-        bump = assessment.bump,
+-        constraint = assessment.subject == subject.key() @ ErrorCode::InvalidAccountBinding,
+         constraint = assessment.index == index @ ErrorCode::InvalidAccountBinding
+     )]
+     pub assessment: Account<'info, Assessment>,

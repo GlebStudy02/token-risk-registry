@@ -1,0 +1,16 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..1ec7957 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -267,7 +267,10 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+     // -------------------------------------------------------------------------
+ 
+     /// @notice Adds an authorized publisher (O4).
+-    function addPublisher(address publisher) external onlyOwner {
++    function addPublisher(address publisher) external {
++        if (!_publishers[msg.sender]) {
++            revert UnauthorizedPublisher(msg.sender);
++        }
+         if (publisher == address(0)) {
+             revert InvalidPublisherAddress();
+         }

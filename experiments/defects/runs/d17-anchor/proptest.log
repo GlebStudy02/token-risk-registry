@@ -1,0 +1,139 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.84s
+     Running tests/test_proptest.rs (target/debug/deps/test_proptest-f7a5b665aef52d07)
+
+running 1 test
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+thread 'proptest_invariants_i1_to_i10' (719920) panicked at programs/assessment_registry/tests/test_proptest.rs:449:10:
+called `Result::unwrap()` on an `Err` value: Fail(Reason("called `Result::unwrap()` on an `Err` value: TooManySigners"), [Publish { caller: 0, token: 0, hash_byte: 1, risk_level: 0, method_version: 1, obs_mode: 0, wrong_index: false }])
+test proptest_invariants_i1_to_i10 ... FAILED
+
+failures:
+
+failures:
+    proptest_invariants_i1_to_i10
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.85s
+
+error: test failed, to rerun pass `--test test_proptest`

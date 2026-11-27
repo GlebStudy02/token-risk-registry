@@ -1,0 +1,13 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -392,8 +392,7 @@
+     pub publisher: Signer<'info>,
+     #[account(
+         seeds = [REGISTRY_SEED],
+-        bump = registry.bump,
+-        constraint = !registry.paused @ ErrorCode::PausedEnforced
++        bump = registry.bump
+     )]
+     pub registry: Account<'info, Registry>,
+     #[account(

@@ -1,0 +1,89 @@
+No files changed, compilation skipped
+
+Ran 44 tests for test/AssessmentRegistry.t.sol:AssessmentRegistryTest
+[PASS] test_B11_RejectsEthAndIgnoresForcedBalance() (gas: 205495)
+[PASS] test_O10_GetAssessment_RevertNotFound() (gas: 18150)
+[PASS] test_O10_GetLatestAssessment_RevertNotFound() (gas: 17928)
+[FAIL: assertion failed: 0x5566ad18f48e77044b8f87c0753c69b75f06f85fc6308f1ad98218ee0b25a3a4 != 0xfbd13bfd98470fae6b5feef635e4f1f5791033cefa0ab672004b83a156ad961a] test_O10_Reads_SuccessAndWorkOnPause() (gas: 383338)
+[PASS] test_O10_VerifyAssessment_RevertNotFound() (gas: 16739)
+[PASS] test_O1_Init_RevertInvalidInput_ZeroAdmin() (gas: 279264)
+[PASS] test_O1_Init_Success() (gas: 1297139)
+[PASS] test_O2_Publish_RevertConflict_CountOverflow() (gas: 124286)
+[PASS] test_O2_Publish_RevertConflict_ObservedBlockOrder() (gas: 197661)
+[PASS] test_O2_Publish_RevertConflict_UnexpectedIndex() (gas: 230544)
+[PASS] test_O2_Publish_RevertInvalidInput_FutureObservedBlock() (gas: 94292)
+[PASS] test_O2_Publish_RevertInvalidInput_InvalidRiskLevel() (gas: 94069)
+[PASS] test_O2_Publish_RevertInvalidInput_WrongChainId() (gas: 94423)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroMethodVersion() (gas: 93707)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroReportHash() (gas: 93277)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroToken() (gas: 91321)
+[PASS] test_O2_Publish_RevertPaused() (gas: 168338)
+[PASS] test_O2_Publish_RevertUnauthorized_NotPublisher() (gas: 182318)
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x5566ad18f48e77044b8f87c0753c69b75f06f85fc6308f1ad98218ee0b25a3a4] test_O2_Publish_Success() (gas: 217340)
+[PASS] test_O3_Revoke_ByAdmin_AndWhilePaused_Success() (gas: 426097)
+[FAIL: UnauthorizedRevoker(0x7Ec878AEb2B57f6e43159839Ac9ce9dD639C1e87)] test_O3_Revoke_ByPublisher_Success() (gas: 201407)
+[FAIL: UnauthorizedRevoker(0x7Ec878AEb2B57f6e43159839Ac9ce9dD639C1e87)] test_O3_Revoke_RevertConflict_AlreadyRevoked() (gas: 197585)
+[PASS] test_O3_Revoke_RevertInvalidInput_ReasonsAndKeys() (gas: 113552)
+[PASS] test_O3_Revoke_RevertNotFound() (gas: 41067)
+[FAIL: Error != expected error: UnauthorizedRevoker(0x7Ec878AEb2B57f6e43159839Ac9ce9dD639C1e87) != EnforcedPause()] test_O3_Revoke_RevertPaused_PublisherWhilePaused() (gas: 246588)
+[PASS] test_O3_Revoke_RevertUnauthorized() (gas: 342024)
+[PASS] test_O4_AddPublisher_RevertConflict_AlreadyActive() (gas: 87979)
+[PASS] test_O4_AddPublisher_RevertInvalidInput_ZeroAddress() (gas: 34453)
+[PASS] test_O4_AddPublisher_RevertUnauthorized() (gas: 37149)
+[PASS] test_O4_AddPublisher_Success_AlsoWhilePaused() (gas: 113082)
+[PASS] test_O5_RemovePublisher_RevertConflict_NotActive() (gas: 39441)
+[PASS] test_O5_RemovePublisher_RevertUnauthorized() (gas: 87860)
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x5566ad18f48e77044b8f87c0753c69b75f06f85fc6308f1ad98218ee0b25a3a4] test_O5_RemovePublisher_Success_PreservesRecordsAndWorksOnPause() (gas: 270605)
+[PASS] test_O6_Pause_RevertConflict_AlreadyPaused() (gas: 84313)
+[PASS] test_O6_Pause_RevertUnauthorized() (gas: 34681)
+[PASS] test_O6_Pause_Success() (gas: 62291)
+[PASS] test_O7_Unpause_RevertConflict_NotPaused() (gas: 36288)
+[PASS] test_O7_Unpause_RevertUnauthorized() (gas: 84673)
+[PASS] test_O7_Unpause_Success() (gas: 88207)
+[PASS] test_O8_TransferOwnership_RevertUnauthorized() (gas: 37224)
+[PASS] test_O8_TransferOwnership_SuccessAndCancelOnPause() (gas: 165974)
+[PASS] test_O9_AcceptOwnership_RevertUnauthorized() (gas: 138307)
+[PASS] test_O9_AcceptOwnership_SuccessOnPause() (gas: 205931)
+[PASS] test_RenounceOwnership_AlwaysReverts() (gas: 21665)
+Suite result: FAILED. 38 passed; 6 failed; 0 skipped; finished in 5.56ms (5.19ms CPU time)
+
+Ran 1 test for test/AssessmentRegistry.incident.t.sol:AssessmentRegistryIncidentTest
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000 != 0xE430E24023E0FDF9A033b8D72d8969D4724e5C37] test_Incident_PublisherKeyCompromise_FullResponse() (gas: 335658)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 34.57ms (3.29ms CPU time)
+
+Ran 12 tests for test/AssessmentRegistry.gas.t.sol:AssessmentRegistryGasTest
+[PASS] test_NF1_PublishGas_1st_100th_1000th() (gas: 83756633)
+[PASS] test_Snapshot_AcceptOwnership() (gas: 32107)
+[PASS] test_Snapshot_AddPublisher() (gas: 55803)
+[PASS] test_Snapshot_Pause() (gas: 55250)
+[PASS] test_Snapshot_Publish_1000th() (gas: 86672)
+[PASS] test_Snapshot_Publish_100th() (gas: 86716)
+[PASS] test_Snapshot_Publish_1st() (gas: 109970)
+[PASS] test_Snapshot_RemovePublisher() (gas: 35942)
+[PASS] test_Snapshot_Revoke_ByAdmin() (gas: 56243)
+[FAIL: UnauthorizedRevoker(0xfBeE230F9989Eb0CFa9Efdbea89A4D26E07f4606)] test_Snapshot_Revoke_ByPublisher() (gas: 35863)
+[PASS] test_Snapshot_TransferOwnership() (gas: 56084)
+[PASS] test_Snapshot_Unpause() (gas: 28797)
+Suite result: FAILED. 11 passed; 1 failed; 0 skipped; finished in 238.31ms (401.84ms CPU time)
+
+Ran 3 test suites in 239.75ms (278.43ms CPU time): 49 tests passed, 8 failed, 0 skipped (57 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/AssessmentRegistry.gas.t.sol:AssessmentRegistryGasTest
+[FAIL: UnauthorizedRevoker(0xfBeE230F9989Eb0CFa9Efdbea89A4D26E07f4606)] test_Snapshot_Revoke_ByPublisher() (gas: 35863)
+
+Encountered 1 failing test in test/AssessmentRegistry.incident.t.sol:AssessmentRegistryIncidentTest
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000 != 0xE430E24023E0FDF9A033b8D72d8969D4724e5C37] test_Incident_PublisherKeyCompromise_FullResponse() (gas: 335658)
+
+Encountered 6 failing tests in test/AssessmentRegistry.t.sol:AssessmentRegistryTest
+[FAIL: assertion failed: 0x5566ad18f48e77044b8f87c0753c69b75f06f85fc6308f1ad98218ee0b25a3a4 != 0xfbd13bfd98470fae6b5feef635e4f1f5791033cefa0ab672004b83a156ad961a] test_O10_Reads_SuccessAndWorkOnPause() (gas: 383338)
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x5566ad18f48e77044b8f87c0753c69b75f06f85fc6308f1ad98218ee0b25a3a4] test_O2_Publish_Success() (gas: 217340)
+[FAIL: UnauthorizedRevoker(0x7Ec878AEb2B57f6e43159839Ac9ce9dD639C1e87)] test_O3_Revoke_ByPublisher_Success() (gas: 201407)
+[FAIL: UnauthorizedRevoker(0x7Ec878AEb2B57f6e43159839Ac9ce9dD639C1e87)] test_O3_Revoke_RevertConflict_AlreadyRevoked() (gas: 197585)
+[FAIL: Error != expected error: UnauthorizedRevoker(0x7Ec878AEb2B57f6e43159839Ac9ce9dD639C1e87) != EnforcedPause()] test_O3_Revoke_RevertPaused_PublisherWhilePaused() (gas: 246588)
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x5566ad18f48e77044b8f87c0753c69b75f06f85fc6308f1ad98218ee0b25a3a4] test_O5_RemovePublisher_Success_PreservesRecordsAndWorksOnPause() (gas: 270605)
+
+Encountered a total of 8 failing tests, 49 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 8 failed tests
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger

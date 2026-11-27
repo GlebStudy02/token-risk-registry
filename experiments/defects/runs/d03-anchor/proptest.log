@@ -1,0 +1,19 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.70s
+     Running tests/test_proptest.rs (target/debug/deps/test_proptest-f7a5b665aef52d07)
+
+running 1 test
+
+thread 'proptest_invariants_i1_to_i10' (626907) panicked at programs/assessment_registry/tests/test_proptest.rs:449:10:
+called `Result::unwrap()` on an `Err` value: Fail(Reason("I7 violated: publish succeeded while paused at programs/assessment_registry/tests/test_proptest.rs:284"), [AddPublisher { caller: 0, target: 2 }, RegisterSubject { caller: 2, token: 0 }, Pause { caller: 0 }, Publish { caller: 2, token: 0, hash_byte: 1, risk_level: 0, method_version: 1, obs_mode: 1, wrong_index: false }])
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test proptest_invariants_i1_to_i10 ... FAILED
+
+failures:
+
+failures:
+    proptest_invariants_i1_to_i10
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 33.54s
+
+error: test failed, to rerun pass `--test test_proptest`

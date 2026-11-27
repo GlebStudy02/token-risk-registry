@@ -1,0 +1,23 @@
+ Target: src/AssessmentRegistry.sol (solidity)
+   Uncaught  | [COS 178] Line 164: 'if (uint256(chainId) != block.chainid) {' -> 'if (uint256(chainId) > block.chainid) {'
+   Uncaught  | [COS 182] Line 167: 'if (token == address(0)) {' -> 'if (token <= address(0)) {'
+   Uncaught  | [COS 187] Line 170: 'if (reportHash == bytes32(0)) {' -> 'if (reportHash <= bytes32(0)) {'
+   Uncaught  | [COS 192] Line 173: 'if (methodVersion == 0) {' -> 'if (methodVersion <= 0) {'
+   Uncaught  | [COS 219] Line 192: 'if (subject.count == type(uint32).max) {' -> 'if (subject.count >= type(uint32).max) {'
+   Uncaught  | [COS 222] Line 229: 'if (reason == 0 || reason > MAX_REVOKE_REASON) {' -> 'if (reason <= 0 || reason > MAX_REVOKE_REASON) {'
+   Uncaught  | [COS 233] Line 232: 'if (uint256(chainId) != block.chainid) {' -> 'if (uint256(chainId) > block.chainid) {'
+   Uncaught  | [COS 237] Line 235: 'if (token == address(0)) {' -> 'if (token <= address(0)) {'
+   Uncaught  | [COS 240] Line 240: 'if (index >= _subjects[key].count) {' -> 'if (index == _subjects[key].count) {'
+   Uncaught  | [COS 252] Line 248: 'if (!(_publishers[msg.sender] && assessment.publisher == msg.sender)) {' -> 'if (!(_publishers[msg.sender] && assessment.publisher <= msg.sender)) {'
+   Uncaught  | [COS 258] Line 256: 'if (assessment.revokeReason != 0) {' -> 'if (assessment.revokeReason > 0) {'
+   Uncaught  | [COS 262] Line 271: 'if (publisher == address(0)) {' -> 'if (publisher <= address(0)) {'
+   Uncaught  | [COS 265] Line 354: 'if (index >= _subjects[key].count) {' -> 'if (index == _subjects[key].count) {'
+   Uncaught  | [COS 272] Line 368: 'if (count == 0) {' -> 'if (count <= 0) {'
+   Uncaught  | [COS 275] Line 383: 'if (index >= _subjects[key].count) {' -> 'if (index == _subjects[key].count) {'
+   Uncaught  | [COS 284] Line 387: 'hashMatches = assessment.reportHash == expectedHash;' -> 'hashMatches = assessment.reportHash >= expectedHash;'
+   Uncaught  | [COS 288] Line 389: 'isRevoked = revokeReason != 0;' -> 'isRevoked = revokeReason > 0;'
+ High severity caught: 0.0% (0 / 0)
+ Medium severity caught: 0.0% (0 / 0)
+ Low severity caught: 0.0% (0 / 17)
+ Total caught: 0.0% (0 / 17)
+ 

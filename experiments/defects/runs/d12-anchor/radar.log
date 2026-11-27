@@ -1,0 +1,35 @@
+[i] Cleaning up previous scan results
+[i] Running images.. (if frozen - make sure Docker is available)
+[i] radar 3439053, image built 2026-09-07 (81d ago)
+[w] This image is 81 days old; `radar --update` pulls the latest
+ Container radar-rabbitmq-1  Running
+ Container postgres  Running
+ Container radar-api  Running
+ Container postgres  Waiting
+ Container radar-rabbitmq-1  Waiting
+ Container postgres  Healthy
+ Container radar-rabbitmq-1  Healthy
+[i] Copying folder from radar container to a shared docker volume
+[i] Skipping test code (--include-tests to scan it)
+[i] Language detected: rust
+[i] Framework/Toolchain: Anchor (Solana)
+[i] Test code: excluded (--include-tests to scan it)
+[i] AST successfully generated for folder
+[i] Scan initiated for folder
+[i] Ran 45 templates
+[i] Scanned 1 file (lib.rs)
+
+[ [92mLow[0m ] Missing has_one Constraint found at:
+ * /root/trr-defects/solana/programs/assessment_registry/src/lib.rs:434:3-9
+ * /root/trr-defects/solana/programs/assessment_registry/src/lib.rs:465:3-9
+ * /root/trr-defects/solana/programs/assessment_registry/src/lib.rs:490:3-9
+ * /root/trr-defects/solana/programs/assessment_registry/src/lib.rs:510:3-9
+
+
+[ [92mLow[0m ] Type Cosplay found at:
+ * /root/trr-defects/solana/programs/assessment_registry/src/lib.rs:230:40-55
+
+[i] radar completed successfully. json results were saved to disk.
+[i] 5 finding(s) at or above severity 'low' - exiting 1 for CI gating (override with --fail-on).
+
+[i] Results written to /root/trr-defects/experiments/defects/runs/d12-anchor/radar.json

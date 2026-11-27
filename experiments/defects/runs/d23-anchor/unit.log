@@ -1,0 +1,50 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.83s
+     Running tests/test_incident.rs (target/debug/deps/test_incident-2beb74179dd83f81)
+
+running 2 tests
+test test_incident_publisher_key_compromise_surfpool ... ignored
+test test_incident_publisher_key_compromise_litesvm ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.65s
+
+     Running tests/test_unit_ops.rs (target/debug/deps/test_unit_ops-06f6b21bbb7b12b2)
+
+running 7 tests
+test test_account_sizes_match_spec ... ok
+test test_o1_initialize_success_and_negatives ... ok
+test test_o2a_register_subject_positive_and_negatives ... FAILED
+test test_o4_o5_publisher_management ... ok
+test test_o3_revoke_positive_and_all_negatives ... ok
+test test_o2_publish_positive_and_all_negatives ... ok
+test test_o6_o7_o8_o9_pause_and_ownership ... ok
+
+failures:
+
+---- test_o2a_register_subject_positive_and_negatives stdout ----
+
+thread 'test_o2a_register_subject_positive_and_negatives' (771144) panicked at programs/assessment_registry/tests/test_unit_ops.rs:282:5:
+assertion failed: send_tx(&mut env.svm,
+        &[ix_register_subject(env.payer.pubkey(), env.pub1.pubkey(),
+                        LOCAL_CHAIN_ID, env.token_a)], &env.payer,
+        &[&env.payer, &env.pub1]).is_err()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_o2a_register_subject_positive_and_negatives
+
+test result: FAILED. 6 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.04s
+
+error: test failed, to rerun pass `--test test_unit_ops`
+     Running tests/test_unit_security.rs (target/debug/deps/test_unit_security-b0bdf851ac012059)
+
+running 3 tests
+test test_prefunded_pda_creation_all_accounts ... ok
+test test_b13_account_substitutions ... ok
+test test_nf1_compute_units_litesvm ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.81s
+
+error: 1 target failed:
+    `--test test_unit_ops`

@@ -1,0 +1,14 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -397,9 +397,8 @@
+     )]
+     pub registry: Account<'info, Registry>,
+     #[account(
+-        seeds = [PUBLISHER_SEED, publisher.key().as_ref()],
++        seeds = [PUBLISHER_SEED, publisher_account.authority.as_ref()],
+         bump = publisher_account.bump,
+-        constraint = publisher_account.authority == publisher.key() @ ErrorCode::UnauthorizedPublisher,
+         constraint = publisher_account.active @ ErrorCode::UnauthorizedPublisher,
+         constraint = chain_id == registry.chain_id @ ErrorCode::InvalidChainId,
+         constraint = token != Pubkey::default() @ ErrorCode::InvalidTokenAddress,

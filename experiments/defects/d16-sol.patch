@@ -1,0 +1,13 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..0a357c9 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -383,7 +383,7 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+         if (index >= _subjects[key].count) {
+             revert NotFoundAssessment(chainId, token, index);
+         }
+-        Assessment storage assessment = _assessments[key][index];
++        Assessment storage assessment = _assessments[key][_subjects[key].count - 1];
+         hashMatches = assessment.reportHash == expectedHash;
+         revokeReason = assessment.revokeReason;
+         isRevoked = revokeReason != 0;

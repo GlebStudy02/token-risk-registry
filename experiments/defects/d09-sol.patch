@@ -1,0 +1,14 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..f42d7b3 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -183,9 +183,6 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+         bytes32 key = subjectKey(chainId, token);
+         SubjectState memory subject = _subjects[key];
+ 
+-        if (observedBlock < subject.lastObservedBlock) {
+-            revert ConflictObservedBlockOrder(observedBlock, subject.lastObservedBlock);
+-        }
+         if (expectedIndex != subject.count) {
+             revert ConflictUnexpectedIndex(expectedIndex, subject.count);
+         }

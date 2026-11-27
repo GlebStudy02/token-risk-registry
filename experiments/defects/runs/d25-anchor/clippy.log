@@ -1,0 +1,17 @@
+    Checking assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+warning: the `Err`-variant returned from this function is very large
+   --> programs/assessment_registry/tests/common/mod.rs:129:6
+    |
+129 | ) -> Result<TransactionMetadata, FailedTransactionMetadata> {
+    |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ the `Err`-variant is at least 200 bytes
+    |
+    = help: try reducing the size of `litesvm::types::FailedTransactionMetadata`, for example by boxing large elements or replacing it with `Box<litesvm::types::FailedTransactionMetadata>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#result_large_err
+    = note: `#[warn(clippy::result_large_err)]` on by default
+
+warning: `assessment_registry` (test "test_unit_security") generated 1 warning
+warning: `assessment_registry` (test "test_deploy_localnet") generated 1 warning (1 duplicate)
+warning: `assessment_registry` (test "test_proptest") generated 1 warning (1 duplicate)
+warning: `assessment_registry` (test "test_incident") generated 1 warning (1 duplicate)
+warning: `assessment_registry` (test "test_unit_ops") generated 1 warning (1 duplicate)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.79s

@@ -1,0 +1,19 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.50s
+     Running tests/test_proptest.rs (target/debug/deps/test_proptest-f7a5b665aef52d07)
+
+running 1 test
+
+thread 'proptest_invariants_i1_to_i10' (695484) panicked at programs/assessment_registry/tests/test_proptest.rs:449:10:
+called `Result::unwrap()` on an `Err` value: Fail(Reason("assertion failed: svm.get_account(&p_pda).is_none() at programs/assessment_registry/tests/test_proptest.rs:384"), [AddPublisher { caller: 0, target: 0 }])
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test proptest_invariants_i1_to_i10 ... FAILED
+
+failures:
+
+failures:
+    proptest_invariants_i1_to_i10
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.61s
+
+error: test failed, to rerun pass `--test test_proptest`

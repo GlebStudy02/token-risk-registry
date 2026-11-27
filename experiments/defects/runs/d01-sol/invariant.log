@@ -1,0 +1,75 @@
+No files changed, compilation skipped
+{"timestamp":1795800474,"event":"failure","invariant":"invariant_I6_PublisherWasActiveAtPublish","target":"test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest","reason":"assertion failed"}
+
+Ran 1 test for test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest
+[FAIL: assertion failed] invariant_I6_PublisherWasActiveAtPublish
+	[Sequence] (original: 36, shrunk: 1)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[0, 0, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+AssessmentRegistryInvariantTest invariants: 1/10 invariants broken
+[PASS] invariant_I10_BalanceIndependence
+[PASS] invariant_I1_CountMonotonicAndUnitStep
+[PASS] invariant_I2_ContiguousIndices
+[PASS] invariant_I3_ImmutablePublishedFields
+[PASS] invariant_I4_RevocationAtMostOnce
+[PASS] invariant_I5_ObservedBlocksOrderedAndNotFuture
+[FAIL: assertion failed] invariant_I6_PublisherWasActiveAtPublish
+[PASS] invariant_I7_PauseHaltsPublishingAndPublisherRevoke
+[PASS] invariant_I8_SingleNonZeroOwnerTwoStepOnly
+[PASS] invariant_I9_EventReplayedStateMatchesStorage
+ AssessmentRegistryInvariantTest invariants (runs: 256, calls: 12800, reverts: 0)
+
+╭-----------------+----------------------+-------+---------+----------╮
+| Contract        | Selector             | Calls | Reverts | Discards |
++=====================================================================+
+| RegistryHandler | actAcceptOwnership   | 1212  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actAddPublisher      | 1224  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actAdvanceBlock      | 1110  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actForceEth          | 1157  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actPause             | 1147  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actPublish           | 1152  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actRemovePublisher   | 1189  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actRenounceOwnership | 1121  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actRevoke            | 1185  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actTransferOwnership | 1152  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actUnpause           | 1151  | 0       | 0        |
+╰-----------------+----------------------+-------+---------+----------╯
+
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 11.84s (11.83s CPU time)
+
+Ran 1 test suite in 11.84s (11.84s CPU time): 0 tests passed, 1 failed, 0 skipped (1 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest
+[FAIL: assertion failed] invariant_I6_PublisherWasActiveAtPublish
+	[Sequence] (original: 36, shrunk: 1)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[0, 0, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+AssessmentRegistryInvariantTest invariants: 1/10 invariants broken
+[PASS] invariant_I10_BalanceIndependence
+[PASS] invariant_I1_CountMonotonicAndUnitStep
+[PASS] invariant_I2_ContiguousIndices
+[PASS] invariant_I3_ImmutablePublishedFields
+[PASS] invariant_I4_RevocationAtMostOnce
+[PASS] invariant_I5_ObservedBlocksOrderedAndNotFuture
+[FAIL: assertion failed] invariant_I6_PublisherWasActiveAtPublish
+[PASS] invariant_I7_PauseHaltsPublishingAndPublisherRevoke
+[PASS] invariant_I8_SingleNonZeroOwnerTwoStepOnly
+[PASS] invariant_I9_EventReplayedStateMatchesStorage
+ AssessmentRegistryInvariantTest invariants (runs: 256, calls: 12800, reverts: 0)
+
+Encountered a total of 1 failing tests, 0 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+
+Fuzz seed: 0x53706563747265526567697374727931 (use `--fuzz-seed` to reproduce)

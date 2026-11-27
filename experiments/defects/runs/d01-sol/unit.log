@@ -1,0 +1,81 @@
+No files changed, compilation skipped
+
+Ran 44 tests for test/AssessmentRegistry.t.sol:AssessmentRegistryTest
+[PASS] test_B11_RejectsEthAndIgnoresForcedBalance() (gas: 204344)
+[PASS] test_O10_GetAssessment_RevertNotFound() (gas: 18150)
+[PASS] test_O10_GetLatestAssessment_RevertNotFound() (gas: 17928)
+[PASS] test_O10_Reads_SuccessAndWorkOnPause() (gas: 465176)
+[PASS] test_O10_VerifyAssessment_RevertNotFound() (gas: 16739)
+[PASS] test_O1_Init_RevertInvalidInput_ZeroAdmin() (gas: 279424)
+[PASS] test_O1_Init_Success() (gas: 1298603)
+[PASS] test_O2_Publish_RevertConflict_CountOverflow() (gas: 122096)
+[PASS] test_O2_Publish_RevertConflict_ObservedBlockOrder() (gas: 194320)
+[PASS] test_O2_Publish_RevertConflict_UnexpectedIndex() (gas: 225013)
+[PASS] test_O2_Publish_RevertInvalidInput_FutureObservedBlock() (gas: 92102)
+[PASS] test_O2_Publish_RevertInvalidInput_InvalidRiskLevel() (gas: 91879)
+[PASS] test_O2_Publish_RevertInvalidInput_WrongChainId() (gas: 92233)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroMethodVersion() (gas: 91517)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroReportHash() (gas: 91087)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroToken() (gas: 89131)
+[PASS] test_O2_Publish_RevertPaused() (gas: 168338)
+[FAIL: Error != expected error: InvalidChainId(31337 [3.133e4], 31338 [3.133e4]) != UnauthorizedPublisher(0x49052147F5D97A723DEBdf07680fFFaDAd29A5dC)] test_O2_Publish_RevertUnauthorized_NotPublisher() (gas: 38693)
+[PASS] test_O2_Publish_Success() (gas: 668214)
+[PASS] test_O3_Revoke_ByAdmin_AndWhilePaused_Success() (gas: 406695)
+[PASS] test_O3_Revoke_ByPublisher_Success() (gas: 686757)
+[PASS] test_O3_Revoke_RevertConflict_AlreadyRevoked() (gas: 272155)
+[PASS] test_O3_Revoke_RevertInvalidInput_ReasonsAndKeys() (gas: 113552)
+[PASS] test_O3_Revoke_RevertNotFound() (gas: 41067)
+[PASS] test_O3_Revoke_RevertPaused_PublisherWhilePaused() (gas: 319947)
+[PASS] test_O3_Revoke_RevertUnauthorized() (gas: 340873)
+[PASS] test_O4_AddPublisher_RevertConflict_AlreadyActive() (gas: 87979)
+[PASS] test_O4_AddPublisher_RevertInvalidInput_ZeroAddress() (gas: 34453)
+[PASS] test_O4_AddPublisher_RevertUnauthorized() (gas: 37149)
+[PASS] test_O4_AddPublisher_Success_AlsoWhilePaused() (gas: 113082)
+[PASS] test_O5_RemovePublisher_RevertConflict_NotActive() (gas: 39441)
+[PASS] test_O5_RemovePublisher_RevertUnauthorized() (gas: 87860)
+[PASS] test_O5_RemovePublisher_Success_PreservesRecordsAndWorksOnPause() (gas: 261813)
+[PASS] test_O6_Pause_RevertConflict_AlreadyPaused() (gas: 84313)
+[PASS] test_O6_Pause_RevertUnauthorized() (gas: 34681)
+[PASS] test_O6_Pause_Success() (gas: 62291)
+[PASS] test_O7_Unpause_RevertConflict_NotPaused() (gas: 36288)
+[PASS] test_O7_Unpause_RevertUnauthorized() (gas: 84673)
+[PASS] test_O7_Unpause_Success() (gas: 88207)
+[PASS] test_O8_TransferOwnership_RevertUnauthorized() (gas: 37224)
+[PASS] test_O8_TransferOwnership_SuccessAndCancelOnPause() (gas: 165974)
+[PASS] test_O9_AcceptOwnership_RevertUnauthorized() (gas: 138307)
+[PASS] test_O9_AcceptOwnership_SuccessOnPause() (gas: 205931)
+[PASS] test_RenounceOwnership_AlwaysReverts() (gas: 21665)
+Suite result: FAILED. 43 passed; 1 failed; 0 skipped; finished in 6.42ms (6.33ms CPU time)
+
+Ran 1 test for test/AssessmentRegistry.incident.t.sol:AssessmentRegistryIncidentTest
+[FAIL: next call did not revert as expected] test_Incident_PublisherKeyCompromise_FullResponse() (gas: 1000589)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 35.31ms (5.26ms CPU time)
+
+Ran 12 tests for test/AssessmentRegistry.gas.t.sol:AssessmentRegistryGasTest
+[PASS] test_NF1_PublishGas_1st_100th_1000th() (gas: 82605633)
+[PASS] test_Snapshot_AcceptOwnership() (gas: 32107)
+[PASS] test_Snapshot_AddPublisher() (gas: 55803)
+[PASS] test_Snapshot_Pause() (gas: 55250)
+[PASS] test_Snapshot_Publish_1000th() (gas: 85521)
+[PASS] test_Snapshot_Publish_100th() (gas: 85565)
+[PASS] test_Snapshot_Publish_1st() (gas: 108819)
+[PASS] test_Snapshot_RemovePublisher() (gas: 35942)
+[PASS] test_Snapshot_Revoke_ByAdmin() (gas: 39143)
+[PASS] test_Snapshot_Revoke_ByPublisher() (gas: 43696)
+[PASS] test_Snapshot_TransferOwnership() (gas: 56084)
+[PASS] test_Snapshot_Unpause() (gas: 28797)
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 304.44ms (536.18ms CPU time)
+
+Ran 3 test suites in 305.79ms (346.17ms CPU time): 55 tests passed, 2 failed, 0 skipped (57 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/AssessmentRegistry.incident.t.sol:AssessmentRegistryIncidentTest
+[FAIL: next call did not revert as expected] test_Incident_PublisherKeyCompromise_FullResponse() (gas: 1000589)
+
+Encountered 1 failing test in test/AssessmentRegistry.t.sol:AssessmentRegistryTest
+[FAIL: Error != expected error: InvalidChainId(31337 [3.133e4], 31338 [3.133e4]) != UnauthorizedPublisher(0x49052147F5D97A723DEBdf07680fFFaDAd29A5dC)] test_O2_Publish_RevertUnauthorized_NotPublisher() (gas: 38693)
+
+Encountered a total of 2 failing tests, 55 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 2 failed tests
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger

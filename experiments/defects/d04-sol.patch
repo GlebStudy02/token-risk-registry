@@ -1,0 +1,14 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..c5284e0 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -248,9 +248,6 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+             if (!(_publishers[msg.sender] && assessment.publisher == msg.sender)) {
+                 revert UnauthorizedRevoker(msg.sender);
+             }
+-            if (paused()) {
+-                revert EnforcedPause();
+-            }
+         }
+ 
+         if (assessment.revokeReason != 0) {

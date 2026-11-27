@@ -1,0 +1,12 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -139,8 +139,6 @@
+             require_keys_eq!(pub_acc.authority, authority_key, ErrorCode::UnauthorizedRevoker);
+             require!(pub_acc.active, ErrorCode::UnauthorizedRevoker);
+             require_keys_eq!(assessment.publisher, authority_key, ErrorCode::UnauthorizedRevoker);
+-
+-            require!(!registry.paused, ErrorCode::PausedEnforced);
+         }
+ 
+         require!(assessment.revoke_reason == 0, ErrorCode::ConflictAlreadyRevoked);

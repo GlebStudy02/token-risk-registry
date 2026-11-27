@@ -1,0 +1,508 @@
+{
+  "d01-anchor": {
+    "tag": "d01-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 12.153
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.472
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 127.519
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.399
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.687
+    }
+  },
+  "d02-anchor": {
+    "tag": "d02-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 12.075
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 4.684
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 129.671
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.046
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.458
+    }
+  },
+  "d03-anchor": {
+    "tag": "d03-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 10.938
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 30.095
+    },
+    "proptest": {
+      "rc": 101,
+      "time_s": 35.332
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.141
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.452
+    }
+  },
+  "d04-anchor": {
+    "tag": "d04-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.314
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.058
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 127.707
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.052
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.771
+    }
+  },
+  "d05-anchor": {
+    "tag": "d05-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.64
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.047
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 127.93
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.108
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.995
+    }
+  },
+  "d06-anchor": {
+    "tag": "d06-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.587
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.084
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 127.944
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 1.994
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.323
+    }
+  },
+  "d07-anchor": {
+    "tag": "d07-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 12.651
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.143
+    },
+    "proptest": {
+      "rc": 101,
+      "time_s": 36.208
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.225
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.485
+    }
+  },
+  "d08-anchor": {
+    "tag": "d08-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.29
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 30.713
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 129.393
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.066
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.014
+    }
+  },
+  "d09-anchor": {
+    "tag": "d09-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.368
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 30.914
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 128.672
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 1.956
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.391
+    }
+  },
+  "d10-anchor": {
+    "tag": "d10-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.239
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.441
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 127.839
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.0
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.355
+    }
+  },
+  "d11-anchor": {
+    "tag": "d11-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.393
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 30.587
+    },
+    "proptest": {
+      "rc": 101,
+      "time_s": 8.185
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 1.893
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.573
+    }
+  },
+  "d12-anchor": {
+    "tag": "d12-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 12.061
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.374
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 128.152
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.112
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.367
+    }
+  },
+  "d13-anchor": {
+    "tag": "d13-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.684
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.882
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 127.54
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.127
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.424
+    }
+  },
+  "d17-anchor": {
+    "tag": "d17-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.258
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 4.652
+    },
+    "proptest": {
+      "rc": 101,
+      "time_s": 13.777
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 1.911
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.515
+    }
+  },
+  "d18-anchor": {
+    "tag": "d18-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.477
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 30.972
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 129.113
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 1.982
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.791
+    }
+  },
+  "d19-anchor": {
+    "tag": "d19-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 12.318
+    },
+    "unit": {
+      "rc": 0,
+      "time_s": 31.773
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 128.093
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 1.996
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.566
+    }
+  },
+  "d20-anchor": {
+    "tag": "d20-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 12.648
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.358
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 128.352
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.145
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.288
+    }
+  },
+  "d21-anchor": {
+    "tag": "d21-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.798
+    },
+    "unit": {
+      "rc": 0,
+      "time_s": 31.2
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 128.775
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 2.209
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.29
+    }
+  },
+  "d22-anchor": {
+    "tag": "d22-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 10.982
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 30.075
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 128.032
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 1.867
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.353
+    }
+  },
+  "d23-anchor": {
+    "tag": "d23-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 10.048
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 30.428
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 131.057
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 7.574
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.366
+    }
+  },
+  "d24-anchor": {
+    "tag": "d24-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.327
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 31.158
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 129.012
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 1.917
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.662
+    }
+  },
+  "d25-anchor": {
+    "tag": "d25-anchor",
+    "build": {
+      "rc": 0,
+      "time_s": 11.576
+    },
+    "unit": {
+      "rc": 101,
+      "time_s": 30.773
+    },
+    "proptest": {
+      "rc": 0,
+      "time_s": 129.149
+    },
+    "clippy": {
+      "rc": 0,
+      "time_s": 1.908
+    },
+    "radar": {
+      "rc": 1,
+      "time_s": 59.386
+    }
+  }
+}

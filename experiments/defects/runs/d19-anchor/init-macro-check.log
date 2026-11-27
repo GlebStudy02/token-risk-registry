@@ -1,0 +1,242 @@
+Program ID mismatch detected for program 'assessment_registry':
+  Keypair file has: BcNK3voawREqnYEhiUPHwazFr8dGupdfRY8DKWjkT79g
+  Source code has:  6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM
+
+Please run 'anchor keys sync' to update the program ID in your source code or use the '--ignore-keys' flag to skip this check.
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+error: bump targets should not be provided with init. Please use bump without a target.
+   --> programs/assessment_registry/src/lib.rs:373:9
+    |
+373 |         bump = bump
+    |         ^^^^
+
+error[E0277]: the trait bound `RegisterSubject<'_>: anchor_lang::Bumps` is not satisfied
+   --> programs/assessment_registry/src/lib.rs:53:14
+    |
+ 53 |         ctx: Context<RegisterSubject>,
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^ unsatisfied trait bound
+    |
+help: the trait `anchor_lang::Bumps` is not implemented for `RegisterSubject<'_>`
+   --> programs/assessment_registry/src/lib.rs:346:1
+    |
+346 | #[event_cpi]
+    | ^^^^^^^^^^^^
+    = help: the following other types implement trait `anchor_lang::Bumps`:
+              AcceptOwnership<'info>
+              AddPublisher<'info>
+              AdminAction<'info>
+              Initialize<'info>
+              Publish<'info>
+              RemovePublisher<'info>
+              Revoke<'info>
+              anchor_lang::system_program::AdvanceNonceAccount<'info>
+            and 13 others
+note: required by a bound in `anchor_lang::context::Context`
+   --> src/context.rs:26:0
+    = note: this error originates in the attribute macro `event_cpi` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0277]: the trait bound `RegisterSubject<'_>: anchor_lang::Bumps` is not satisfied
+   --> programs/assessment_registry/src/lib.rs:53:22
+    |
+ 53 |         ctx: Context<RegisterSubject>,
+    |                      ^^^^^^^^^^^^^^^ unsatisfied trait bound
+    |
+help: the trait `anchor_lang::Bumps` is not implemented for `RegisterSubject<'_>`
+   --> programs/assessment_registry/src/lib.rs:346:1
+    |
+346 | #[event_cpi]
+    | ^^^^^^^^^^^^
+    = help: the following other types implement trait `anchor_lang::Bumps`:
+              AcceptOwnership<'info>
+              AddPublisher<'info>
+              AdminAction<'info>
+              Initialize<'info>
+              Publish<'info>
+              RemovePublisher<'info>
+              Revoke<'info>
+              anchor_lang::system_program::AdvanceNonceAccount<'info>
+            and 13 others
+    = note: this error originates in the attribute macro `event_cpi` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0277]: the trait bound `RegisterSubject<'_>: anchor_lang::Bumps` is not satisfied
+   --> programs/assessment_registry/src/lib.rs:20:1
+    |
+ 20 | #[program]
+    | ^^^^^^^^^^ unsatisfied trait bound
+    |
+help: the trait `anchor_lang::Bumps` is not implemented for `RegisterSubject<'_>`
+   --> programs/assessment_registry/src/lib.rs:346:1
+    |
+346 | #[event_cpi]
+    | ^^^^^^^^^^^^
+    = help: the following other types implement trait `anchor_lang::Bumps`:
+              AcceptOwnership<'info>
+              AddPublisher<'info>
+              AdminAction<'info>
+              Initialize<'info>
+              Publish<'info>
+              RemovePublisher<'info>
+              Revoke<'info>
+              anchor_lang::system_program::AdvanceNonceAccount<'info>
+            and 13 others
+    = note: this error originates in the attribute macro `program` which comes from the expansion of the attribute macro `event_cpi` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0599]: no function or associated item named `try_accounts` found for struct `RegisterSubject<'info>` in the current scope
+   --> programs/assessment_registry/src/lib.rs:20:1
+    |
+ 20 | #[program]
+    | ^^^^^^^^^^ function or associated item not found in `RegisterSubject<'_>`
+...
+346 | #[event_cpi]
+    | ------------ function or associated item `try_accounts` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+    = note: the following trait defines an item `try_accounts`, perhaps you need to implement it:
+            candidate #1: `anchor_lang::Accounts`
+    = note: this error originates in the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0599]: no associated item named `__shorten_invariant_lifetime` found for struct `RegisterSubject<'info>` in the current scope
+   --> programs/assessment_registry/src/lib.rs:20:1
+    |
+ 20 | #[program]
+    | ^^^^^^^^^^ associated item not found in `RegisterSubject<'_>`
+...
+346 | #[event_cpi]
+    | ------------ associated item `__shorten_invariant_lifetime` not found for this struct
+    |
+    = note: this error originates in the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0277]: the trait bound `RegisterSubject<'_>: anchor_lang::Accounts<'_, _>` is not satisfied
+   --> programs/assessment_registry/src/lib.rs:20:1
+    |
+ 20 | #[program]
+    | ^^^^^^^^^^ unsatisfied trait bound
+    |
+help: the trait `anchor_lang::Accounts<'_, _>` is not implemented for `RegisterSubject<'_>`
+   --> programs/assessment_registry/src/lib.rs:346:1
+    |
+346 | #[event_cpi]
+    | ^^^^^^^^^^^^
+    = help: the following other types implement trait `anchor_lang::Accounts<'info, B>`:
+              `AcceptOwnership<'info>` implements `anchor_lang::Accounts<'info, AcceptOwnershipBumps>`
+              `AddPublisher<'info>` implements `anchor_lang::Accounts<'info, AddPublisherBumps>`
+              `AdminAction<'info>` implements `anchor_lang::Accounts<'info, AdminActionBumps>`
+              `Box<T>` implements `anchor_lang::Accounts<'info, B>`
+              `Initialize<'info>` implements `anchor_lang::Accounts<'info, InitializeBumps>`
+              `Option<T>` implements `anchor_lang::Accounts<'info, B>`
+              `Publish<'info>` implements `anchor_lang::Accounts<'info, PublishBumps>`
+              `RemovePublisher<'info>` implements `anchor_lang::Accounts<'info, RemovePublisherBumps>`
+            and 28 others
+note: required by a bound in `anchor_lang::context::Context::<'info, T>::new`
+   --> src/context.rs:59:4
+    = note: this error originates in the attribute macro `program` which comes from the expansion of the attribute macro `event_cpi` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0599]: no associated item named `__ANCHOR_IX_PARAM_COUNT` found for struct `RegisterSubject<'info>` in the current scope
+   --> programs/assessment_registry/src/lib.rs:20:1
+    |
+ 20 | #[program]
+    | ^^^^^^^^^^ associated item not found in `RegisterSubject<'_>`
+...
+346 | #[event_cpi]
+    | ------------ associated item `__ANCHOR_IX_PARAM_COUNT` not found for this struct
+    |
+    = note: this error originates in the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0599]: no associated item named `__anchor_validate_ix_arg_type_0` found for struct `RegisterSubject<'info>` in the current scope
+   --> programs/assessment_registry/src/lib.rs:54:19
+    |
+ 20 | #[program]
+    | ---------- in this attribute macro expansion
+...
+ 54 |         chain_id: u64,
+    |                   ^^^ associated item not found in `RegisterSubject<'_>`
+...
+346 | #[event_cpi]
+    | ------------ associated item `__anchor_validate_ix_arg_type_0` not found for this struct
+    |
+    = note: this error originates in the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0599]: no associated item named `__anchor_validate_ix_arg_type_1` found for struct `RegisterSubject<'info>` in the current scope
+   --> programs/assessment_registry/src/lib.rs:55:16
+    |
+ 20 | #[program]
+    | ---------- in this attribute macro expansion
+...
+ 55 |         token: Pubkey,
+    |                ^^^^^^ associated item not found in `RegisterSubject<'_>`
+...
+346 | #[event_cpi]
+    | ------------ associated item `__anchor_validate_ix_arg_type_1` not found for this struct
+    |
+    = note: this error originates in the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0599]: no associated item named `__anchor_validate_ix_arg_type_2` found for struct `RegisterSubject<'info>` in the current scope
+   --> programs/assessment_registry/src/lib.rs:56:15
+    |
+ 20 | #[program]
+    | ---------- in this attribute macro expansion
+...
+ 56 |         bump: u8,
+    |               ^^ associated item not found in `RegisterSubject<'_>`
+...
+346 | #[event_cpi]
+    | ------------ associated item `__anchor_validate_ix_arg_type_2` not found for this struct
+    |
+    = note: this error originates in the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0277]: the trait bound `RegisterSubject<'_>: anchor_lang::Bumps` is not satisfied in `anchor_lang::context::Context<'_, RegisterSubject<'_>>`
+   --> programs/assessment_registry/src/lib.rs:53:14
+    |
+ 53 |         ctx: Context<RegisterSubject>,
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^ unsatisfied trait bound
+    |
+help: within `anchor_lang::context::Context<'_, RegisterSubject<'_>>`, the trait `anchor_lang::Bumps` is not implemented for `RegisterSubject<'_>`
+   --> programs/assessment_registry/src/lib.rs:346:1
+    |
+346 | #[event_cpi]
+    | ^^^^^^^^^^^^
+    = help: the following other types implement trait `anchor_lang::Bumps`:
+              AcceptOwnership<'info>
+              AddPublisher<'info>
+              AdminAction<'info>
+              Initialize<'info>
+              Publish<'info>
+              RemovePublisher<'info>
+              Revoke<'info>
+              anchor_lang::system_program::AdvanceNonceAccount<'info>
+            and 13 others
+note: required because it appears within the type `anchor_lang::context::Context<'_, RegisterSubject<'_>>`
+   --> src/context.rs:26:11
+    = help: unsized fn params are gated as an unstable feature
+    = note: this error originates in the attribute macro `event_cpi` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: function arguments must have a statically known size, borrowed types always have a known size
+    |
+ 53 |         ctx: &Context<RegisterSubject>,
+    |              +
+
+error[E0277]: the trait bound `RegisterSubject<'_>: anchor_lang::Bumps` is not satisfied
+   --> programs/assessment_registry/src/lib.rs:63:24
+    |
+ 63 |         subject.bump = ctx.bumps.subject;
+    |                        ^^^^^^^^^ unsatisfied trait bound
+    |
+help: the trait `anchor_lang::Bumps` is not implemented for `RegisterSubject<'_>`
+   --> programs/assessment_registry/src/lib.rs:346:1
+    |
+346 | #[event_cpi]
+    | ^^^^^^^^^^^^
+    = help: the following other types implement trait `anchor_lang::Bumps`:
+              AcceptOwnership<'info>
+              AddPublisher<'info>
+              AdminAction<'info>
+              Initialize<'info>
+              Publish<'info>
+              RemovePublisher<'info>
+              Revoke<'info>
+              anchor_lang::system_program::AdvanceNonceAccount<'info>
+            and 13 others
+    = note: this error originates in the attribute macro `event_cpi` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+Some errors have detailed explanations: E0277, E0599.
+For more information about an error, try `rustc --explain E0277`.
+error: could not compile `assessment_registry` (lib) due to 14 previous errors

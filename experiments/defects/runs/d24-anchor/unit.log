@@ -1,0 +1,47 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.14s
+     Running tests/test_incident.rs (target/debug/deps/test_incident-13ba7640989bdf62)
+
+running 2 tests
+test test_incident_publisher_key_compromise_surfpool ... ignored
+test test_incident_publisher_key_compromise_litesvm ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.71s
+
+     Running tests/test_unit_ops.rs (target/debug/deps/test_unit_ops-ecc53b1963527225)
+
+running 7 tests
+test test_account_sizes_match_spec ... ok
+test test_o1_initialize_success_and_negatives ... FAILED
+test test_o2a_register_subject_positive_and_negatives ... ok
+test test_o4_o5_publisher_management ... ok
+test test_o2_publish_positive_and_all_negatives ... ok
+test test_o3_revoke_positive_and_all_negatives ... ok
+test test_o6_o7_o8_o9_pause_and_ownership ... ok
+
+failures:
+
+---- test_o1_initialize_success_and_negatives stdout ----
+
+thread 'test_o1_initialize_success_and_negatives' (780350) panicked at programs/assessment_registry/tests/common/mod.rs:437:19:
+expected transaction to fail: TransactionMetadata { signature: 3mdcotkv9vba8mPKJjrg1eCurDn9TemTBTZCHvsHvHYNh8o8SBjXKhiRz5HnXXH9cGPnNPy8zLz6GM8RPpgFWR1d, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: Initialize", "Program 11111111111111111111111111111111 invoke [2]", "Program 11111111111111111111111111111111 success", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [2]", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 419 of 187670 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM success", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 13412 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM success"], inner_instructions: [[InnerInstruction { instruction: CompiledInstruction { program_id_index: 3, accounts: [0, 2], data: [0, 0, 0, 0, 96, 77, 22, 0, 0, 0, 0, 0, 82, 0, 0, 0, 0, 0, 0, 0, 81, 113, 31, 59, 232, 114, 75, 44, 117, 220, 157, 108, 162, 169, 129, 163, 250, 247, 167, 171, 198, 155, 247, 90, 140, 240, 188, 111, 208, 163, 237, 118] }, stack_height: 2 }, InnerInstruction { instruction: CompiledInstruction { program_id_index: 5, accounts: [4], data: [228, 69, 165, 46, 81, 203, 154, 29, 172, 61, 205, 183, 250, 50, 38, 98, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 175, 33, 106, 252, 53, 210, 114, 63, 44, 13, 248, 236, 233, 101, 22, 253, 2, 47, 106, 173, 162, 26, 37, 98, 126, 51, 249, 252, 188, 54, 173, 118] }, stack_height: 2 }]], compute_units_consumed: 13412, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_o1_initialize_success_and_negatives
+
+test result: FAILED. 6 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.07s
+
+error: test failed, to rerun pass `--test test_unit_ops`
+     Running tests/test_unit_security.rs (target/debug/deps/test_unit_security-ef1c70e2cd162448)
+
+running 3 tests
+test test_prefunded_pda_creation_all_accounts ... ok
+test test_b13_account_substitutions ... ok
+test test_nf1_compute_units_litesvm ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 26.15s
+
+error: 1 target failed:
+    `--test test_unit_ops`
