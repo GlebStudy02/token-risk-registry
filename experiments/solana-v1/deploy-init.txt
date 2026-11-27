@@ -1,0 +1,13 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-solana-v1/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.63s
+     Running tests/test_deploy_localnet.rs (target/debug/deps/test_deploy_localnet-b3d75a01bae8cf9a)
+
+running 1 test
+DEPLOY_INIT_SIG=36n1gd7J68BAGsdfCKoEzYFkSpJWJmoRwwGRaYWrpUAfp8onZLJJgb9jhmrnC9cMM8oJNoQtBYxhkqH1JnwtXJ6d
+DEPLOY_CONFIG_PDA=FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD
+DEPLOY_EVENT_AUTHORITY=8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw
+DEPLOY_PROGRAM_ID=6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM
+test deploy_init_and_verify_live_rpc ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+
