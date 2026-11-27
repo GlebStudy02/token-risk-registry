@@ -1,0 +1,19 @@
+Mollusk compatibility attempts on Anchor 1.2.2 + Solana CLI (Agave) 4.1.2 (2026-11-27):
+
+Attempt 1: mollusk-svm = "0.17.1"
+Result: Compile failure in dependency graph.
+Error: solana-slot-hashes v3.1.0 (pulled by anchor-lang 1.2.2) expects wincode v0.5.5,
+while mollusk-svm v0.17.1 (Agave 4.4.1) pulls wincode v0.6.1:
+  error[E0277]: the trait bound `solana_hash::Hash: SchemaWrite<__WincodeConfig>` is not satisfied
+  note: there are multiple different versions of crate `wincode` in the dependency graph (0.5.5 vs 0.6.1)
+
+Attempt 2: mollusk-svm = "~0.10" (0.10.3, exact version from `anchor init --test-template mollusk`)
+Result: Compiled in isolated crate, failed at runtime loading target/deploy/assessment_registry.so.
+Error: mollusk-svm-0.10.3/src/program.rs:164:18:
+  FailedToParse("invalid file header")
+Cause: solana-cli 4.1.2 (cargo-build-sbf) compiles sBPF v3 ELF (readelf Flags: 0x3, CPU Version: 3),
+whereas mollusk-svm 0.10.3 embeds solana-sbpf v0.13.1 (Agave 3.1.14) which does not parse sBPF v3 headers.
+
+Fallback applied per task instructions: Compute Units measured directly via LiteSVM 0.15.0
+(`TransactionMetadata::compute_units_consumed`, which embeds solana-sbpf v0.21.0 / Agave 4.1.2)
+in `programs/assessment_registry/tests/test_unit_security.rs::test_nf1_compute_units_litesvm`.

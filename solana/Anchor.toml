@@ -7,7 +7,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-probe = "5AiQYgdeL5bqBtKzsxoLLYD5CHR4n7mEhrq9PtgVrccw"
+assessment_registry = "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM"
 
 [provider]
 cluster = "localnet"
@@ -15,5 +15,3 @@ wallet = "~/.config/solana/id.json"
 
 [scripts]
 test = "cargo test"
-
-[hooks]

@@ -1,0 +1,1491 @@
+{
+  "address": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+  "metadata": {
+    "name": "assessment_registry",
+    "version": "1.0.0",
+    "spec": "0.1.0",
+    "description": "Token risk assessment registry on Solana (Anchor 1.2.2)"
+  },
+  "instructions": [
+    {
+      "name": "accept_ownership",
+      "docs": [
+        "O9: Accept nominated administrator rights."
+      ],
+      "discriminator": [
+        172,
+        23,
+        43,
+        13,
+        238,
+        213,
+        85,
+        150
+      ],
+      "accounts": [
+        {
+          "name": "new_admin",
+          "signer": true
+        },
+        {
+          "name": "registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "add_publisher",
+      "docs": [
+        "O4: Add (or reactivate) an authorized publisher (P-11, P-13). Works while paused (B9)."
+      ],
+      "discriminator": [
+        38,
+        8,
+        234,
+        44,
+        75,
+        29,
+        163,
+        146
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "admin",
+          "signer": true
+        },
+        {
+          "name": "registry",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "publisher_account",
+          "docs": [
+            "are validated explicitly in add_publisher to support both first creation and reactivation",
+            "without init_if_needed (P-9, P-11, B13)."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  117,
+                  98,
+                  108,
+                  105,
+                  115,
+                  104,
+                  101,
+                  114
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "publisher"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": [
+        {
+          "name": "publisher",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "initialize",
+      "docs": [
+        "O1: Initialize the registry. Only the program upgrade authority may call this (P-10, B10)."
+      ],
+      "discriminator": [
+        175,
+        175,
+        109,
+        31,
+        13,
+        152,
+        155,
+        237
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "upgrade_authority",
+          "signer": true
+        },
+        {
+          "name": "registry_program",
+          "address": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM"
+        },
+        {
+          "name": "program_data"
+        },
+        {
+          "name": "registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": [
+        {
+          "name": "initial_admin",
+          "type": "pubkey"
+        },
+        {
+          "name": "chain_id",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "pause",
+      "docs": [
+        "O6: Pause publishing, subject registration, and publisher-initiated revocations (B9)."
+      ],
+      "discriminator": [
+        211,
+        22,
+        221,
+        251,
+        74,
+        121,
+        193,
+        47
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "signer": true
+        },
+        {
+          "name": "registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "publish",
+      "docs": [
+        "O2: Publish a new immutable assessment record for a registered token (P-8, P-12, P-13)."
+      ],
+      "discriminator": [
+        129,
+        177,
+        182,
+        160,
+        184,
+        224,
+        219,
+        5
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "publisher",
+          "signer": true
+        },
+        {
+          "name": "registry",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "publisher_account",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  117,
+                  98,
+                  108,
+                  105,
+                  115,
+                  104,
+                  101,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "publisher"
+              }
+            ]
+          }
+        },
+        {
+          "name": "subject",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  117,
+                  98,
+                  106,
+                  101,
+                  99,
+                  116
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "chain_id"
+              },
+              {
+                "kind": "arg",
+                "path": "token"
+              }
+            ]
+          }
+        },
+        {
+          "name": "assessment",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  97,
+                  115,
+                  115,
+                  101,
+                  115,
+                  115,
+                  109,
+                  101,
+                  110,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "subject"
+              },
+              {
+                "kind": "arg",
+                "path": "expected_index"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": [
+        {
+          "name": "chain_id",
+          "type": "u64"
+        },
+        {
+          "name": "token",
+          "type": "pubkey"
+        },
+        {
+          "name": "expected_index",
+          "type": "u32"
+        },
+        {
+          "name": "report_hash",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "risk_level",
+          "type": "u8"
+        },
+        {
+          "name": "method_version",
+          "type": "u16"
+        },
+        {
+          "name": "observed_slot",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "register_subject",
+      "docs": [
+        "O2a: Create a subject (token) account before the first assessment publication (P-9, P-13)."
+      ],
+      "discriminator": [
+        27,
+        80,
+        45,
+        52,
+        149,
+        93,
+        65,
+        67
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "publisher",
+          "signer": true
+        },
+        {
+          "name": "registry",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "publisher_account",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  117,
+                  98,
+                  108,
+                  105,
+                  115,
+                  104,
+                  101,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "publisher"
+              }
+            ]
+          }
+        },
+        {
+          "name": "subject",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  117,
+                  98,
+                  106,
+                  101,
+                  99,
+                  116
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "chain_id"
+              },
+              {
+                "kind": "arg",
+                "path": "token"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": [
+        {
+          "name": "chain_id",
+          "type": "u64"
+        },
+        {
+          "name": "token",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "remove_publisher",
+      "docs": [
+        "O5: Deactivate a publisher without closing the account (P-11, I10). Works while paused (B9)."
+      ],
+      "discriminator": [
+        91,
+        64,
+        158,
+        101,
+        76,
+        157,
+        68,
+        102
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "signer": true
+        },
+        {
+          "name": "registry",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "publisher_account",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  117,
+                  98,
+                  108,
+                  105,
+                  115,
+                  104,
+                  101,
+                  114
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "publisher"
+              }
+            ]
+          }
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": [
+        {
+          "name": "publisher",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "revoke",
+      "docs": [
+        "O3: Revoke an existing assessment. Admin may revoke any record (even while paused, B9/P-6);",
+        "an active publisher may revoke only their own record and only when unpaused (B8/B9)."
+      ],
+      "discriminator": [
+        170,
+        23,
+        31,
+        34,
+        133,
+        173,
+        93,
+        242
+      ],
+      "accounts": [
+        {
+          "name": "authority",
+          "signer": true
+        },
+        {
+          "name": "registry",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "subject",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  117,
+                  98,
+                  106,
+                  101,
+                  99,
+                  116
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "chain_id"
+              },
+              {
+                "kind": "arg",
+                "path": "token"
+              }
+            ]
+          }
+        },
+        {
+          "name": "assessment",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  97,
+                  115,
+                  115,
+                  101,
+                  115,
+                  115,
+                  109,
+                  101,
+                  110,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "subject"
+              },
+              {
+                "kind": "arg",
+                "path": "index"
+              }
+            ]
+          }
+        },
+        {
+          "name": "publisher_account",
+          "optional": true
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": [
+        {
+          "name": "chain_id",
+          "type": "u64"
+        },
+        {
+          "name": "token",
+          "type": "pubkey"
+        },
+        {
+          "name": "index",
+          "type": "u32"
+        },
+        {
+          "name": "reason",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "name": "transfer_ownership",
+      "docs": [
+        "O8: Nominate a successor admin (two-step transfer; Pubkey::default() cancels proposal)."
+      ],
+      "discriminator": [
+        65,
+        177,
+        215,
+        73,
+        53,
+        45,
+        99,
+        47
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "signer": true
+        },
+        {
+          "name": "registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": [
+        {
+          "name": "new_admin",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "unpause",
+      "docs": [
+        "O7: Unpause the registry."
+      ],
+      "discriminator": [
+        169,
+        144,
+        4,
+        38,
+        10,
+        141,
+        188,
+        255
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "signer": true
+        },
+        {
+          "name": "registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "program"
+        }
+      ],
+      "args": []
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Assessment",
+      "discriminator": [
+        117,
+        114,
+        11,
+        171,
+        133,
+        118,
+        203,
+        33
+      ]
+    },
+    {
+      "name": "Publisher",
+      "discriminator": [
+        86,
+        152,
+        93,
+        215,
+        234,
+        89,
+        232,
+        104
+      ]
+    },
+    {
+      "name": "Registry",
+      "discriminator": [
+        47,
+        174,
+        110,
+        246,
+        184,
+        182,
+        252,
+        218
+      ]
+    },
+    {
+      "name": "Subject",
+      "discriminator": [
+        52,
+        161,
+        41,
+        165,
+        202,
+        238,
+        138,
+        166
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "AssessmentPublished",
+      "discriminator": [
+        89,
+        227,
+        146,
+        146,
+        123,
+        183,
+        90,
+        217
+      ]
+    },
+    {
+      "name": "AssessmentRevoked",
+      "discriminator": [
+        63,
+        130,
+        134,
+        87,
+        108,
+        111,
+        104,
+        232
+      ]
+    },
+    {
+      "name": "OwnershipTransferStarted",
+      "discriminator": [
+        183,
+        253,
+        239,
+        246,
+        140,
+        179,
+        133,
+        105
+      ]
+    },
+    {
+      "name": "OwnershipTransferred",
+      "discriminator": [
+        172,
+        61,
+        205,
+        183,
+        250,
+        50,
+        38,
+        98
+      ]
+    },
+    {
+      "name": "Paused",
+      "discriminator": [
+        172,
+        248,
+        5,
+        253,
+        49,
+        255,
+        255,
+        232
+      ]
+    },
+    {
+      "name": "PublisherAdded",
+      "discriminator": [
+        121,
+        240,
+        153,
+        141,
+        180,
+        107,
+        200,
+        10
+      ]
+    },
+    {
+      "name": "PublisherRemoved",
+      "discriminator": [
+        171,
+        116,
+        181,
+        171,
+        91,
+        213,
+        37,
+        135
+      ]
+    },
+    {
+      "name": "SubjectRegistered",
+      "discriminator": [
+        137,
+        23,
+        186,
+        146,
+        58,
+        113,
+        187,
+        100
+      ]
+    },
+    {
+      "name": "Unpaused",
+      "discriminator": [
+        156,
+        150,
+        47,
+        174,
+        120,
+        216,
+        93,
+        117
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "UnauthorizedInitializer",
+      "msg": "Unauthorized: caller is not the program upgrade authority"
+    },
+    {
+      "code": 6001,
+      "name": "UnauthorizedAdmin",
+      "msg": "Unauthorized: caller is not the registry administrator"
+    },
+    {
+      "code": 6002,
+      "name": "UnauthorizedPublisher",
+      "msg": "Unauthorized: caller is not an active publisher"
+    },
+    {
+      "code": 6003,
+      "name": "UnauthorizedRevoker",
+      "msg": "Unauthorized: caller is neither admin nor active publisher of this assessment"
+    },
+    {
+      "code": 6004,
+      "name": "UnauthorizedPendingAdmin",
+      "msg": "Unauthorized: caller is not the nominated pending administrator"
+    },
+    {
+      "code": 6005,
+      "name": "PausedEnforced",
+      "msg": "Paused: registry is currently paused"
+    },
+    {
+      "code": 6006,
+      "name": "InvalidAdminAddress",
+      "msg": "InvalidInput: administrator address cannot be zero"
+    },
+    {
+      "code": 6007,
+      "name": "InvalidChainId",
+      "msg": "InvalidInput: chain_id does not match registry chain_id or is zero"
+    },
+    {
+      "code": 6008,
+      "name": "InvalidTokenAddress",
+      "msg": "InvalidInput: token mint address cannot be zero"
+    },
+    {
+      "code": 6009,
+      "name": "InvalidReportHash",
+      "msg": "InvalidInput: report hash cannot be all zeros"
+    },
+    {
+      "code": 6010,
+      "name": "InvalidMethodVersion",
+      "msg": "InvalidInput: method version cannot be zero"
+    },
+    {
+      "code": 6011,
+      "name": "InvalidRiskLevel",
+      "msg": "InvalidInput: risk level out of valid range (0..=5)"
+    },
+    {
+      "code": 6012,
+      "name": "InvalidObservedSlot",
+      "msg": "InvalidInput: observed slot cannot exceed current cluster slot"
+    },
+    {
+      "code": 6013,
+      "name": "InvalidRevokeReason",
+      "msg": "InvalidInput: revoke reason out of valid range (1..=4)"
+    },
+    {
+      "code": 6014,
+      "name": "InvalidPublisherAddress",
+      "msg": "InvalidInput: publisher address cannot be zero"
+    },
+    {
+      "code": 6015,
+      "name": "ConflictObservedSlotOrder",
+      "msg": "Conflict: observed slot cannot be less than last observed slot"
+    },
+    {
+      "code": 6016,
+      "name": "ConflictUnexpectedIndex",
+      "msg": "Conflict: expected index does not match subject assessment count"
+    },
+    {
+      "code": 6017,
+      "name": "ConflictCountOverflow",
+      "msg": "Conflict: assessment count overflow"
+    },
+    {
+      "code": 6018,
+      "name": "ConflictAlreadyRevoked",
+      "msg": "Conflict: assessment is already revoked"
+    },
+    {
+      "code": 6019,
+      "name": "ConflictPublisherAlreadyActive",
+      "msg": "Conflict: publisher is already active"
+    },
+    {
+      "code": 6020,
+      "name": "ConflictPublisherNotActive",
+      "msg": "Conflict: publisher is not active"
+    },
+    {
+      "code": 6021,
+      "name": "ConflictAlreadyPaused",
+      "msg": "Conflict: registry is already paused"
+    },
+    {
+      "code": 6022,
+      "name": "ConflictNotPaused",
+      "msg": "Conflict: registry is not paused"
+    },
+    {
+      "code": 6023,
+      "name": "InvalidAccountOwner",
+      "msg": "InvalidAccount: unexpected account owner"
+    },
+    {
+      "code": 6024,
+      "name": "InvalidAccountBinding",
+      "msg": "InvalidAccount: account fields do not match instruction arguments"
+    }
+  ],
+  "types": [
+    {
+      "name": "Assessment",
+      "docs": [
+        "8 (discriminator) + 32 + 4 + 32 + 32 + 8 + 2 + 1 + 1 + 1 = 121 bytes."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "subject",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          },
+          {
+            "name": "report_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "publisher",
+            "type": "pubkey"
+          },
+          {
+            "name": "observed_slot",
+            "type": "u64"
+          },
+          {
+            "name": "method_version",
+            "type": "u16"
+          },
+          {
+            "name": "risk_level",
+            "type": "u8"
+          },
+          {
+            "name": "revoke_reason",
+            "type": "u8"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AssessmentPublished",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "chain_id",
+            "type": "u64"
+          },
+          {
+            "name": "token",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          },
+          {
+            "name": "report_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "risk_level",
+            "type": "u8"
+          },
+          {
+            "name": "method_version",
+            "type": "u16"
+          },
+          {
+            "name": "observed_slot",
+            "type": "u64"
+          },
+          {
+            "name": "publisher",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AssessmentRevoked",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "chain_id",
+            "type": "u64"
+          },
+          {
+            "name": "token",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          },
+          {
+            "name": "reason",
+            "type": "u8"
+          },
+          {
+            "name": "revoker",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OwnershipTransferStarted",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "previous_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "new_owner",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OwnershipTransferred",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "previous_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "new_owner",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Paused",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "account",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Publisher",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "active",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PublisherAdded",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "publisher",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PublisherRemoved",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "publisher",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Registry",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "admin",
+            "type": "pubkey"
+          },
+          {
+            "name": "pending_admin",
+            "type": "pubkey"
+          },
+          {
+            "name": "paused",
+            "type": "bool"
+          },
+          {
+            "name": "chain_id",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Subject",
+      "docs": [
+        "8 (discriminator) + 8 + 32 + 4 + 8 + 1 = 61 bytes."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "chain_id",
+            "type": "u64"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "count",
+            "type": "u32"
+          },
+          {
+            "name": "last_observed_slot",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SubjectRegistered",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "chain_id",
+            "type": "u64"
+          },
+          {
+            "name": "token",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Unpaused",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "account",
+            "type": "pubkey"
+          }
+        ]
+      }
+    }
+  ]
+}

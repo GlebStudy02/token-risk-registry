@@ -1,0 +1,3 @@
+Deploying program: assessment_registry
+Program ID: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM
+Skipping IDL deployment on localnet

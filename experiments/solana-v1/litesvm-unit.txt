@@ -1,0 +1,33 @@
+
+running 7 tests
+test test_account_sizes_match_spec ... ok
+test test_o1_initialize_success_and_negatives ... ok
+test test_o2a_register_subject_positive_and_negatives ... ok
+test test_o2_publish_positive_and_all_negatives ... ok
+test test_o3_revoke_positive_and_all_negatives ... ok
+test test_o4_o5_publisher_management ... ok
+test test_o6_o7_o8_o9_pause_and_ownership ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.36s
+
+
+running 3 tests
+test test_prefunded_pda_creation_all_accounts ... ok
+test test_b13_account_substitutions ... ok
+CU_SUMMARY initialize=13441
+CU_SUMMARY add_publisher=15035
+CU_SUMMARY register_subject=14532
+CU_SUMMARY publish_1st=20584
+CU_SUMMARY publish_100th=17584
+CU_SUMMARY publish_1000th=19084
+CU_SUMMARY revoke_by_publisher=17589
+CU_SUMMARY revoke_by_admin=11208
+CU_SUMMARY pause=5933
+CU_SUMMARY unpause=5937
+CU_SUMMARY remove_publisher=7926
+CU_SUMMARY transfer_ownership=6473
+CU_SUMMARY accept_ownership=6456
+test test_nf1_compute_units_litesvm ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 26.14s
+
