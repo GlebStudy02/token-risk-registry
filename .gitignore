@@ -68,3 +68,5 @@ desktop.ini
 .vscode/*
 !.vscode/extensions.json
 *.swp
+
+.surfpool/
