@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Unconstrained UncheckedAccount",
+        "description": "UncheckedAccount fields bypass Anchor's ownership and type validation, so without an address, owner, seeds, or constraint attribute a caller can substitute an arbitrary account into the instruction.",
+        "severity": "High",
+        "certainty": "Medium",
+        "locations": [
+            "/root/trr-tooling-check/solana/programs/probe/src/lib.rs:52:20-36"
+        ]
+    },
+    {
+        "name": "Missing Signer Check",
+        "description": "When an instruction does not verify that a caller signed the transaction, any account may be passed in its place. Anchor proves this with a Signer field, or the handler can check is_signer directly.",
+        "severity": "Low",
+        "certainty": "Low",
+        "locations": [
+            "/root/trr-tooling-check/solana/programs/probe/src/lib.rs:49:3-9"
+        ]
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Missing Owner Check",
+        "description": "Deserializing or unpacking a raw account's data without verifying the account is owned by the expected program lets a caller substitute an attacker-controlled account with a compatible layout. The account's owner should be checked against the program ID, or the account should be typed as Anchor's Account<T> which validates it.",
+        "severity": "Low",
+        "certainty": "Low",
+        "locations": [
+            "/root/trr-tooling-check/solana/programs/probe/src/lib.rs:35:3-9"
+        ]
+    },
+    {
+        "name": "Type Cosplay",
+        "description": "Type cosplay vulnerability occurs when a program fails to validate that an account is of the expected type, allowing malicious accounts to masquerade as legitimate program accounts.",
+        "severity": "Low",
+        "certainty": "Low",
+        "locations": [
+            "/root/trr-tooling-check/solana/programs/probe/src/lib.rs:21:36-51"
+        ]
+    }
+]

@@ -1,0 +1,23 @@
+   Compiling probe v0.1.0 (/root/trr-tooling-check/solana/programs/probe)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.77s
+     Running tests/test_proptest.rs (target/debug/deps/test_proptest-55da2333ffcfe371)
+
+running 1 test
+
+thread 'proptest_probe_sequences' (29047) panicked at programs/probe/tests/test_proptest.rs:167:10:
+called `Result::unwrap()` on an `Err` value: Fail(Reason("assertion failed: `(left == right)` \n  left: `2`, \n right: `1`: counter value 2 != expected 1 at programs/probe/tests/test_proptest.rs:151"), [Init { actor: 0 }, Increment { target: 0, signer: 0 }])
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test proptest_probe_sequences ... FAILED
+
+failures:
+
+failures:
+    proptest_probe_sequences
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.31s
+
+error: test failed, to rerun pass `--test test_proptest`
+
+real	0m5.169s
+user	0m4.751s
+sys	0m1.360s

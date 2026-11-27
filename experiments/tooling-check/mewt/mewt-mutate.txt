@@ -1,0 +1,19 @@
+ Generating mutants for targets: ["programs/probe/src"]
+   Saved mutant: [ER 1] Line 3: 'declare_id!("5AiQYgdeL5bqBtKzsxoLLYD5CHR4n7mEhrq9PtgVrccw");' -> 'assert!(false);'
+   Saved mutant: [ER 2] Line 12: 'let counter = &mut ctx.accounts.counter;' -> 'assert!(false);'
+   Saved mutant: [ER 3] Line 13: 'counter.authority = ctx.accounts.authority.key();' -> 'assert!(false);'
+   Saved mutant: [ER 4] Line 14: 'counter.value = 0;' -> 'assert!(false);'
+   Saved mutant: [ER 5] Line 15: 'counter.bump = ctx.bumps.counter;' -> 'assert!(false);'
+   Saved mutant: [ER 6] Line 20: 'let counter = &mut ctx.accounts.counter;' -> 'assert!(false);'
+   Saved mutant: [ER 7] Lines 21-24: 'counter.value = counter\n .value\n .checked_add(1)\n .ok_or(ErrorCode::CounterOverflow)?;' -> 'assert!(false);'
+   Saved mutant: [ER 8] Lines 25-28: 'emit_cpi!(CounterIncremented {\n authority: counter.authority,\n value: counter.value,\n });' -> 'assert!(false);'
+   Saved mutant: [CR 9] Line 3: 'declare_id!("5AiQYgdeL5bqBtKzsxoLLYD5CHR4n7mEhrq9PtgVrccw");' -> '/* declare_id!("5AiQYgdeL5bqBtKzsxoLLYD5CHR4n7mEhrq9PtgVrccw"); */'
+   Saved mutant: [CR 10] Line 12: 'let counter = &mut ctx.accounts.counter;' -> '/* let counter = &mut ctx.accounts.counter; */'
+   Saved mutant: [CR 11] Line 13: 'counter.authority = ctx.accounts.authority.key();' -> '/* counter.authority = ctx.accounts.authority.key(); */'
+   Saved mutant: [CR 12] Line 14: 'counter.value = 0;' -> '/* counter.value = 0; */'
+   Saved mutant: [CR 13] Line 15: 'counter.bump = ctx.bumps.counter;' -> '/* counter.bump = ctx.bumps.counter; */'
+   Saved mutant: [CR 14] Line 20: 'let counter = &mut ctx.accounts.counter;' -> '/* let counter = &mut ctx.accounts.counter; */'
+   Saved mutant: [CR 15] Lines 21-24: 'counter.value = counter\n .value\n .checked_add(1)\n .ok_or(ErrorCode::CounterOverflow)?;' -> '/* counter.value = counter\n .value\n .checked_add(1)\n .ok_or(ErrorCode::CounterOverflow)?; */'
+   Saved mutant: [CR 16] Lines 25-28: 'emit_cpi!(CounterIncremented {\n authority: counter.authority,\n value: counter.value,\n });' -> '/* emit_cpi!(CounterIncremented {\n authority: counter.authority,\n value: counter.value,\n }); */'
+ programs/probe/src/lib.rs (rust): 8 high, 8 medium, 0 low severity mutants
+ Successfully generated 16 and saved 16 new mutants for 1 target(s)

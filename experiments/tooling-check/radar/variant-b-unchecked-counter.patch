@@ -1,0 +1,34 @@
+--- /tmp/probe_lib_clean.rs	2026-11-27 11:07:03.045697321 +0000
++++ solana/programs/probe/src/lib.rs	2026-11-27 11:07:56.737509012 +0000
+@@ -17,11 +17,13 @@
+     }
+ 
+     pub fn increment(ctx: Context<Increment>) -> Result<()> {
+-        let counter = &mut ctx.accounts.counter;
++        let mut data = ctx.accounts.counter.try_borrow_mut_data()?;
++        let mut counter = Counter::try_deserialize(&mut &data[..])?;
+         counter.value = counter
+             .value
+             .checked_add(1)
+             .ok_or(ErrorCode::CounterOverflow)?;
++        counter.try_serialize(&mut &mut data[..])?;
+         emit_cpi!(CounterIncremented {
+             authority: counter.authority,
+             value: counter.value,
+@@ -49,13 +51,9 @@
+ #[derive(Accounts)]
+ pub struct Increment<'info> {
+     pub authority: Signer<'info>,
+-    #[account(
+-        mut,
+-        seeds = [COUNTER_SEED, authority.key().as_ref()],
+-        bump = counter.bump,
+-        has_one = authority
+-    )]
+-    pub counter: Account<'info, Counter>,
++    /// CHECK: intentional unchecked Counter without owner check for Radar
++    #[account(mut)]
++    pub counter: AccountInfo<'info>,
+ }
+ 
+ #[account]

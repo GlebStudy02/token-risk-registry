@@ -1,0 +1,117 @@
+=== Versions ===
+rustc 1.99.1 (58cf8f9c3 2026-10-13)
+solana-cli 4.1.2 (src:182084b8; feat:c763ae0a, client:Agave)
+anchor-cli 1.2.2
+Trident 0.12.0
+=== trident init ===
+Initialize Trident in the current Anchor workspace.
+
+Usage: 
+Trident will skip initialization if Trident.toml already exists.
+
+Options:
+  -f, --force                Force Trident initialization. Trident dependencies will be updated based on the version of Trident CLI.
+  -s, --skip-build           Skip building the program before initializing Trident.
+  -p, --program-name <FILE>  Specify the name of the program for which fuzz test will be generated.
+  -t, --test-name <NAME>     Name of the fuzz test to initialize.
+  -h, --help                 Print help
+   Compiling probe v0.1.0 (/tmp/trident-probe/programs/probe)
+    Finished `release` profile [optimized] target(s) in 2.67s
+   Compiling probe v0.1.0 (/tmp/trident-probe/programs/probe)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.83s
+     Running unittests src/lib.rs (/tmp/trident-probe/target/debug/deps/probe-6e3428cb955c974c)
+     Running tests/test_probe.rs (/tmp/trident-probe/target/debug/deps/test_probe-d4ed3e16c4dacaee)
+     Running tests/test_proptest.rs (/tmp/trident-probe/target/debug/deps/test_proptest-fbeea10bff9492fe)
+info: syncing channel updates for nightly-x86_64-unknown-linux-gnu
+info: latest update on 2026-11-26 for version 1.102.0-nightly (6c709eb42 2026-11-25)
+info: downloading 6 components
+warn: the missing active toolchain `nightly-x86_64-unknown-linux-gnu` has been auto-installed
+warn: this might cause rustup commands to take longer time to finish than expected
+info: you may opt out with `RUSTUP_AUTO_INSTALL=0` or `rustup set auto-install disable`
+[92mFinished[0m [trident-tests/fuzz_0/test_fuzz.rs] created
+[92mFinished[0m [trident-tests/fuzz_0/types.rs] created
+[92mFinished[0m [trident-tests/fuzz_0/fuzz_accounts.rs] created
+[92mFinished[0m [trident-tests/Cargo.toml] created
+[92mFinished[0m [trident-tests/Trident.toml] created
+[92mFinished[0m [.vscode/settings.json] created
+
+
+               [1m[4mHOW TO START FUZZING[0m
+
+[4m1. Initialize [0m[1m[4mTrident[0m
+
+Navigate to the project directory and run:
+
+[48;5;235m[38;5;249mtrident init[49m[39m
+
+[4m2. Write Fuzz Test[0m
+
+In order to start fuzzing, you need to guide the 
+fuzzer to use correct and meaningful instruction 
+inputs. Trident also provides various features to 
+tailor your fuzz tests to your specific needs, 
+behavior, and use cases. To learn more, check out 
+the documentation.
+
+[4m3. Run Fuzz Test[0m
+
+You can run the fuzz test using Trident's built-in
+fuzzing engine:
+
+[48;5;235m[38;5;249mtrident fuzz run <FUZZ_TARGET>[49m[39m
+
+[4m4. Debugging[0m
+
+To debug your program using a specific seed, run:
+
+[48;5;235m[38;5;249mtrident fuzz debug <FUZZ_TARGET> <SEED>[49m[39m
+
+[4mResources[0m
+
+- Use the [48;5;235m[38;5;249m--help[49m[39m flag for more information
+- Documentation: 
+https://ackee.xyz/trident/docs/latest/
+=== Directory after trident init ===
+total 156
+drwxr-xr-x  7 root root   4096 Nov 27 11:09 .
+drwxrwxrwt 13 root root   4096 Nov 27 11:09 ..
+-rw-r--r--  1 root root     77 Nov 27 10:52 .gitignore
+-rw-r--r--  1 root root     61 Nov 27 10:52 .prettierignore
+drwxr-xr-x  2 root root   4096 Nov 27 11:09 .vscode
+-rw-r--r--  1 root root    274 Nov 27 10:52 Anchor.toml
+-rw-r--r--  1 root root 110517 Nov 27 10:53 Cargo.lock
+-rw-r--r--  1 root root    277 Nov 27 10:52 Cargo.toml
+drwxr-xr-x  2 root root   4096 Nov 27 10:52 app
+drwxr-xr-x  3 root root   4096 Nov 27 10:52 programs
+-rw-r--r--  1 root root    918 Nov 27 10:52 security.json
+drwxr-xr-x  9 root root   4096 Nov 27 10:57 target
+drwxr-xr-x  3 root root   4096 Nov 27 11:09 trident-tests
+total 20
+drwxr-xr-x 3 root root 4096 Nov 27 11:09 .
+drwxr-xr-x 7 root root 4096 Nov 27 11:09 ..
+-rw-r--r-- 1 root root  249 Nov 27 11:09 Cargo.toml
+-rw-r--r-- 1 root root  146 Nov 27 11:09 Trident.toml
+drwxr-xr-x 2 root root 4096 Nov 27 11:09 fuzz_0
+=== trident-tests/Cargo.toml ===
+[workspace]
+
+[package]
+name = "fuzz_tests"
+version = "0.1.0"
+description = "Created with Trident"
+edition = "2021"
+
+[dependencies]
+borsh = "1.5.3"
+
+[dependencies.trident-fuzz]
+version = "0.12.0"
+
+[[bin]]
+name = "fuzz_0"
+path = "fuzz_0/test_fuzz.rs"
+=== trident fuzz run ===
+
+thread 'main' (46106) panicked at /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-config-0.12.0/src/lib.rs:42:36:
+failed to find the root folder: BadWorkspace
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

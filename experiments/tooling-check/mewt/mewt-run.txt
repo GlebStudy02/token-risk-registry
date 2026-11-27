@@ -1,0 +1,32 @@
+   Saved new mutant: [ER 1] Line 3: 'declare_id!("5AiQYgdeL5bqBtKzsxoLLYD5CHR4n7mEhrq9PtgVrccw");' -> 'assert!(false);'
+   Saved new mutant: [ER 2] Line 12: 'let counter = &mut ctx.accounts.counter;' -> 'assert!(false);'
+   Saved new mutant: [ER 3] Line 13: 'counter.authority = ctx.accounts.authority.key();' -> 'assert!(false);'
+   Saved new mutant: [ER 4] Line 14: 'counter.value = 0;' -> 'assert!(false);'
+   Saved new mutant: [ER 5] Line 15: 'counter.bump = ctx.bumps.counter;' -> 'assert!(false);'
+   Saved new mutant: [ER 6] Line 20: 'let counter = &mut ctx.accounts.counter;' -> 'assert!(false);'
+   Saved new mutant: [ER 7] Lines 21-24: 'counter.value = counter\n .value\n .checked_add(1)\n .ok_or(ErrorCode::CounterOverflow)?;' -> 'assert!(false);'
+   Saved new mutant: [ER 8] Lines 25-28: 'emit_cpi!(CounterIncremented {\n authority: counter.authority,\n value: counter.value,\n });' -> 'assert!(false);'
+   Saved new mutant: [CR 9] Line 3: 'declare_id!("5AiQYgdeL5bqBtKzsxoLLYD5CHR4n7mEhrq9PtgVrccw");' -> '/* declare_id!("5AiQYgdeL5bqBtKzsxoLLYD5CHR4n7mEhrq9PtgVrccw"); */'
+   Saved new mutant: [CR 10] Line 12: 'let counter = &mut ctx.accounts.counter;' -> '/* let counter = &mut ctx.accounts.counter; */'
+   Saved new mutant: [CR 11] Line 13: 'counter.authority = ctx.accounts.authority.key();' -> '/* counter.authority = ctx.accounts.authority.key(); */'
+   Saved new mutant: [CR 12] Line 14: 'counter.value = 0;' -> '/* counter.value = 0; */'
+   Saved new mutant: [CR 13] Line 15: 'counter.bump = ctx.bumps.counter;' -> '/* counter.bump = ctx.bumps.counter; */'
+   Saved new mutant: [CR 14] Line 20: 'let counter = &mut ctx.accounts.counter;' -> '/* let counter = &mut ctx.accounts.counter; */'
+   Saved new mutant: [CR 15] Lines 21-24: 'counter.value = counter\n .value\n .checked_add(1)\n .ok_or(ErrorCode::CounterOverflow)?;' -> '/* counter.value = counter\n .value\n .checked_add(1)\n .ok_or(ErrorCode::CounterOverflow)?; */'
+   Saved new mutant: [CR 16] Lines 25-28: 'emit_cpi!(CounterIncremented {\n authority: counter.authority,\n value: counter.value,\n });' -> '/* emit_cpi!(CounterIncremented {\n authority: counter.authority,\n value: counter.value,\n }); */'
+ Running baseline test to ensure tests pass before applying mutations...
+ Baseline test passed successfully!
+ Starting mutation campaign with 1 targets (11 untested mutants)
+ Estimated maximum completion time: 44 minutes
+ Mutation campaign completed in 4 minutes
+ 
+ Campaign Summary:
+   Tested:   16 mutants
+   Caught:   13 mutants
+   Uncaught: 3 mutants
+   Skipped:  0 mutants
+ Mutation testing campaign completed successfully
+
+real	5m7.758s
+user	4m25.077s
+sys	0m10.885s
