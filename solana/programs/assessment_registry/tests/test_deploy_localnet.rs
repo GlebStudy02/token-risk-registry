@@ -94,12 +94,14 @@ fn deploy_init_and_verify_live_rpc() {
     let rpc_url = env::var("SOLANA_RPC_URL").unwrap_or_else(|_| "http://127.0.0.1:8899".to_string());
     let wallet_path = env::var("SOLANA_WALLET_PATH")
         .unwrap_or_else(|_| format!("{}/.config/solana/id.json", env::var("HOME").unwrap()));
+    let payer_path = env::var("SOLANA_PAYER_PATH").unwrap_or_else(|_| wallet_path.clone());
     let chain_id: u64 = env::var("REGISTRY_CHAIN_ID")
         .ok()
         .and_then(|v| v.parse().ok())
         .unwrap_or(LOCAL_CHAIN_ID);
 
     let authority = read_keypair_file(&wallet_path);
+    let payer = read_keypair_file(&payer_path);
     let initial_admin: Pubkey = env::var("INITIAL_ADMIN")
         .ok()
         .and_then(|v| v.parse().ok())
@@ -109,14 +111,18 @@ fn deploy_init_and_verify_live_rpc() {
     let bh = jq_extract(&bh_resp, ".result.value.blockhash").parse().unwrap();
 
     let ix = ix_initialize(
-        authority.pubkey(),
+        payer.pubkey(),
         authority.pubkey(),
         program_data_pda(&reg::id()),
         initial_admin,
         chain_id,
     );
-    let msg = Message::new_with_blockhash(&[ix], Some(&authority.pubkey()), &bh);
-    let tx = VersionedTransaction::try_new(VersionedMessage::Legacy(msg), &[&authority]).unwrap();
+    let msg = Message::new_with_blockhash(&[ix], Some(&payer.pubkey()), &bh);
+    let tx = if payer.pubkey() == authority.pubkey() {
+        VersionedTransaction::try_new(VersionedMessage::Legacy(msg), &[&payer]).unwrap()
+    } else {
+        VersionedTransaction::try_new(VersionedMessage::Legacy(msg), &[&payer, &authority]).unwrap()
+    };
     let encoded = b64_encode(&wincode::serialize(&tx).unwrap());
 
     let send_resp = rpc_call(

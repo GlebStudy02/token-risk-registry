@@ -119,3 +119,7 @@ HTTP/2 404
 | --- | --- | --- | --- |
 | `cargo-llvm-cov` + `llvm-tools-preview` | `0.9.2` | `rustup component add llvm-tools-preview` и релиз `taiki-e/cargo-llvm-cov v0.9.2` в `~/.cargo/bin` | На тестах LiteSVM даёт 0.00% по коду программы, так как исполняется SBF `.so`, а не хостовый код |
 | `mollusk-svm` | проверялись `0.17.1` и `0.10.3` | изолированная проверка в `/tmp/mollusk-test` и `tests-mollusk` | `0.17.1` конфликтует по `wincode` (0.6.1 vs 0.5.5) с `anchor-lang 1.2.2`; `0.10.3` не разбирает sBPF v3 ELF от `solana-cli 4.1.2`. Замеры CU перенесены в LiteSVM `0.15.0` |
+
+### 2026-11-27 (подготовка тестовых сетей, `testnet-prep`)
+
+- `solana-verify 0.5.2`: установлен командой `cargo install --locked solana-verify` в `/root/.cargo/bin/solana-verify`.
