@@ -1,0 +1,25 @@
+{
+  "case": "02-publish-first",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0x51a49435d09858137d7ae10d03f9108187a4bb1d229dfd25dfdb9bbb9bd6211c",
+  "blockNumber": "3",
+  "blockHash": "0x479f6f0757f8aeb7be71c9772340eeb71854d8b4efaf9b6308855822f357ba96",
+  "accept": true,
+  "rejectReason": null,
+  "expectedEvents": [
+    {
+      "name": "AssessmentPublished",
+      "args": {
+        "chainId": "31337",
+        "token": "0x000000000000000000000000000000000000a001",
+        "index": 0,
+        "reportHash": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "riskLevel": 2,
+        "methodVersion": 1,
+        "observedBlock": "1",
+        "publisher": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      }
+    }
+  ]
+}

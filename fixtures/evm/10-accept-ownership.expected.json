@@ -1,0 +1,19 @@
+{
+  "case": "10-accept-ownership",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0x88ba63c62b409f86e6e8bc425273153f067ab9a239ca8e7df0c3db0407c2d956",
+  "blockNumber": "11",
+  "blockHash": "0xc5f239400e0c0b17e675cf1c9e08978e06d8956895c51dc787c765fbcb7bd64a",
+  "accept": true,
+  "rejectReason": null,
+  "expectedEvents": [
+    {
+      "name": "OwnershipTransferred",
+      "args": {
+        "previousOwner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "newOwner": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+      }
+    }
+  ]
+}

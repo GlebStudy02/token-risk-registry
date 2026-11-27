@@ -1,0 +1,22 @@
+{
+  "case": "06-revoke-by-admin",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0x9ecc93efdaccd412539168538bb2cf62a8f80d7cecc7e7bb3c963893217ba4a9",
+  "blockNumber": "7",
+  "blockHash": "0x5b46a05d71eb1beed68545355f8bddddb2e3d8e31fbb7b880b4d84b03b9c802f",
+  "accept": true,
+  "rejectReason": null,
+  "expectedEvents": [
+    {
+      "name": "AssessmentRevoked",
+      "args": {
+        "chainId": "31337",
+        "token": "0x000000000000000000000000000000000000a001",
+        "index": 1,
+        "reason": 3,
+        "revoker": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+      }
+    }
+  ]
+}

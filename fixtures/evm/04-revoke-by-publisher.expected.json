@@ -1,0 +1,22 @@
+{
+  "case": "04-revoke-by-publisher",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0xb87f49f50fb0032cee48ad406e08b4c2a328e2620a4c7caee439ebb264a74fd8",
+  "blockNumber": "5",
+  "blockHash": "0x8f7c8c9f0e26b9bbe8bed646bb8166326bc6bd9c422665f29895605f3d089ee9",
+  "accept": true,
+  "rejectReason": null,
+  "expectedEvents": [
+    {
+      "name": "AssessmentRevoked",
+      "args": {
+        "chainId": "31337",
+        "token": "0x000000000000000000000000000000000000a001",
+        "index": 0,
+        "reason": 1,
+        "revoker": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+      }
+    }
+  ]
+}

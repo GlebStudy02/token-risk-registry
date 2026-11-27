@@ -1,0 +1,18 @@
+{
+  "case": "05-pause",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0x232da40ba1b8e015253f89e2ac20813862687a88791bbbbb199979cca697b878",
+  "blockNumber": "6",
+  "blockHash": "0x1ffc3ee3e5786b82fb5632f63d38cb12587de13bef14980909828a629c58ebdd",
+  "accept": true,
+  "rejectReason": null,
+  "expectedEvents": [
+    {
+      "name": "Paused",
+      "args": {
+        "account": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "case": "12-reject-reverted-tx",
+  "chain": "eip155:31337",
+  "registry": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "txHash": "0x9b3f87aabb7bb6cb1c41f34d0c69d0380c77d23c571a6383db3e362bbe853673",
+  "blockNumber": "14",
+  "blockHash": "0x321f0b2fbf7ff2b9143854bed2c4ba5d530496afd9c8a2fbfc6cc3671a2c4356",
+  "accept": false,
+  "rejectReason": "reverted_transaction",
+  "expectedEvents": []
+}
