@@ -47,3 +47,68 @@ apt-get update && apt-get install -y build-essential pkg-config libssl-dev libud
 - `litesvm`: `0.15.0`
 - `proptest`: `1.12.0`
 - `solana-message`: `4`, `solana-transaction`: `4`, `solana-signer`: `3`, `solana-keypair`: `3`, `wincode`: `0.5`, `bs58`: `0.5`
+
+## Проверка статуса Aderyn (2026-11-27 11:23:18 UTC / 2026-11-27 14:23:18 MSK)
+
+Выполнено на сервере стенда по запросу автора для фиксации статуса проекта Aderyn.
+
+1. `gh api repos/Cyfrin/aderyn --jq '{archived, pushed_at, updated_at}'`
+```json
+{"archived":true,"pushed_at":"2026-11-17T12:02:18Z","updated_at":"2026-11-26T00:06:58Z"}
+```
+
+2. `curl -sL https://raw.githubusercontent.com/Cyfrin/aderyn/dev/README.md | grep -n -i -A3 retire`
+```text
+1:## Retirement
+2-
+3:> **Aderyn is retired and no longer maintained.** There are no supported
+4-> installation or upgrade paths. The usage and integration documentation below
+5-> is retained for historical reference. Existing installations receive no updates
+6-> or support.
+--
+14:<p align="center"><strong>Retired Solidity static analyzer. Source and documentation retained for reference.
+15-</strong></p>
+16-<p align="center">
+17-    <br />
+--
+43:**Aderyn was an open-source public good developer tool.** It is a retired Rust-based Solidity smart contract static analyzer designed to help protocol engineers and security researchers find vulnerabilities in Solidity code bases.
+44-
+45-The [reference documentation](https://aderyn.cyfrin.io/overview) remains available for an in-depth look at Aderyn's historical functionality.
+46-
+47:The [VS Code extension](https://github.com/Cyfrin/vscode-aderyn/) is also retired
+48-and has been delisted from the Visual Studio Marketplace.
+49-
+50-## Historical features
+--
+64:Retained shell installer URLs print a retirement notice and exit with an error.
+65-Source archives and checksum records remain available for historical reference.
+66-
+67-Existing installations are not automatically removed. Some package-registry
+--
+73:The Aderyn Homebrew package is retired. Remove an existing installation with:
+74-
+75-```sh
+76-brew uninstall cyfrin/tap/aderyn
+--
+81:The Aderyn npm package is retired. Remove an existing global installation with:
+82-
+83-```sh
+84-npm uninstall --global @cyfrin/aderyn
+--
+104:The [VS Code extension](https://github.com/Cyfrin/vscode-aderyn/) is retired and
+105-has been delisted from the Visual Studio Marketplace. Existing users can uninstall
+106-Aderyn from VS Code's Extensions view.
+107-
+--
+110:The retired [Aderyn CI Assistant](https://github.com/Cyfrin/aderyn-ci)
+111-performed static analysis on Solidity codebases in CI. Its Marketplace listing has
+112-been removed, and the integration is no longer maintained. Remove or replace
+113-workflow steps referencing `Cyfrin/aderyn-ci`, including tag and commit-SHA pins;
+```
+
+3. `curl -sI https://registry.npmjs.org/@cyfrin/aderyn | head -1`
+```text
+HTTP/2 404 
+```
+
+Вывод: репозиторий `Cyfrin/aderyn` подтверждает закрытие проекта (retired, официальные установщики отозваны). По правилу автора основным и единственным статическим анализатором для Solidity далее остаётся Slither (сборка Aderyn `0.6.8` из архива исходников в PR #12 была выполнена до получения этого указания; её сырой вывод сохранён в `experiments/evm-v1/` и не удаляется по правилу 5 из `experiments/README.md`).
