@@ -1,0 +1,127 @@
+Warning: optimizer settings and `viaIR` have been disabled for accurate coverage reports.
+If you encounter "stack too deep" errors, consider using `--ir-minimum` which enables `viaIR` with minimum optimization resolving most of the errors.
+See more: https://book.getfoundry.sh/guides/best-practices/stack-too-deep
+Compiling 29 files with Solc 0.8.39
+Solc 0.8.39 finished in 1.44s
+Compiler run successful!
+Analysing contracts...
+Running tests...
+
+Ran 44 tests for test/AssessmentRegistry.t.sol:AssessmentRegistryTest
+[PASS] test_B11_RejectsEthAndIgnoresForcedBalance() (gas: 213148)
+[PASS] test_O10_GetAssessment_RevertNotFound() (gas: 20915)
+[PASS] test_O10_GetLatestAssessment_RevertNotFound() (gas: 20261)
+[PASS] test_O10_Reads_SuccessAndWorkOnPause() (gas: 493683)
+[PASS] test_O10_VerifyAssessment_RevertNotFound() (gas: 19159)
+[PASS] test_O1_Init_RevertInvalidInput_ZeroAdmin() (gas: 432748)
+[PASS] test_O1_Init_Success() (gas: 2199757)
+[PASS] test_O2_Publish_RevertConflict_CountOverflow() (gas: 130353)
+[PASS] test_O2_Publish_RevertConflict_ObservedBlockOrder() (gas: 206516)
+[PASS] test_O2_Publish_RevertConflict_UnexpectedIndex() (gas: 242938)
+[PASS] test_O2_Publish_RevertInvalidInput_FutureObservedBlock() (gas: 97851)
+[PASS] test_O2_Publish_RevertInvalidInput_InvalidRiskLevel() (gas: 97524)
+[PASS] test_O2_Publish_RevertInvalidInput_WrongChainId() (gas: 98156)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroMethodVersion() (gas: 96760)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroReportHash() (gas: 96364)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroToken() (gas: 94341)
+[PASS] test_O2_Publish_RevertPaused() (gas: 174149)
+[PASS] test_O2_Publish_RevertUnauthorized_NotPublisher() (gas: 191991)
+[PASS] test_O2_Publish_Success() (gas: 718765)
+[PASS] test_O3_Revoke_ByAdmin_AndWhilePaused_Success() (gas: 431232)
+[PASS] test_O3_Revoke_ByPublisher_Success() (gas: 737184)
+[PASS] test_O3_Revoke_RevertConflict_AlreadyRevoked() (gas: 284988)
+[PASS] test_O3_Revoke_RevertInvalidInput_ReasonsAndKeys() (gas: 119014)
+[PASS] test_O3_Revoke_RevertNotFound() (gas: 43492)
+[PASS] test_O3_Revoke_RevertPaused_PublisherWhilePaused() (gas: 332722)
+[PASS] test_O3_Revoke_RevertUnauthorized() (gas: 355263)
+[PASS] test_O4_AddPublisher_RevertConflict_AlreadyActive() (gas: 89760)
+[PASS] test_O4_AddPublisher_RevertInvalidInput_ZeroAddress() (gas: 35144)
+[PASS] test_O4_AddPublisher_RevertUnauthorized() (gas: 38383)
+[PASS] test_O4_AddPublisher_Success_AlsoWhilePaused() (gas: 115530)
+[PASS] test_O5_RemovePublisher_RevertConflict_NotActive() (gas: 40620)
+[PASS] test_O5_RemovePublisher_RevertUnauthorized() (gas: 89814)
+[PASS] test_O5_RemovePublisher_Success_PreservesRecordsAndWorksOnPause() (gas: 273909)
+[PASS] test_O6_Pause_RevertConflict_AlreadyPaused() (gas: 85185)
+[PASS] test_O6_Pause_RevertUnauthorized() (gas: 35488)
+[PASS] test_O6_Pause_Success() (gas: 63927)
+[PASS] test_O7_Unpause_RevertConflict_NotPaused() (gas: 36676)
+[PASS] test_O7_Unpause_RevertUnauthorized() (gas: 86175)
+[PASS] test_O7_Unpause_Success() (gas: 90352)
+[PASS] test_O8_TransferOwnership_RevertUnauthorized() (gas: 38458)
+[PASS] test_O8_TransferOwnership_SuccessAndCancelOnPause() (gas: 169859)
+[PASS] test_O9_AcceptOwnership_RevertUnauthorized() (gas: 141284)
+[PASS] test_O9_AcceptOwnership_SuccessOnPause() (gas: 210422)
+[PASS] test_RenounceOwnership_AlwaysReverts() (gas: 22053)
+Suite result: ok. 44 passed; 0 failed; 0 skipped; finished in 12.25ms (18.08ms CPU time)
+
+Ran 12 tests for test/AssessmentRegistry.gas.t.sol:AssessmentRegistryGasTest
+[PASS] test_NF1_PublishGas_1st_100th_1000th() (gas: 88429670)
+[PASS] test_Snapshot_AcceptOwnership() (gas: 32310)
+[PASS] test_Snapshot_AddPublisher() (gas: 56330)
+[PASS] test_Snapshot_Pause() (gas: 55734)
+[PASS] test_Snapshot_Publish_1000th() (gas: 91105)
+[PASS] test_Snapshot_Publish_100th() (gas: 91149)
+[PASS] test_Snapshot_Publish_1st() (gas: 114444)
+[PASS] test_Snapshot_RemovePublisher() (gas: 36502)
+[PASS] test_Snapshot_Revoke_ByAdmin() (gas: 40968)
+[PASS] test_Snapshot_Revoke_ByPublisher() (gas: 45697)
+[PASS] test_Snapshot_TransferOwnership() (gas: 56538)
+[PASS] test_Snapshot_Unpause() (gas: 29306)
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 344.64ms (636.96ms CPU time)
+
+Ran 1 test for test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest
+[PASS]
+AssessmentRegistryInvariantTest invariants:
+[PASS] invariant_I10_BalanceIndependence
+[PASS] invariant_I1_CountMonotonicAndUnitStep
+[PASS] invariant_I2_ContiguousIndices
+[PASS] invariant_I3_ImmutablePublishedFields
+[PASS] invariant_I4_RevocationAtMostOnce
+[PASS] invariant_I5_ObservedBlocksOrderedAndNotFuture
+[PASS] invariant_I6_PublisherWasActiveAtPublish
+[PASS] invariant_I7_PauseHaltsPublishingAndPublisherRevoke
+[PASS] invariant_I8_SingleNonZeroOwnerTwoStepOnly
+[PASS] invariant_I9_EventReplayedStateMatchesStorage
+ AssessmentRegistryInvariantTest invariants (runs: 256, calls: 12800, reverts: 0)
+
+╭-----------------+----------------------+-------+---------+----------╮
+| Contract        | Selector             | Calls | Reverts | Discards |
++=====================================================================+
+| RegistryHandler | actAcceptOwnership   | 1212  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actAddPublisher      | 1224  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actAdvanceBlock      | 1110  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actForceEth          | 1157  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actPause             | 1147  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actPublish           | 1152  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actRemovePublisher   | 1189  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actRenounceOwnership | 1121  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actRevoke            | 1185  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actTransferOwnership | 1152  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actUnpause           | 1151  | 0       | 0        |
+╰-----------------+----------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 52.63s (52.62s CPU time)
+
+Ran 3 test suites in 52.64s (52.99s CPU time): 57 tests passed, 0 failed, 0 skipped (57 total tests)
+
+╭-----------------------------------------+------------------+------------------+-----------------+-----------------╮
+| File                                    | % Lines          | % Statements     | % Branches      | % Funcs         |
++===================================================================================================================+
+| script/DeployAssessmentRegistry.s.sol   | 0.00% (0/22)     | 0.00% (0/26)     | 0.00% (0/15)    | 0.00% (0/1)     |
+|-----------------------------------------+------------------+------------------+-----------------+-----------------|
+| src/AssessmentRegistry.sol              | 100.00% (99/99)  | 100.00% (93/93)  | 100.00% (26/26) | 100.00% (15/15) |
+|-----------------------------------------+------------------+------------------+-----------------+-----------------|
+| test/AssessmentRegistry.invariant.t.sol | 92.93% (171/184) | 94.42% (186/197) | 88.31% (68/77)  | 86.67% (13/15)  |
+|-----------------------------------------+------------------+------------------+-----------------+-----------------|
+| Total                                   | 88.52% (270/305) | 88.29% (279/316) | 79.66% (94/118) | 90.32% (28/31)  |
+╰-----------------------------------------+------------------+------------------+-----------------+-----------------╯
