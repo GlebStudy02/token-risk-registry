@@ -1,0 +1,90 @@
+No files changed, compilation skipped
+
+Ran 2 tests for test/AssessmentRegistry.measure.t.sol:AssessmentRegistryMeasureTest
+[PASS] test_Measure_AllOperations() (gas: 271595696)
+Logs:
+  deploy_regular: 385088
+  deploy_state: 8263530
+  deploy_refund: 0
+  deploy_total_net: 8648618
+  deploy_total_gross: 8648618
+  publish_1st_regular: 64631
+  publish_1st_state: 293760
+  publish_1st_refund: 0
+  publish_1st_total_net: 358391
+  publish_1st_total_gross: 358391
+  publish_100th_regular: 64667
+  publish_100th_state: 195840
+  publish_100th_refund: 0
+  publish_100th_total_net: 260507
+  publish_100th_total_gross: 260507
+  publish_1000th_regular: 64679
+  publish_1000th_state: 195840
+  publish_1000th_refund: 0
+  publish_1000th_total_net: 260519
+  publish_1000th_total_gross: 260519
+  revoke_by_publisher_regular: 40923
+  revoke_by_publisher_state: 0
+  revoke_by_publisher_refund: 0
+  revoke_by_publisher_total_net: 40923
+  revoke_by_publisher_total_gross: 40923
+  pause_regular: 31143
+  pause_state: 97920
+  pause_refund: 0
+  pause_total_net: 129063
+  pause_total_gross: 129063
+  revoke_by_admin_regular: 36449
+  revoke_by_admin_state: 0
+  revoke_by_admin_refund: 0
+  revoke_by_admin_total_net: 36449
+  revoke_by_admin_total_gross: 36449
+  unpause_regular: 31046
+  unpause_state: 0
+  unpause_refund: 6209
+  unpause_total_net: 24837
+  unpause_total_gross: 31046
+  add_publisher_regular: 31661
+  add_publisher_state: 97920
+  add_publisher_refund: 0
+  add_publisher_total_net: 129581
+  add_publisher_total_gross: 129581
+  remove_publisher_regular: 31639
+  remove_publisher_state: 0
+  remove_publisher_refund: 6327
+  remove_publisher_total_net: 25312
+  remove_publisher_total_gross: 31639
+  transfer_ownership_regular: 31975
+  transfer_ownership_state: 97920
+  transfer_ownership_refund: 0
+  transfer_ownership_total_net: 129895
+  transfer_ownership_total_gross: 129895
+  accept_ownership_regular: 41532
+  accept_ownership_state: 0
+  accept_ownership_refund: 8306
+  accept_ownership_total_net: 33226
+  accept_ownership_total_gross: 41532
+
+[PASS] test_Measure_OpcodeGasProbe() (gas: 1673886)
+Logs:
+  opcode_sstore_0_to_nz_gasleft: 110100
+  frame_sstore_0_to_nz_regular: 27929
+  frame_sstore_0_to_nz_state: 97920
+  frame_sstore_0_to_nz_refund: 0
+  frame_sstore_0_to_nz_total_net: 125849
+  frame_sstore_0_to_nz_total_gross: 125849
+  opcode_sstore_nz_to_nz_gasleft: 12180
+  frame_sstore_nz_to_nz_regular: 27930
+  frame_sstore_nz_to_nz_state: 0
+  frame_sstore_nz_to_nz_refund: 0
+  frame_sstore_nz_to_nz_total_net: 27930
+  frame_sstore_nz_to_nz_total_gross: 27930
+  opcode_cold_sload_zero: 2182
+  opcode_cold_sload_nonzero: 2182
+  opcode_warm_sload: 182
+  opcode_cold_balance_empty: 3017
+  opcode_cold_balance_contract: 3017
+  opcode_cold_extcodesize_contract: 3117
+
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 179.25ms (163.93ms CPU time)
+
+Ran 1 test suite in 180.81ms (179.25ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)

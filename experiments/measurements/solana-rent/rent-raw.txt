@@ -1,0 +1,17 @@
+utc=2026-11-27T12:57:26Z
+msk=2026-11-27T15:57:26+0300
+--- surfpool (http://127.0.0.1:18909) ---
+size=42 response={"jsonrpc":"2.0","result":863600,"id":1}
+size=61 response={"jsonrpc":"2.0","result":960120,"id":1}
+size=82 response={"jsonrpc":"2.0","result":1066800,"id":1}
+size=121 response={"jsonrpc":"2.0","result":1264920,"id":1}
+--- devnet (https://api.devnet.solana.com) ---
+size=42 response={"jsonrpc":"2.0","result":863600,"id":1}
+size=61 response={"jsonrpc":"2.0","result":960120,"id":1}
+size=82 response={"jsonrpc":"2.0","result":1066800,"id":1}
+size=121 response={"jsonrpc":"2.0","result":1264920,"id":1}
+--- mainnet-beta (https://api.mainnet-beta.solana.com) ---
+size=42 response={"jsonrpc":"2.0","result":863600,"id":1}
+size=61 response={"jsonrpc":"2.0","result":960120,"id":1}
+size=82 response={"jsonrpc":"2.0","result":1066800,"id":1}
+size=121 response={"jsonrpc":"2.0","result":1264920,"id":1}

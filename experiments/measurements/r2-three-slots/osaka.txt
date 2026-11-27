@@ -1,0 +1,71 @@
+Compiling 25 files with Solc 0.8.39
+Solc 0.8.39 finished in 1.49s
+Compiler run successful!
+
+Ran 1 test for test/AssessmentRegistry.measure.t.sol:AssessmentRegistryMeasureTest
+[PASS] test_Measure_AllOperations() (gas: 109150811)
+Logs:
+  deploy_regular: 1304919
+  deploy_state: 0
+  deploy_refund: 0
+  deploy_total_net: 1304919
+  deploy_total_gross: 1304919
+  publish_1st_regular: 123063
+  publish_1st_state: 0
+  publish_1st_refund: 0
+  publish_1st_total_net: 123063
+  publish_1st_total_gross: 123063
+  publish_100th_regular: 105999
+  publish_100th_state: 0
+  publish_100th_refund: 0
+  publish_100th_total_net: 105999
+  publish_100th_total_gross: 105999
+  publish_1000th_regular: 106011
+  publish_1000th_state: 0
+  publish_1000th_refund: 0
+  publish_1000th_total_net: 106011
+  publish_1000th_total_gross: 106011
+  revoke_by_publisher_regular: 44789
+  revoke_by_publisher_state: 0
+  revoke_by_publisher_refund: 0
+  revoke_by_publisher_total_net: 44789
+  revoke_by_publisher_total_gross: 44789
+  pause_regular: 47043
+  pause_state: 0
+  pause_refund: 0
+  pause_total_net: 47043
+  pause_total_gross: 47043
+  revoke_by_admin_regular: 40315
+  revoke_by_admin_state: 0
+  revoke_by_admin_refund: 0
+  revoke_by_admin_total_net: 40315
+  revoke_by_admin_total_gross: 40315
+  unpause_regular: 29846
+  unpause_state: 0
+  unpause_refund: 4800
+  unpause_total_net: 25046
+  unpause_total_gross: 29846
+  add_publisher_regular: 47561
+  add_publisher_state: 0
+  add_publisher_refund: 0
+  add_publisher_total_net: 47561
+  add_publisher_total_gross: 47561
+  remove_publisher_regular: 30439
+  remove_publisher_state: 0
+  remove_publisher_refund: 4800
+  remove_publisher_total_net: 25639
+  remove_publisher_total_gross: 30439
+  transfer_ownership_regular: 47875
+  transfer_ownership_state: 0
+  transfer_ownership_refund: 0
+  transfer_ownership_total_net: 47875
+  transfer_ownership_total_gross: 47875
+  accept_ownership_regular: 33132
+  accept_ownership_state: 0
+  accept_ownership_refund: 4800
+  accept_ownership_total_net: 28332
+  accept_ownership_total_gross: 33132
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 221.04ms (193.15ms CPU time)
+
+Ran 1 test suite in 223.29ms (221.04ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

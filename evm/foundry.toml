@@ -27,3 +27,7 @@ runs = 256
 depth = 50
 fail_on_revert = false
 call_override = false
+
+[profile.glamsterdam]
+evm_version = "osaka"
+hardfork = "amsterdam"
