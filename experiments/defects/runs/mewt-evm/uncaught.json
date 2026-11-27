@@ -1,0 +1,179 @@
+{
+  "total": 299,
+  "summary": {
+    "TestFail": 282,
+    "Uncaught": 17
+  },
+  "uncaught": [
+    {
+      "id": 178,
+      "slug": "COS",
+      "line": 164,
+      "context": "if (uint256(chainId) != block.chainid) {",
+      "old": "!=",
+      "new": ">",
+      "status": "Uncaught",
+      "duration_ms": 14332
+    },
+    {
+      "id": 182,
+      "slug": "COS",
+      "line": 167,
+      "context": "if (token == address(0)) {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 15336
+    },
+    {
+      "id": 187,
+      "slug": "COS",
+      "line": 170,
+      "context": "if (reportHash == bytes32(0)) {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 14828
+    },
+    {
+      "id": 192,
+      "slug": "COS",
+      "line": 173,
+      "context": "if (methodVersion == 0) {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 14933
+    },
+    {
+      "id": 219,
+      "slug": "COS",
+      "line": 192,
+      "context": "if (subject.count == type(uint32).max) {",
+      "old": "==",
+      "new": ">=",
+      "status": "Uncaught",
+      "duration_ms": 13831
+    },
+    {
+      "id": 222,
+      "slug": "COS",
+      "line": 229,
+      "context": "if (reason == 0 || reason > MAX_REVOKE_REASON) {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 15432
+    },
+    {
+      "id": 233,
+      "slug": "COS",
+      "line": 232,
+      "context": "if (uint256(chainId) != block.chainid) {",
+      "old": "!=",
+      "new": ">",
+      "status": "Uncaught",
+      "duration_ms": 14531
+    },
+    {
+      "id": 237,
+      "slug": "COS",
+      "line": 235,
+      "context": "if (token == address(0)) {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 15432
+    },
+    {
+      "id": 240,
+      "slug": "COS",
+      "line": 240,
+      "context": "if (index >= _subjects[key].count) {",
+      "old": ">=",
+      "new": "==",
+      "status": "Uncaught",
+      "duration_ms": 15330
+    },
+    {
+      "id": 252,
+      "slug": "COS",
+      "line": 248,
+      "context": "if (!(_publishers[msg.sender] && assessment.publisher == msg.sender)) {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 14935
+    },
+    {
+      "id": 258,
+      "slug": "COS",
+      "line": 256,
+      "context": "if (assessment.revokeReason != 0) {",
+      "old": "!=",
+      "new": ">",
+      "status": "Uncaught",
+      "duration_ms": 14829
+    },
+    {
+      "id": 262,
+      "slug": "COS",
+      "line": 271,
+      "context": "if (publisher == address(0)) {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 15440
+    },
+    {
+      "id": 265,
+      "slug": "COS",
+      "line": 354,
+      "context": "if (index >= _subjects[key].count) {",
+      "old": ">=",
+      "new": "==",
+      "status": "Uncaught",
+      "duration_ms": 15135
+    },
+    {
+      "id": 272,
+      "slug": "COS",
+      "line": 368,
+      "context": "if (count == 0) {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 13740
+    },
+    {
+      "id": 275,
+      "slug": "COS",
+      "line": 383,
+      "context": "if (index >= _subjects[key].count) {",
+      "old": ">=",
+      "new": "==",
+      "status": "Uncaught",
+      "duration_ms": 15152
+    },
+    {
+      "id": 284,
+      "slug": "COS",
+      "line": 387,
+      "context": "hashMatches = assessment.reportHash == expectedHash;",
+      "old": "==",
+      "new": ">=",
+      "status": "Uncaught",
+      "duration_ms": 13850
+    },
+    {
+      "id": 288,
+      "slug": "COS",
+      "line": 389,
+      "context": "isRevoked = revokeReason != 0;",
+      "old": "!=",
+      "new": ">",
+      "status": "Uncaught",
+      "duration_ms": 15137
+    }
+  ]
+}

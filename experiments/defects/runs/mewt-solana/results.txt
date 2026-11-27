@@ -1,0 +1,24 @@
+ Target: programs/assessment_registry/src/lib.rs (rust)
+   Uncaught  | [CR 72] Line 38: 'registry.pending_admin = Pubkey::default();' -> '/* registry.pending_admin = Pubkey::default(); */'
+   Uncaught  | [CR 73] Line 39: 'registry.paused = false;' -> '/* registry.paused = false; */'
+   Uncaught  | [CR 80] Line 60: 'subject.count = 0;' -> '/* subject.count = 0; */'
+   Uncaught  | [CR 81] Line 61: 'subject.last_observed_slot = 0;' -> '/* subject.last_observed_slot = 0; */'
+   Uncaught  | [CR 90] Line 88: 'assessment.observed_slot = observed_slot;' -> '/* assessment.observed_slot = observed_slot; */'
+   Uncaught  | [CR 91] Line 89: 'assessment.method_version = method_version;' -> '/* assessment.method_version = method_version; */'
+   Uncaught  | [CR 93] Line 91: 'assessment.revoke_reason = 0;' -> '/* assessment.revoke_reason = 0; */'
+   Uncaught  | [COS 168] Line 127: 'let is_admin = authority_key == registry.admin;' -> 'let is_admin = authority_key <= registry.admin;'
+   Uncaught  | [AOS 164] Line 170: 'let space = 8 + Publisher::INIT_SPACE;' -> 'let space = 8 * Publisher::INIT_SPACE;'
+   Uncaught  | [COS 173] Line 172: 'if *pub_info.owner == system_program::ID {' -> 'if *pub_info.owner <= system_program::ID {'
+   Uncaught  | [IF 135] Line 179: 'if current_lamports == 0 {' -> 'if false {'
+   Uncaught  | [COS 177] Line 179: 'if current_lamports == 0 {' -> 'if current_lamports < 0 {'
+   Uncaught  | [COS 178] Line 179: 'if current_lamports == 0 {' -> 'if current_lamports <= 0 {'
+   Uncaught  | [IT 141] Line 190: 'if current_lamports < min_balance {' -> 'if true {'
+   Uncaught  | [COS 182] Line 190: 'if current_lamports < min_balance {' -> 'if current_lamports != min_balance {'
+   Uncaught  | [COS 183] Line 190: 'if current_lamports < min_balance {' -> 'if current_lamports <= min_balance {'
+   Uncaught  | [COS 190] Line 229: '} else if pub_info.owner == ctx.program_id {' -> '} else if pub_info.owner >= ctx.program_id {'
+   Uncaught  | [CR 131] Line 303: 'registry.pending_admin = Pubkey::default();' -> '/* registry.pending_admin = Pubkey::default(); */'
+ High severity caught: 0.0% (0 / 0)
+ Medium severity caught: 0.0% (0 / 10)
+ Low severity caught: 0.0% (0 / 8)
+ Total caught: 0.0% (0 / 18)
+ 

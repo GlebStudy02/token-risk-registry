@@ -1,0 +1,78 @@
+No files changed, compilation skipped
+
+Ran 44 tests for test/AssessmentRegistry.t.sol:AssessmentRegistryTest
+[PASS] test_B11_RejectsEthAndIgnoresForcedBalance() (gas: 206840)
+[PASS] test_O10_GetAssessment_RevertNotFound() (gas: 18150)
+[PASS] test_O10_GetLatestAssessment_RevertNotFound() (gas: 17928)
+[PASS] test_O10_Reads_SuccessAndWorkOnPause() (gas: 470168)
+[PASS] test_O10_VerifyAssessment_RevertNotFound() (gas: 16739)
+[PASS] test_O1_Init_RevertInvalidInput_ZeroAdmin() (gas: 280966)
+[PASS] test_O1_Init_Success() (gas: 1306630)
+[FAIL: next call did not revert as expected] test_O2_Publish_RevertConflict_CountOverflow() (gas: 177301)
+[PASS] test_O2_Publish_RevertConflict_ObservedBlockOrder() (gas: 199006)
+[PASS] test_O2_Publish_RevertConflict_UnexpectedIndex() (gas: 231889)
+[PASS] test_O2_Publish_RevertInvalidInput_FutureObservedBlock() (gas: 94292)
+[PASS] test_O2_Publish_RevertInvalidInput_InvalidRiskLevel() (gas: 94069)
+[PASS] test_O2_Publish_RevertInvalidInput_WrongChainId() (gas: 94423)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroMethodVersion() (gas: 93707)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroReportHash() (gas: 93277)
+[PASS] test_O2_Publish_RevertInvalidInput_ZeroToken() (gas: 91321)
+[PASS] test_O2_Publish_RevertPaused() (gas: 168338)
+[PASS] test_O2_Publish_RevertUnauthorized_NotPublisher() (gas: 182318)
+[PASS] test_O2_Publish_Success() (gas: 683190)
+[PASS] test_O3_Revoke_ByAdmin_AndWhilePaused_Success() (gas: 411687)
+[PASS] test_O3_Revoke_ByPublisher_Success() (gas: 696741)
+[PASS] test_O3_Revoke_RevertConflict_AlreadyRevoked() (gas: 274651)
+[PASS] test_O3_Revoke_RevertInvalidInput_ReasonsAndKeys() (gas: 113552)
+[PASS] test_O3_Revoke_RevertNotFound() (gas: 41067)
+[PASS] test_O3_Revoke_RevertPaused_PublisherWhilePaused() (gas: 322443)
+[PASS] test_O3_Revoke_RevertUnauthorized() (gas: 343369)
+[PASS] test_O4_AddPublisher_RevertConflict_AlreadyActive() (gas: 87979)
+[PASS] test_O4_AddPublisher_RevertInvalidInput_ZeroAddress() (gas: 34453)
+[PASS] test_O4_AddPublisher_RevertUnauthorized() (gas: 37149)
+[PASS] test_O4_AddPublisher_Success_AlsoWhilePaused() (gas: 113082)
+[PASS] test_O5_RemovePublisher_RevertConflict_NotActive() (gas: 39441)
+[PASS] test_O5_RemovePublisher_RevertUnauthorized() (gas: 87860)
+[PASS] test_O5_RemovePublisher_Success_PreservesRecordsAndWorksOnPause() (gas: 264309)
+[PASS] test_O6_Pause_RevertConflict_AlreadyPaused() (gas: 84313)
+[PASS] test_O6_Pause_RevertUnauthorized() (gas: 34681)
+[PASS] test_O6_Pause_Success() (gas: 62291)
+[PASS] test_O7_Unpause_RevertConflict_NotPaused() (gas: 36288)
+[PASS] test_O7_Unpause_RevertUnauthorized() (gas: 84673)
+[PASS] test_O7_Unpause_Success() (gas: 88207)
+[PASS] test_O8_TransferOwnership_RevertUnauthorized() (gas: 37224)
+[PASS] test_O8_TransferOwnership_SuccessAndCancelOnPause() (gas: 165974)
+[PASS] test_O9_AcceptOwnership_RevertUnauthorized() (gas: 138307)
+[PASS] test_O9_AcceptOwnership_SuccessOnPause() (gas: 205931)
+[PASS] test_RenounceOwnership_AlwaysReverts() (gas: 21665)
+Suite result: FAILED. 43 passed; 1 failed; 0 skipped; finished in 4.73ms (4.48ms CPU time)
+
+Ran 1 test for test/AssessmentRegistry.incident.t.sol:AssessmentRegistryIncidentTest
+[PASS] test_Incident_PublisherKeyCompromise_FullResponse() (gas: 1345914)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 26.66ms (2.72ms CPU time)
+
+Ran 12 tests for test/AssessmentRegistry.gas.t.sol:AssessmentRegistryGasTest
+[PASS] test_NF1_PublishGas_1st_100th_1000th() (gas: 85101633)
+[PASS] test_Snapshot_AcceptOwnership() (gas: 32107)
+[PASS] test_Snapshot_AddPublisher() (gas: 55803)
+[PASS] test_Snapshot_Pause() (gas: 55250)
+[PASS] test_Snapshot_Publish_1000th() (gas: 88017)
+[PASS] test_Snapshot_Publish_100th() (gas: 88061)
+[PASS] test_Snapshot_Publish_1st() (gas: 111315)
+[PASS] test_Snapshot_RemovePublisher() (gas: 35942)
+[PASS] test_Snapshot_Revoke_ByAdmin() (gas: 39143)
+[PASS] test_Snapshot_Revoke_ByPublisher() (gas: 43696)
+[PASS] test_Snapshot_TransferOwnership() (gas: 56084)
+[PASS] test_Snapshot_Unpause() (gas: 28797)
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 208.21ms (361.34ms CPU time)
+
+Ran 3 test suites in 209.47ms (239.60ms CPU time): 56 tests passed, 1 failed, 0 skipped (57 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/AssessmentRegistry.t.sol:AssessmentRegistryTest
+[FAIL: next call did not revert as expected] test_O2_Publish_RevertConflict_CountOverflow() (gas: 177301)
+
+Encountered a total of 1 failing tests, 56 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger

@@ -1,0 +1,16 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..df62cad 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -311,11 +311,6 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+     // O8 & O9: Ownership transfer (inherited from Ownable2Step) + disabled renounce
+     // -------------------------------------------------------------------------
+ 
+-    /// @notice Disabled to satisfy B10 (admin cannot renounce ownership without a successor).
+-    function renounceOwnership() public pure override {
+-        revert ConflictRenounceOwnershipDisabled();
+-    }
+-
+     // -------------------------------------------------------------------------
+     // O10: Read operations (work when paused, O(1))
+     // -------------------------------------------------------------------------

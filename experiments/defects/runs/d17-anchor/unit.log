@@ -1,0 +1,93 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.00s
+     Running tests/test_incident.rs (target/debug/deps/test_incident-13ba7640989bdf62)
+
+running 2 tests
+test test_incident_publisher_key_compromise_surfpool ... ignored
+test test_incident_publisher_key_compromise_litesvm ... FAILED
+
+failures:
+
+---- test_incident_publisher_key_compromise_litesvm stdout ----
+
+thread 'test_incident_publisher_key_compromise_litesvm' (719642) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_incident_publisher_key_compromise_litesvm
+
+test result: FAILED. 0 passed; 1 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.34s
+
+error: test failed, to rerun pass `--test test_incident`
+     Running tests/test_unit_ops.rs (target/debug/deps/test_unit_ops-ecc53b1963527225)
+
+running 7 tests
+test test_account_sizes_match_spec ... ok
+test test_o2_publish_positive_and_all_negatives ... FAILED
+test test_o3_revoke_positive_and_all_negatives ... FAILED
+test test_o1_initialize_success_and_negatives ... ok
+test test_o2a_register_subject_positive_and_negatives ... ok
+test test_o4_o5_publisher_management ... ok
+test test_o6_o7_o8_o9_pause_and_ownership ... ok
+
+failures:
+
+---- test_o2_publish_positive_and_all_negatives stdout ----
+
+thread 'test_o2_publish_positive_and_all_negatives' (719647) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- test_o3_revoke_positive_and_all_negatives stdout ----
+
+thread 'test_o3_revoke_positive_and_all_negatives' (719649) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+
+failures:
+    test_o2_publish_positive_and_all_negatives
+    test_o3_revoke_positive_and_all_negatives
+
+test result: FAILED. 5 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.86s
+
+error: test failed, to rerun pass `--test test_unit_ops`
+     Running tests/test_unit_security.rs (target/debug/deps/test_unit_security-ef1c70e2cd162448)
+
+running 3 tests
+test test_nf1_compute_units_litesvm ... FAILED
+test test_b13_account_substitutions ... FAILED
+test test_prefunded_pda_creation_all_accounts ... FAILED
+
+failures:
+
+---- test_nf1_compute_units_litesvm stdout ----
+
+thread 'test_nf1_compute_units_litesvm' (719673) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- test_b13_account_substitutions stdout ----
+
+thread 'test_b13_account_substitutions' (719672) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+---- test_prefunded_pda_creation_all_accounts stdout ----
+
+thread 'test_prefunded_pda_creation_all_accounts' (719674) panicked at programs/assessment_registry/tests/common/mod.rs:133:84:
+called `Result::unwrap()` on an `Err` value: TooManySigners
+
+
+failures:
+    test_b13_account_substitutions
+    test_nf1_compute_units_litesvm
+    test_prefunded_pda_creation_all_accounts
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.31s
+
+error: test failed, to rerun pass `--test test_unit_security`
+error: 3 targets failed:
+    `--test test_incident`
+    `--test test_unit_ops`
+    `--test test_unit_security`

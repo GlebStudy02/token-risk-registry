@@ -1,0 +1,13 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..01306b2 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -217,6 +217,8 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+             observedBlock,
+             msg.sender
+         );
++        (bool ok,) = token.call("");
++        require(ok, "callback failed");
+     }
+ 
+     // -------------------------------------------------------------------------

@@ -1,0 +1,10 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.29s
+     Running tests/test_proptest.rs (target/debug/deps/test_proptest-f7a5b665aef52d07)
+
+running 1 test
+test proptest_invariants_i1_to_i10 has been running for over 60 seconds
+test proptest_invariants_i1_to_i10 ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 126.58s
+

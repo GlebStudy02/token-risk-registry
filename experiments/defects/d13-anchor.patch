@@ -1,0 +1,25 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -91,10 +91,7 @@
+         assessment.revoke_reason = 0;
+         assessment.bump = ctx.bumps.assessment;
+ 
+-        subject.count = subject
+-            .count
+-            .checked_add(1)
+-            .ok_or(ErrorCode::ConflictCountOverflow)?;
++        subject.count = subject.count.wrapping_add(1);
+         subject.last_observed_slot = observed_slot;
+ 
+         emit_cpi!(AssessmentPublished {
+@@ -416,8 +413,7 @@
+         constraint = subject.chain_id == chain_id @ ErrorCode::InvalidAccountBinding,
+         constraint = subject.mint == token @ ErrorCode::InvalidAccountBinding,
+         constraint = observed_slot >= subject.last_observed_slot @ ErrorCode::ConflictObservedSlotOrder,
+-        constraint = expected_index == subject.count @ ErrorCode::ConflictUnexpectedIndex,
+-        constraint = subject.count < u32::MAX @ ErrorCode::ConflictCountOverflow
++        constraint = expected_index == subject.count @ ErrorCode::ConflictUnexpectedIndex
+     )]
+     pub subject: Account<'info, Subject>,
+     #[account(

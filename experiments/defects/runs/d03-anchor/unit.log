@@ -1,0 +1,61 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.98s
+     Running tests/test_incident.rs (target/debug/deps/test_incident-13ba7640989bdf62)
+
+running 2 tests
+test test_incident_publisher_key_compromise_surfpool ... ignored
+test test_incident_publisher_key_compromise_litesvm ... FAILED
+
+failures:
+
+---- test_incident_publisher_key_compromise_litesvm stdout ----
+
+thread 'test_incident_publisher_key_compromise_litesvm' (626193) panicked at programs/assessment_registry/tests/test_incident.rs:208:5:
+publish by A must fail while paused
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_incident_publisher_key_compromise_litesvm
+
+test result: FAILED. 0 passed; 1 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.45s
+
+error: test failed, to rerun pass `--test test_incident`
+     Running tests/test_unit_ops.rs (target/debug/deps/test_unit_ops-ecc53b1963527225)
+
+running 7 tests
+test test_account_sizes_match_spec ... ok
+test test_o2_publish_positive_and_all_negatives ... FAILED
+test test_o1_initialize_success_and_negatives ... ok
+test test_o2a_register_subject_positive_and_negatives ... ok
+test test_o4_o5_publisher_management ... ok
+test test_o3_revoke_positive_and_all_negatives ... ok
+test test_o6_o7_o8_o9_pause_and_ownership ... ok
+
+failures:
+
+---- test_o2_publish_positive_and_all_negatives stdout ----
+
+thread 'test_o2_publish_positive_and_all_negatives' (626197) panicked at programs/assessment_registry/tests/common/mod.rs:437:19:
+expected transaction to fail: TransactionMetadata { signature: 51iEk2JkNdPVKPg3W3X5NWZnCcoWam2g8UBkfzGkVYJ1W3SwnAZVBJ3bnyDzfU2Xdx5uwitEva6UeE3VExuLdYU2, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: Publish", "Program 11111111111111111111111111111111 invoke [2]", "Program 11111111111111111111111111111111 success", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [2]", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 419 of 181058 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM success", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 20582 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM success"], inner_instructions: [[InnerInstruction { instruction: CompiledInstruction { program_id_index: 4, accounts: [0, 3], data: [0, 0, 0, 0, 176, 113, 26, 0, 0, 0, 0, 0, 121, 0, 0, 0, 0, 0, 0, 0, 81, 113, 31, 59, 232, 114, 75, 44, 117, 220, 157, 108, 162, 169, 129, 163, 250, 247, 167, 171, 198, 155, 247, 90, 140, 240, 188, 111, 208, 163, 237, 118] }, stack_height: 2 }, InnerInstruction { instruction: CompiledInstruction { program_id_index: 7, accounts: [5], data: [228, 69, 165, 46, 81, 203, 154, 29, 89, 227, 146, 146, 123, 183, 90, 217, 104, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 145, 250, 236, 105, 216, 94, 42, 23, 79, 107, 56, 162, 20, 17, 30, 62, 29, 38, 95, 0, 169, 158, 226, 113, 46, 23, 128, 229, 0, 0, 0, 0, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 1, 1, 0, 90, 0, 0, 0, 0, 0, 0, 0, 197, 165, 154, 115, 188, 12, 97, 166, 0, 76, 59, 141, 150, 238, 188, 175, 252, 216, 41, 2, 148, 81, 0, 75, 167, 122, 96, 225, 213, 37, 19, 201] }, stack_height: 2 }]], compute_units_consumed: 20582, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_o2_publish_positive_and_all_negatives
+
+test result: FAILED. 6 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s
+
+error: test failed, to rerun pass `--test test_unit_ops`
+     Running tests/test_unit_security.rs (target/debug/deps/test_unit_security-ef1c70e2cd162448)
+
+running 3 tests
+test test_prefunded_pda_creation_all_accounts ... ok
+test test_b13_account_substitutions ... ok
+test test_nf1_compute_units_litesvm ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.65s
+
+error: 2 targets failed:
+    `--test test_incident`
+    `--test test_unit_ops`

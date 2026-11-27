@@ -1,0 +1,13 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..fbe9887 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -157,7 +157,7 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+         uint8 riskLevel,
+         uint16 methodVersion,
+         uint64 observedBlock
+-    ) external whenNotPaused {
++    ) external {
+         if (!_publishers[msg.sender]) {
+             revert UnauthorizedPublisher(msg.sender);
+         }

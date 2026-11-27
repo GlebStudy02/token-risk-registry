@@ -1,0 +1,189 @@
+{
+  "total": 194,
+  "summary": {
+    "TestFail": 176,
+    "Uncaught": 18
+  },
+  "uncaught": [
+    {
+      "id": 72,
+      "slug": "CR",
+      "line": 38,
+      "context": "registry.pending_admin = Pubkey::default();",
+      "old": "registry.pending_admin = Pubkey::default();",
+      "new": "/* registry.pending_admin = Pubkey::default(); */",
+      "status": "Uncaught",
+      "duration_ms": 36982
+    },
+    {
+      "id": 73,
+      "slug": "CR",
+      "line": 39,
+      "context": "registry.paused = false;",
+      "old": "registry.paused = false;",
+      "new": "/* registry.paused = false; */",
+      "status": "Uncaught",
+      "duration_ms": 36892
+    },
+    {
+      "id": 80,
+      "slug": "CR",
+      "line": 60,
+      "context": "subject.count = 0;",
+      "old": "subject.count = 0;",
+      "new": "/* subject.count = 0; */",
+      "status": "Uncaught",
+      "duration_ms": 36583
+    },
+    {
+      "id": 81,
+      "slug": "CR",
+      "line": 61,
+      "context": "subject.last_observed_slot = 0;",
+      "old": "subject.last_observed_slot = 0;",
+      "new": "/* subject.last_observed_slot = 0; */",
+      "status": "Uncaught",
+      "duration_ms": 36789
+    },
+    {
+      "id": 90,
+      "slug": "CR",
+      "line": 88,
+      "context": "assessment.observed_slot = observed_slot;",
+      "old": "assessment.observed_slot = observed_slot;",
+      "new": "/* assessment.observed_slot = observed_slot; */",
+      "status": "Uncaught",
+      "duration_ms": 36381
+    },
+    {
+      "id": 91,
+      "slug": "CR",
+      "line": 89,
+      "context": "assessment.method_version = method_version;",
+      "old": "assessment.method_version = method_version;",
+      "new": "/* assessment.method_version = method_version; */",
+      "status": "Uncaught",
+      "duration_ms": 35580
+    },
+    {
+      "id": 93,
+      "slug": "CR",
+      "line": 91,
+      "context": "assessment.revoke_reason = 0;",
+      "old": "assessment.revoke_reason = 0;",
+      "new": "/* assessment.revoke_reason = 0; */",
+      "status": "Uncaught",
+      "duration_ms": 36180
+    },
+    {
+      "id": 131,
+      "slug": "CR",
+      "line": 303,
+      "context": "registry.pending_admin = Pubkey::default();",
+      "old": "registry.pending_admin = Pubkey::default();",
+      "new": "/* registry.pending_admin = Pubkey::default(); */",
+      "status": "Uncaught",
+      "duration_ms": 36780
+    },
+    {
+      "id": 135,
+      "slug": "IF",
+      "line": 179,
+      "context": "if current_lamports == 0 {",
+      "old": "current_lamports == 0",
+      "new": "false",
+      "status": "Uncaught",
+      "duration_ms": 36782
+    },
+    {
+      "id": 141,
+      "slug": "IT",
+      "line": 190,
+      "context": "if current_lamports < min_balance {",
+      "old": "current_lamports < min_balance",
+      "new": "true",
+      "status": "Uncaught",
+      "duration_ms": 37688
+    },
+    {
+      "id": 164,
+      "slug": "AOS",
+      "line": 170,
+      "context": "let space = 8 + Publisher::INIT_SPACE;",
+      "old": "+",
+      "new": "*",
+      "status": "Uncaught",
+      "duration_ms": 36483
+    },
+    {
+      "id": 168,
+      "slug": "COS",
+      "line": 127,
+      "context": "let is_admin = authority_key == registry.admin;",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 37287
+    },
+    {
+      "id": 173,
+      "slug": "COS",
+      "line": 172,
+      "context": "if *pub_info.owner == system_program::ID {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 36987
+    },
+    {
+      "id": 177,
+      "slug": "COS",
+      "line": 179,
+      "context": "if current_lamports == 0 {",
+      "old": "==",
+      "new": "<",
+      "status": "Uncaught",
+      "duration_ms": 37176
+    },
+    {
+      "id": 178,
+      "slug": "COS",
+      "line": 179,
+      "context": "if current_lamports == 0 {",
+      "old": "==",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 36786
+    },
+    {
+      "id": 182,
+      "slug": "COS",
+      "line": 190,
+      "context": "if current_lamports < min_balance {",
+      "old": "<",
+      "new": "!=",
+      "status": "Uncaught",
+      "duration_ms": 37186
+    },
+    {
+      "id": 183,
+      "slug": "COS",
+      "line": 190,
+      "context": "if current_lamports < min_balance {",
+      "old": "<",
+      "new": "<=",
+      "status": "Uncaught",
+      "duration_ms": 36374
+    },
+    {
+      "id": 190,
+      "slug": "COS",
+      "line": 229,
+      "context": "} else if pub_info.owner == ctx.program_id {",
+      "old": "==",
+      "new": ">=",
+      "status": "Uncaught",
+      "duration_ms": 36689
+    }
+  ]
+}

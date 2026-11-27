@@ -1,0 +1,112 @@
+No files changed, compilation skipped
+{"timestamp":1795800635,"event":"failure","invariant":"invariant_I2_ContiguousIndices","target":"test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest","reason":"assertion failed"}
+{"timestamp":1795800635,"event":"failure","invariant":"invariant_I3_ImmutablePublishedFields","target":"test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest","reason":"assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x746f6b656e300000000000000000000000000000000000000000000000000000"}
+{"timestamp":1795800635,"event":"failure","invariant":"invariant_I5_ObservedBlocksOrderedAndNotFuture","target":"test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest","reason":"assertion failed: 113 != 0"}
+{"timestamp":1795800635,"event":"failure","invariant":"invariant_I9_EventReplayedStateMatchesStorage","target":"test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest","reason":"assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x746f6b656e300000000000000000000000000000000000000000000000000000"}
+
+Ran 1 test for test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest
+[FAIL: assertion failed] invariant_I2_ContiguousIndices
+	[Sequence] (original: 58, shrunk: 2)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actAddPublisher(uint8,uint8) args=[0, 4]
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[14, 1, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x64295d14d9ee49959a21ba32d5dc243e7e41287ccc6b56899ff62dae58b1951a] invariant_I3_ImmutablePublishedFields
+	[Sequence] (original: 58, shrunk: 2)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actAddPublisher(uint8,uint8) args=[0, 4]
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[14, 0, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+[FAIL: assertion failed: 1 != 0] invariant_I5_ObservedBlocksOrderedAndNotFuture
+	[Sequence] (original: 58, shrunk: 2)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actAddPublisher(uint8,uint8) args=[0, 4]
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[14, 0, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x64295d14d9ee49959a21ba32d5dc243e7e41287ccc6b56899ff62dae58b1951a] invariant_I9_EventReplayedStateMatchesStorage
+	[Sequence] (original: 58, shrunk: 2)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actAddPublisher(uint8,uint8) args=[0, 4]
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[14, 0, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+AssessmentRegistryInvariantTest invariants: 4/10 invariants broken
+[PASS] invariant_I10_BalanceIndependence
+[PASS] invariant_I1_CountMonotonicAndUnitStep
+[FAIL: assertion failed] invariant_I2_ContiguousIndices
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x64295d14d9ee49959a21ba32d5dc243e7e41287ccc6b56899ff62dae58b1951a] invariant_I3_ImmutablePublishedFields
+[PASS] invariant_I4_RevocationAtMostOnce
+[FAIL: assertion failed: 1 != 0] invariant_I5_ObservedBlocksOrderedAndNotFuture
+[PASS] invariant_I6_PublisherWasActiveAtPublish
+[PASS] invariant_I7_PauseHaltsPublishingAndPublisherRevoke
+[PASS] invariant_I8_SingleNonZeroOwnerTwoStepOnly
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x64295d14d9ee49959a21ba32d5dc243e7e41287ccc6b56899ff62dae58b1951a] invariant_I9_EventReplayedStateMatchesStorage
+4 invariant failure(s) persisted to cache/invariant/failures/AssessmentRegistryInvariantTest — rerun to shrink
+ AssessmentRegistryInvariantTest invariants (runs: 256, calls: 12800, reverts: 0)
+
+╭-----------------+----------------------+-------+---------+----------╮
+| Contract        | Selector             | Calls | Reverts | Discards |
++=====================================================================+
+| RegistryHandler | actAcceptOwnership   | 1212  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actAddPublisher      | 1224  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actAdvanceBlock      | 1110  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actForceEth          | 1157  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actPause             | 1147  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actPublish           | 1152  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actRemovePublisher   | 1189  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actRenounceOwnership | 1121  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actRevoke            | 1185  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actTransferOwnership | 1152  | 0       | 0        |
+|-----------------+----------------------+-------+---------+----------|
+| RegistryHandler | actUnpause           | 1151  | 0       | 0        |
+╰-----------------+----------------------+-------+---------+----------╯
+
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 5.02s (5.01s CPU time)
+
+Ran 1 test suite in 5.03s (5.02s CPU time): 0 tests passed, 1 failed, 0 skipped (1 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/AssessmentRegistry.invariant.t.sol:AssessmentRegistryInvariantTest
+[FAIL: assertion failed] invariant_I2_ContiguousIndices
+	[Sequence] (original: 58, shrunk: 2)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actAddPublisher(uint8,uint8) args=[0, 4]
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[14, 1, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x64295d14d9ee49959a21ba32d5dc243e7e41287ccc6b56899ff62dae58b1951a] invariant_I3_ImmutablePublishedFields
+	[Sequence] (original: 58, shrunk: 2)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actAddPublisher(uint8,uint8) args=[0, 4]
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[14, 0, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+[FAIL: assertion failed: 1 != 0] invariant_I5_ObservedBlocksOrderedAndNotFuture
+	[Sequence] (original: 58, shrunk: 2)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actAddPublisher(uint8,uint8) args=[0, 4]
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[14, 0, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x64295d14d9ee49959a21ba32d5dc243e7e41287ccc6b56899ff62dae58b1951a] invariant_I9_EventReplayedStateMatchesStorage
+	[Sequence] (original: 58, shrunk: 2)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actAddPublisher(uint8,uint8) args=[0, 4]
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/AssessmentRegistry.invariant.t.sol:RegistryHandler]0x2e234DAe75C793f67A35089C9d99245E1C58470b calldata=actPublish(uint8,uint8,bytes32,uint8,uint16,uint8,uint8) args=[14, 0, 0x0000000000000000000000000000000000000000000000000000000000000000, 0, 0, 1, 1]
+
+AssessmentRegistryInvariantTest invariants: 4/10 invariants broken
+[PASS] invariant_I10_BalanceIndependence
+[PASS] invariant_I1_CountMonotonicAndUnitStep
+[FAIL: assertion failed] invariant_I2_ContiguousIndices
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x64295d14d9ee49959a21ba32d5dc243e7e41287ccc6b56899ff62dae58b1951a] invariant_I3_ImmutablePublishedFields
+[PASS] invariant_I4_RevocationAtMostOnce
+[FAIL: assertion failed: 1 != 0] invariant_I5_ObservedBlocksOrderedAndNotFuture
+[PASS] invariant_I6_PublisherWasActiveAtPublish
+[PASS] invariant_I7_PauseHaltsPublishingAndPublisherRevoke
+[PASS] invariant_I8_SingleNonZeroOwnerTwoStepOnly
+[FAIL: assertion failed: 0x0000000000000000000000000000000000000000000000000000000000000000 != 0x64295d14d9ee49959a21ba32d5dc243e7e41287ccc6b56899ff62dae58b1951a] invariant_I9_EventReplayedStateMatchesStorage
+4 invariant failure(s) persisted to cache/invariant/failures/AssessmentRegistryInvariantTest — rerun to shrink
+ AssessmentRegistryInvariantTest invariants (runs: 256, calls: 12800, reverts: 0)
+
+Encountered a total of 1 failing tests, 0 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+
+Fuzz seed: 0x53706563747265526567697374727931 (use `--fuzz-seed` to reproduce)

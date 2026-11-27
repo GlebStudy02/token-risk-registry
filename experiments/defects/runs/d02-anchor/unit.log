@@ -1,0 +1,106 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.25s
+     Running tests/test_incident.rs (target/debug/deps/test_incident-13ba7640989bdf62)
+
+running 2 tests
+test test_incident_publisher_key_compromise_surfpool ... ignored
+test test_incident_publisher_key_compromise_litesvm ... FAILED
+
+failures:
+
+---- test_incident_publisher_key_compromise_litesvm stdout ----
+
+thread 'test_incident_publisher_key_compromise_litesvm' (617670) panicked at programs/assessment_registry/tests/test_incident.rs:88:6:
+called `Result::unwrap()` on an `Err` value: FailedTransactionMetadata { err: InstructionError(0, Custom(6002)), meta: TransactionMetadata { signature: 2BJzeXn3sWYMKN6ZXPp4zDdtNnKqM2RdLiKTYAz5LgAYGXEj8Nhv74r6hohTE8g4Fd9ic8W6q8fLWAF8NUQUvcVd, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: AddPublisher", "Program log: AnchorError occurred. Error Code: UnauthorizedPublisher. Error Number: 6002. Error Message: Unauthorized: caller is not an active publisher.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 7123 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1772"], inner_instructions: [[]], compute_units_consumed: 7123, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 } }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_incident_publisher_key_compromise_litesvm
+
+test result: FAILED. 0 passed; 1 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+error: test failed, to rerun pass `--test test_incident`
+     Running tests/test_unit_ops.rs (target/debug/deps/test_unit_ops-ecc53b1963527225)
+
+running 7 tests
+test test_account_sizes_match_spec ... ok
+test test_o2a_register_subject_positive_and_negatives ... FAILED
+test test_o2_publish_positive_and_all_negatives ... FAILED
+test test_o3_revoke_positive_and_all_negatives ... FAILED
+test test_o1_initialize_success_and_negatives ... ok
+test test_o4_o5_publisher_management ... FAILED
+test test_o6_o7_o8_o9_pause_and_ownership ... ok
+
+failures:
+
+---- test_o2a_register_subject_positive_and_negatives stdout ----
+
+thread 'test_o2a_register_subject_positive_and_negatives' (617675) panicked at programs/assessment_registry/tests/test_unit_ops.rs:237:146:
+called `Result::unwrap()` on an `Err` value: FailedTransactionMetadata { err: InstructionError(0, Custom(6002)), meta: TransactionMetadata { signature: 2GyQSFLG5Vg4ZBwXz5PJXecAjeNv7grXrSTu6z4hHEW6pVPHcyJQhh3EgtfC5LY9zNrRH9fAnHqFWiAmUamNuLWY, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: AddPublisher", "Program log: AnchorError occurred. Error Code: UnauthorizedPublisher. Error Number: 6002. Error Message: Unauthorized: caller is not an active publisher.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 7123 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1772"], inner_instructions: [[]], compute_units_consumed: 7123, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 } }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- test_o2_publish_positive_and_all_negatives stdout ----
+
+thread 'test_o2_publish_positive_and_all_negatives' (617674) panicked at programs/assessment_registry/tests/test_unit_ops.rs:288:146:
+called `Result::unwrap()` on an `Err` value: FailedTransactionMetadata { err: InstructionError(0, Custom(6002)), meta: TransactionMetadata { signature: 2KgJLsCTjQi8KMC8fx7G7g264CRK6WWxUHxaDB4Ffg7nHsu6jFgLfBg3J5NBCj7HSnnQ7gMTd4b5x2eZWBJ3uDio, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: AddPublisher", "Program log: AnchorError occurred. Error Code: UnauthorizedPublisher. Error Number: 6002. Error Message: Unauthorized: caller is not an active publisher.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 10123 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1772"], inner_instructions: [[]], compute_units_consumed: 10123, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 } }
+
+---- test_o3_revoke_positive_and_all_negatives stdout ----
+
+thread 'test_o3_revoke_positive_and_all_negatives' (617676) panicked at programs/assessment_registry/tests/test_unit_ops.rs:384:146:
+called `Result::unwrap()` on an `Err` value: FailedTransactionMetadata { err: InstructionError(0, Custom(6002)), meta: TransactionMetadata { signature: 5R7DVNseLqy4ukeHUirAVitd93X1LXcUrgFLUbqwEtx3dJxSrCcG4BTkasExHRGTdZ1Ph7rmQE6i9hjQQwz7ApTV, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: AddPublisher", "Program log: AnchorError occurred. Error Code: UnauthorizedPublisher. Error Number: 6002. Error Message: Unauthorized: caller is not an active publisher.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 7123 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1772"], inner_instructions: [[]], compute_units_consumed: 7123, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 } }
+
+---- test_o4_o5_publisher_management stdout ----
+
+thread 'test_o4_o5_publisher_management' (617677) panicked at programs/assessment_registry/tests/common/mod.rs:440:5:
+expected error containing Custom(6001), got InstructionError(0, Custom(6002))
+logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: AddPublisher", "Program log: AnchorError occurred. Error Code: UnauthorizedPublisher. Error Number: 6002. Error Message: Unauthorized: caller is not an active publisher.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 7123 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1772"]
+
+
+failures:
+    test_o2_publish_positive_and_all_negatives
+    test_o2a_register_subject_positive_and_negatives
+    test_o3_revoke_positive_and_all_negatives
+    test_o4_o5_publisher_management
+
+test result: FAILED. 3 passed; 4 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s
+
+error: test failed, to rerun pass `--test test_unit_ops`
+     Running tests/test_unit_security.rs (target/debug/deps/test_unit_security-ef1c70e2cd162448)
+
+running 3 tests
+test test_b13_account_substitutions ... FAILED
+test test_nf1_compute_units_litesvm ... FAILED
+test test_prefunded_pda_creation_all_accounts ... FAILED
+
+failures:
+
+---- test_b13_account_substitutions stdout ----
+
+thread 'test_b13_account_substitutions' (617700) panicked at programs/assessment_registry/tests/test_unit_security.rs:37:118:
+called `Result::unwrap()` on an `Err` value: FailedTransactionMetadata { err: InstructionError(0, Custom(6002)), meta: TransactionMetadata { signature: 5y3GWLZ61nNCXsAXzbLcuCxJurcvDS8Zk982hErtQSggrGy24mQgAyEunAkmxGhDxFcevS9PhkVZRhQrcL3d2qns, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: AddPublisher", "Program log: AnchorError occurred. Error Code: UnauthorizedPublisher. Error Number: 6002. Error Message: Unauthorized: caller is not an active publisher.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 7123 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1772"], inner_instructions: [[]], compute_units_consumed: 7123, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 } }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- test_nf1_compute_units_litesvm stdout ----
+
+thread 'test_nf1_compute_units_litesvm' (617701) panicked at programs/assessment_registry/tests/test_unit_security.rs:209:135:
+called `Result::unwrap()` on an `Err` value: FailedTransactionMetadata { err: InstructionError(0, Custom(6002)), meta: TransactionMetadata { signature: 3F7kMBZMC6odmqTXygPPYDdjcz9DmR73NV1op2sf45tx2dGDHHLH6AC5cT6iGvH4MUtv7DB8bCBFVcekdwCWJuyj, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: AddPublisher", "Program log: AnchorError occurred. Error Code: UnauthorizedPublisher. Error Number: 6002. Error Message: Unauthorized: caller is not an active publisher.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 11623 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1772"], inner_instructions: [[]], compute_units_consumed: 11623, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 } }
+
+---- test_prefunded_pda_creation_all_accounts stdout ----
+
+thread 'test_prefunded_pda_creation_all_accounts' (617702) panicked at programs/assessment_registry/tests/test_unit_security.rs:185:118:
+add_publisher on pre-funded PDA: FailedTransactionMetadata { err: InstructionError(0, Custom(6002)), meta: TransactionMetadata { signature: 5szQ58fcVbwb47jDHFGXmoJinVkzzfcqLbjwT237qbiYzM5RcpQB2tjQ5UR1Ni6xGuWxnc5aCyEUsWtaMf122QYD, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: AddPublisher", "Program log: AnchorError occurred. Error Code: UnauthorizedPublisher. Error Number: 6002. Error Message: Unauthorized: caller is not an active publisher.", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 11623 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1772"], inner_instructions: [[]], compute_units_consumed: 11623, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 } }
+
+
+failures:
+    test_b13_account_substitutions
+    test_nf1_compute_units_litesvm
+    test_prefunded_pda_creation_all_accounts
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+error: test failed, to rerun pass `--test test_unit_security`
+error: 3 targets failed:
+    `--test test_incident`
+    `--test test_unit_ops`
+    `--test test_unit_security`

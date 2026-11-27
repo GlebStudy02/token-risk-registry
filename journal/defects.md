@@ -17,9 +17,9 @@
 | Что | Дата | Коммит |
 | --- | --- | --- |
 | Перечень дефектов закреплён | 2026-11-18 | `37faefbd6384651ed9d72b474af538c512e0e290` |
-| Базовая реализация Solidity |  |  |
-| Базовая реализация Anchor |  |  |
-| Параметры инвариантных прогонов (число прогонов, глубина, зерно) |  |  |
+| Базовая реализация Solidity | 2026-11-27 | `391c2aa6c0664ec528b814bcceaa66f6a631e0fe` (`evm/` с `0b40b61`, инцидентный тест PR #20) |
+| Базовая реализация Anchor | 2026-11-27 | `391c2aa6c0664ec528b814bcceaa66f6a631e0fe` (`solana/` с `ad3052c`, инцидентный тест PR #20) |
+| Параметры инвариантных прогонов (число прогонов, глубина, зерно) | 2026-11-27 | `391c2aa` (EVM: runs=256, depth=50, seed=`0x53706563747265526567697374727931`; Solana: cases=256, len=1..=25, ChaCha seed=`0x5370656374726533`) |
 
 Перечень закреплён в редакции указанного коммита. Запись о закреплении внесена 23.11.2026 отдельным запросом на слияние; тестов реестра в репозитории на этот момент нет. После этого перечень меняется только отдельной записью с причиной.
 
@@ -70,42 +70,49 @@
 
 | № | Реализация | Компилятор, фреймворк | Тесты операций | Инварианты | Статический анализ | Итог | Коммит прогона |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Д01 | Solidity |  |  |  |  |  |  |
-| Д01 | Anchor |  |  |  |  |  |  |
-| Д02 | Solidity |  |  |  |  |  |  |
-| Д02 | Anchor |  |  |  |  |  |  |
-| Д03 | Solidity |  |  |  |  |  |  |
-| Д03 | Anchor |  |  |  |  |  |  |
-| Д04 | Solidity |  |  |  |  |  |  |
-| Д04 | Anchor |  |  |  |  |  |  |
-| Д05 | Solidity |  |  |  |  |  |  |
-| Д05 | Anchor |  |  |  |  |  |  |
-| Д06 | Solidity |  |  |  |  |  |  |
-| Д06 | Anchor |  |  |  |  |  |  |
-| Д07 | Solidity |  |  |  |  |  |  |
-| Д07 | Anchor |  |  |  |  |  |  |
-| Д08 | Solidity |  |  |  |  |  |  |
-| Д08 | Anchor |  |  |  |  |  |  |
-| Д09 | Solidity |  |  |  |  |  |  |
-| Д09 | Anchor |  |  |  |  |  |  |
-| Д10 | Solidity |  |  |  |  |  |  |
-| Д10 | Anchor |  |  |  |  |  |  |
-| Д11 | Solidity |  |  |  |  |  |  |
-| Д11 | Anchor |  |  |  |  |  |  |
-| Д12 | Solidity |  |  |  |  |  |  |
-| Д12 | Anchor |  |  |  |  |  |  |
-| Д13 | Solidity |  |  |  |  |  |  |
-| Д13 | Anchor |  |  |  |  |  |  |
-| Д14 | Solidity |  |  |  |  |  |  |
-| Д15 | Solidity |  |  |  |  |  |  |
-| Д16 | Solidity |  |  |  |  |  |  |
-| Д17 | Anchor |  |  |  |  |  |  |
-| Д18 | Anchor |  |  |  |  |  |  |
-| Д19 | Anchor |  |  |  |  |  |  |
-| Д20 | Anchor |  |  |  |  |  |  |
-| Д21 | Anchor |  |  |  |  |  |  |
-| Д22 | Anchor |  |  |  |  |  |  |
-| Д23 | Anchor |  |  |  |  |  |  |
-| Д24 | Anchor |  |  |  |  |  |  |
-| Д25 | Anchor |  |  |  |  |  |  |
-| Д26 | Solidity |  |  |  |  |  |  |
+| Д01 | Solidity | нет | да (`test_O2_Publish_RevertUnauthorized_NotPublisher`, `test_Incident_*`) | да (`invariant_I6_PublisherWasActiveAtPublish`) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d01-sol.patch`) |
+| Д01 | Anchor | нет | да (`test_o2_publish_positive_and_all_negatives`, `test_incident_*`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d01-anchor.patch`) |
+| Д02 | Solidity | нет | да (`test_O4_AddPublisher_*`, `setUp`, всего 26) | нет | нет | обнаружен (тесты) | `391c2aa` (`d02-sol.patch`) |
+| Д02 | Anchor | нет | да (`test_o4_o5_publisher_management`, всего 8) | нет | нет | обнаружен (тесты) | `391c2aa` (`d02-anchor.patch`) |
+| Д03 | Solidity | нет | да (`test_O2_Publish_RevertPaused`, `test_Incident_*`) | да (`invariant_I7_PauseHaltsPublishingAndPublisherRevoke`) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d03-sol.patch`) |
+| Д03 | Anchor | нет | да (`test_o2_publish_positive_and_all_negatives`, `test_incident_*`) | да (`proptest_invariants_i1_to_i10`: I7) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d03-anchor.patch`) |
+| Д04 | Solidity | нет | да (`test_O3_Revoke_RevertPaused_PublisherWhilePaused`) | да (`invariant_I7_PauseHaltsPublishingAndPublisherRevoke`) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d04-sol.patch`) |
+| Д04 | Anchor | нет | да (`test_o3_revoke_positive_and_all_negatives`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d04-anchor.patch`) |
+| Д05 | Solidity | нет | да (`test_O3_Revoke_RevertUnauthorized`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d05-sol.patch`) |
+| Д05 | Anchor | нет | да (`test_o3_revoke_positive_and_all_negatives`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d05-anchor.patch`) |
+| Д06 | Solidity | нет | да (`test_O3_Revoke_RevertConflict_AlreadyRevoked`) | да (`invariant_I4_RevocationAtMostOnce`) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d06-sol.patch`) |
+| Д06 | Anchor | нет | да (`test_o3_revoke_positive_and_all_negatives`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d06-anchor.patch`) |
+| Д07 | Solidity | нет | да (`test_O2_Publish_RevertConflict_UnexpectedIndex`) | да (`invariant_I1`, `I2`, `I3`, `I5`, `I6`) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d07-sol.patch`) |
+| Д07 | Anchor | нет | да (`test_o2_publish_positive_and_all_negatives`) | да (`proptest_invariants_i1_to_i10`: I9/I2) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d07-anchor.patch`) |
+| Д08 | Solidity | нет | да (`test_O2_Publish_Success`, `test_Incident_*`, всего 8) | да (`invariant_I2`, `I3`, `I5`, `I9`) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d08-sol.patch`) |
+| Д08 | Anchor | нет | да (`test_o2_publish_positive_and_all_negatives`, `test_incident_*`, всего 5) | нет | нет | обнаружен (тесты) | `391c2aa` (`d08-anchor.patch`) |
+| Д09 | Solidity | нет | да (`test_O2_Publish_RevertConflict_ObservedBlockOrder`) | да (`invariant_I5_ObservedBlocksOrderedAndNotFuture`) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d09-sol.patch`) |
+| Д09 | Anchor | нет | да (`test_o2_publish_positive_and_all_negatives`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d09-anchor.patch`) |
+| Д10 | Solidity | нет | да (`test_O2_Publish_RevertInvalidInput_WrongChainId`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d10-sol.patch`) |
+| Д10 | Anchor | нет | да (`test_o2_publish_positive_and_all_negatives`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d10-anchor.patch`) |
+| Д11 | Solidity | нет | да (`test_O4_AddPublisher_Success_AlsoWhilePaused`) | да (`invariant_I9_EventReplayedStateMatchesStorage`) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d11-sol.patch`) |
+| Д11 | Anchor | нет | да (`test_o4_o5_publisher_management`) | да (`proptest_invariants_i1_to_i10`: I9) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d11-anchor.patch`) |
+| Д12 | Solidity | нет | да (`test_O3_Revoke_RevertUnauthorized`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d12-sol.patch`) |
+| Д12 | Anchor | нет | да (`test_o3_revoke_positive_and_all_negatives`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d12-anchor.patch`) |
+| Д13 | Solidity | нет | да (`test_O2_Publish_RevertConflict_CountOverflow`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d13-sol.patch`) |
+| Д13 | Anchor | нет | да (`test_o2_publish_positive_and_all_negatives`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d13-anchor.patch`) |
+| Д14 | Solidity | нет | да (`test_RenounceOwnership_AlwaysReverts`) | да (`invariant_I8_SingleNonZeroOwnerTwoStepOnly`, `I10`) | нет | обнаружен (тесты, инварианты) | `391c2aa` (`d14-sol.patch`) |
+| Д15 | Solidity | нет | нет | нет | да (Slither: `low-level-calls`) | обнаружен (статический анализ) | `391c2aa` (`d15-sol.patch`) |
+| Д16 | Solidity | нет | да (`test_O10_Reads_SuccessAndWorkOnPause`, `test_Incident_*`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d16-sol.patch`) |
+| Д17 | Anchor | нет | да (`test_o2_publish_*`, ещё 5: `TooManySigners` из-за смены флага `Signer` в IDL) | да (`TooManySigners` в `proptest` при сборке tx) | да (Radar: `Unconstrained UncheckedAccount`) | обнаружен (тесты, инварианты*, статический анализ) | `391c2aa` (`d17-anchor.patch`) |
+| Д18 | Anchor | нет | да (`test_b13_account_substitutions`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d18-anchor.patch`) |
+| Д19 | Anchor | нет (в `#[account(init)]` Anchor запрещает `bump = ...` при компиляции, см. `init-macro-check.log`; в `d19-anchor.patch` внесён через `UncheckedAccount`) | нет | нет | да (Radar: `Missing Bump Seed Canonicalization`, `Unconstrained UncheckedAccount`) | обнаружен (статический анализ) | `391c2aa` (`d19-anchor.patch`) |
+| Д20 | Anchor | нет | да (`test_b13_account_substitutions`) | нет | да (Radar: `Unconstrained UncheckedAccount`) | обнаружен (тесты, статический анализ) | `391c2aa` (`d20-anchor.patch`) |
+| Д21 | Anchor | нет | нет | нет | нет | не обнаружен (пробел проверок) | `391c2aa` (`d21-anchor.patch`) |
+| Д22 | Anchor | нет | да (`test_o3_revoke_positive_and_all_negatives`, `test_incident_*`) | нет | да (Radar: `Unchecked Close Target`) | обнаружен (тесты, статический анализ) | `391c2aa` (`d22-anchor.patch`) |
+| Д23 | Anchor | нет | да (`test_o2a_register_subject_positive_and_negatives`) | нет | да (Radar: `Init If Needed Reinitialization`) | обнаружен (тесты, статический анализ) | `391c2aa` (`d23-anchor.patch`) |
+| Д24 | Anchor | нет | да (`test_o1_initialize_success_and_negatives`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d24-anchor.patch`) |
+| Д25 | Anchor | нет | да (`test_o2a_register_subject_positive_and_negatives`) | нет | да (Radar: `Unconstrained UncheckedAccount`) | обнаружен (тесты, статический анализ) | `391c2aa` (`d25-anchor.patch`) |
+| Д26 | Solidity | нет | да (`test_NF1_PublishGas_1st_100th_1000th`) | нет | нет | обнаружен (тесты) | `391c2aa` (`d26-sol.patch`) |
+
+Примечания к таблице результатов:
+- Д02 (Anchor): в патче проверка перенесена на `ctx.remaining_accounts[0]`, чтобы не менять список аккаунтов IDL; `admin` не является издателем и отклоняется с `UnauthorizedPublisher`.
+- Д17 (Anchor): замена `Signer<'info>` на `UncheckedAccount<'info>` меняет сгенерированный `ToAccountMetas`/IDL (`is_signer = false`), поэтому тестовые клиенты `send_tx` падают при сборке транзакции с `TooManySigners` ещё до отправки в LiteSVM.
+- Д19 (Anchor): прямая попытка передать внешний `bump` в макросе `#[account(init, ..., bump = bump)]` отклоняется фреймворком Anchor 1.2.2 на этапе компиляции (`error: bump targets should not be provided with init`, лог сохранён в `experiments/defects/runs/d19-anchor/init-macro-check.log`). Чтобы дефект можно было внести и проверить всеми слоями без изменения сигнатуры инструкции, `d19-anchor.patch` использует `UncheckedAccount` и ручное создание аккаунта с перебором допустимых `bump`. Модульные тесты и `proptest` его не обнаружили (в `test_b13_account_substitutions` неканонический `bump` проверялся для `Publisher` и `Assessment`, но не для `Subject`), обнаружил только Radar.
+- Д21 (Anchor): снятие связи `assessment` и `subject` в `Revoke` прошло все тесты, `proptest` (клиент `ix_revoke` всегда строит согласованный PDA), `Clippy` и `Radar`.
+- Д26 (Solidity): Slither выдал `uninitialized-local` (`activeCount`) и `cyclomatic-complexity`, которые не относятся к проверке стоимости/циклов по Б12 и по п. 4 протокола не засчитываются.

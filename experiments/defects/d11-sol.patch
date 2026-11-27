@@ -1,0 +1,12 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..48aa00f 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -275,7 +275,6 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+             revert ConflictPublisherAlreadyActive(publisher);
+         }
+         _publishers[publisher] = true;
+-        emit PublisherAdded(publisher);
+     }
+ 
+     /// @notice Removes an authorized publisher without revoking their existing records (O5).

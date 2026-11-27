@@ -1,0 +1,47 @@
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.20s
+     Running tests/test_incident.rs (target/debug/deps/test_incident-13ba7640989bdf62)
+
+running 2 tests
+test test_incident_publisher_key_compromise_surfpool ... ignored
+test test_incident_publisher_key_compromise_litesvm ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.71s
+
+     Running tests/test_unit_ops.rs (target/debug/deps/test_unit_ops-ecc53b1963527225)
+
+running 7 tests
+test test_account_sizes_match_spec ... ok
+test test_o1_initialize_success_and_negatives ... ok
+test test_o2a_register_subject_positive_and_negatives ... ok
+test test_o3_revoke_positive_and_all_negatives ... FAILED
+test test_o4_o5_publisher_management ... ok
+test test_o2_publish_positive_and_all_negatives ... ok
+test test_o6_o7_o8_o9_pause_and_ownership ... ok
+
+failures:
+
+---- test_o3_revoke_positive_and_all_negatives stdout ----
+
+thread 'test_o3_revoke_positive_and_all_negatives' (651383) panicked at programs/assessment_registry/tests/common/mod.rs:437:19:
+expected transaction to fail: TransactionMetadata { signature: 337Fec3TfxLPPTmm2oDNNedFDfGp43Gc7AmeicEicLaoAbrMuSabHWQFLtTifsx97wKteQEwxn88ZqVF3z5bErAs, logs: ["Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]", "Program log: Instruction: Revoke", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [2]", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 419 of 188151 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM success", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 13084 of 200000 compute units", "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM success"], inner_instructions: [[InnerInstruction { instruction: CompiledInstruction { program_id_index: 5, accounts: [3], data: [228, 69, 165, 46, 81, 203, 154, 29, 63, 130, 134, 87, 108, 111, 104, 232, 104, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 30, 202, 179, 86, 185, 44, 165, 66, 156, 67, 58, 14, 75, 81, 197, 96, 95, 10, 40, 248, 178, 148, 124, 155, 162, 75, 215, 16, 0, 0, 0, 0, 4, 251, 99, 224, 7, 134, 74, 234, 188, 190, 24, 177, 252, 176, 157, 90, 241, 235, 37, 46, 206, 67, 183, 119, 103, 8, 192, 251, 53, 112, 125, 52, 74] }, stack_height: 2 }]], compute_units_consumed: 13084, return_data: TransactionReturnData { program_id: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM, data: [] }, fee: 10000 }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_o3_revoke_positive_and_all_negatives
+
+test result: FAILED. 6 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.17s
+
+error: test failed, to rerun pass `--test test_unit_ops`
+     Running tests/test_unit_security.rs (target/debug/deps/test_unit_security-ef1c70e2cd162448)
+
+running 3 tests
+test test_prefunded_pda_creation_all_accounts ... ok
+test test_b13_account_substitutions ... ok
+test test_nf1_compute_units_litesvm ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.90s
+
+error: 1 target failed:
+    `--test test_unit_ops`

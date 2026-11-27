@@ -1,0 +1,11 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -401,7 +401,6 @@
+         bump = publisher_account.bump,
+         constraint = publisher_account.authority == publisher.key() @ ErrorCode::UnauthorizedPublisher,
+         constraint = publisher_account.active @ ErrorCode::UnauthorizedPublisher,
+-        constraint = chain_id == registry.chain_id @ ErrorCode::InvalidChainId,
+         constraint = token != Pubkey::default() @ ErrorCode::InvalidTokenAddress,
+         constraint = report_hash != [0u8; 32] @ ErrorCode::InvalidReportHash,
+         constraint = method_version != 0 @ ErrorCode::InvalidMethodVersion,

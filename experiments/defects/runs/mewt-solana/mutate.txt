@@ -1,0 +1,3 @@
+ Generating mutants for targets: ["programs/assessment_registry/src/lib.rs"]
+ programs/assessment_registry/src/lib.rs (rust): 66 high, 80 medium, 48 low severity mutants
+ Successfully generated 194 and saved 194 new mutants for 1 target(s)

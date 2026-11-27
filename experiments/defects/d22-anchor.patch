@@ -1,0 +1,19 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -435,6 +435,7 @@
+ #[derive(Accounts)]
+ #[instruction(chain_id: u64, token: Pubkey, index: u32, reason: u8)]
+ pub struct Revoke<'info> {
++    #[account(mut)]
+     pub authority: Signer<'info>,
+     #[account(
+         seeds = [REGISTRY_SEED],
+@@ -453,6 +454,7 @@
+     pub subject: Account<'info, Subject>,
+     #[account(
+         mut,
++        close = authority,
+         seeds = [ASSESSMENT_SEED, subject.key().as_ref(), &index.to_le_bytes()],
+         bump = assessment.bump,
+         constraint = assessment.subject == subject.key() @ ErrorCode::InvalidAccountBinding,

@@ -1,0 +1,11 @@
+Compiling 8 files with Solc 0.8.39
+Solc 0.8.39 finished in 3.94s
+Compiler run successful!
+warning[missing-events-access-control]: `_publishers` is changed without an event but is used for access control
+    ╭▸ src/AssessmentRegistry.sol:277:9
+    │
+277 │         _publishers[publisher] = true;
+    │         ━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-access-control
+

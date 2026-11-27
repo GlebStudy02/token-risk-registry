@@ -1,0 +1,344 @@
+{
+  "baseline-sol": {
+    "tag": "baseline-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.367
+    },
+    "unit": {
+      "rc": 0,
+      "time_s": 1.537
+    },
+    "invariant": {
+      "rc": 0,
+      "time_s": 13.315
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.322
+    }
+  },
+  "d01-sol": {
+    "tag": "d01-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.043
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.555
+    },
+    "invariant": {
+      "rc": 1,
+      "time_s": 12.032
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.207
+    }
+  },
+  "d02-sol": {
+    "tag": "d02-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.227
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.262
+    },
+    "invariant": {
+      "rc": 0,
+      "time_s": 7.242
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.123
+    }
+  },
+  "d03-sol": {
+    "tag": "d03-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.264
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.596
+    },
+    "invariant": {
+      "rc": 1,
+      "time_s": 12.855
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.269
+    }
+  },
+  "d04-sol": {
+    "tag": "d04-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.545
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.806
+    },
+    "invariant": {
+      "rc": 1,
+      "time_s": 13.801
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.157
+    }
+  },
+  "d05-sol": {
+    "tag": "d05-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.323
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.574
+    },
+    "invariant": {
+      "rc": 0,
+      "time_s": 12.738
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.268
+    }
+  },
+  "d06-sol": {
+    "tag": "d06-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.569
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.755
+    },
+    "invariant": {
+      "rc": 1,
+      "time_s": 10.955
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.363
+    }
+  },
+  "d07-sol": {
+    "tag": "d07-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.535
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.603
+    },
+    "invariant": {
+      "rc": 1,
+      "time_s": 8.656
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.158
+    }
+  },
+  "d08-sol": {
+    "tag": "d08-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.476
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.445
+    },
+    "invariant": {
+      "rc": 1,
+      "time_s": 5.222
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.188
+    }
+  },
+  "d09-sol": {
+    "tag": "d09-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.194
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.385
+    },
+    "invariant": {
+      "rc": 1,
+      "time_s": 10.497
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.132
+    }
+  },
+  "d10-sol": {
+    "tag": "d10-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.232
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.553
+    },
+    "invariant": {
+      "rc": 0,
+      "time_s": 11.955
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.119
+    }
+  },
+  "d11-sol": {
+    "tag": "d11-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.181
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.334
+    },
+    "invariant": {
+      "rc": 1,
+      "time_s": 10.281
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.251
+    }
+  },
+  "d12-sol": {
+    "tag": "d12-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.193
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.453
+    },
+    "invariant": {
+      "rc": 0,
+      "time_s": 11.948
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.169
+    }
+  },
+  "d13-sol": {
+    "tag": "d13-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.171
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.434
+    },
+    "invariant": {
+      "rc": 0,
+      "time_s": 12.396
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.128
+    }
+  },
+  "d14-sol": {
+    "tag": "d14-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.072
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.545
+    },
+    "invariant": {
+      "rc": 1,
+      "time_s": 10.216
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.055
+    }
+  },
+  "d15-sol": {
+    "tag": "d15-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.441
+    },
+    "unit": {
+      "rc": 0,
+      "time_s": 1.445
+    },
+    "invariant": {
+      "rc": 0,
+      "time_s": 12.635
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.125
+    }
+  },
+  "d16-sol": {
+    "tag": "d16-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.243
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 1.581
+    },
+    "invariant": {
+      "rc": 0,
+      "time_s": 11.787
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.199
+    }
+  },
+  "d26-sol": {
+    "tag": "d26-sol",
+    "build": {
+      "rc": 0,
+      "time_s": 4.226
+    },
+    "unit": {
+      "rc": 1,
+      "time_s": 4.008
+    },
+    "invariant": {
+      "rc": 0,
+      "time_s": 12.197
+    },
+    "slither": {
+      "rc": 255,
+      "time_s": 1.088
+    }
+  }
+}

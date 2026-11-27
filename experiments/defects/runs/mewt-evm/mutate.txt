@@ -1,0 +1,3 @@
+ Generating mutants for targets: ["src/AssessmentRegistry.sol"]
+ src/AssessmentRegistry.sol (solidity): 52 high, 114 medium, 133 low severity mutants
+ Successfully generated 299 and saved 299 new mutants for 1 target(s)

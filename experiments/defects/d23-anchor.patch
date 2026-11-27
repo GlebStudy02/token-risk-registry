@@ -1,0 +1,24 @@
+diff --git a/solana/programs/assessment_registry/Cargo.toml b/solana/programs/assessment_registry/Cargo.toml
+--- a/solana/programs/assessment_registry/Cargo.toml
++++ b/solana/programs/assessment_registry/Cargo.toml
+@@ -20,7 +20,7 @@
+ custom-panic = []
+ 
+ [dependencies]
+-anchor-lang = { version = "1.2.2", features = ["event-cpi"] }
++anchor-lang = { version = "1.2.2", features = ["event-cpi", "init-if-needed"] }
+ 
+ [dev-dependencies]
+ bs58 = "0.5"
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -365,7 +365,7 @@
+     )]
+     pub publisher_account: Account<'info, Publisher>,
+     #[account(
+-        init,
++        init_if_needed,
+         payer = payer,
+         space = 8 + Subject::INIT_SPACE,
+         seeds = [SUBJECT_SEED, &chain_id.to_le_bytes(), token.as_ref()],

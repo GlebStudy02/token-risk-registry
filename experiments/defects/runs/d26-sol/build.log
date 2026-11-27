@@ -1,0 +1,11 @@
+Compiling 8 files with Solc 0.8.39
+Solc 0.8.39 finished in 4.00s
+Compiler run successful!
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/AssessmentRegistry.sol:198:17
+    │
+198 │                 activeCount++;
+    │                 ━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+

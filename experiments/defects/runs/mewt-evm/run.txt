@@ -1,0 +1,16 @@
+ Running baseline test to ensure tests pass before applying mutations...
+ Baseline test passed successfully!
+ Starting mutation campaign with 1 targets (299 untested mutants)
+ Estimated maximum completion time: 5 hours
+ Mutation campaign completed in 12 minutes
+ 
+ Campaign Summary:
+   Tested:   299 mutants
+   Caught:   282 mutants
+   Uncaught: 17 mutants
+   Skipped:  0 mutants
+ Mutation testing campaign completed successfully
+
+real	11m49.176s
+user	10m59.250s
+sys	1m58.441s

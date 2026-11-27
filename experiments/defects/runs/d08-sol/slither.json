@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.20",
+            "source_mapping": {
+              "start": 102,
+              "length": 24,
+              "filename_relative": "lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+              "filename_absolute": "/root/trr-defects/evm/lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+              "filename_short": "lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+              "is_dependency": true,
+              "lines": [
+                4
+              ],
+              "starting_column": 1,
+              "ending_column": 25
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".20"
+              ]
+            }
+          },
+          {
+            "type": "pragma",
+            "name": "^0.8.20",
+            "source_mapping": {
+              "start": 107,
+              "length": 24,
+              "filename_relative": "lib/openzeppelin-contracts/contracts/access/Ownable2Step.sol",
+              "filename_absolute": "/root/trr-defects/evm/lib/openzeppelin-contracts/contracts/access/Ownable2Step.sol",
+              "filename_short": "lib/openzeppelin-contracts/contracts/access/Ownable2Step.sol",
+              "is_dependency": true,
+              "lines": [
+                4
+              ],
+              "starting_column": 1,
+              "ending_column": 25
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".20"
+              ]
+            }
+          },
+          {
+            "type": "pragma",
+            "name": "^0.8.20",
+            "source_mapping": {
+              "start": 101,
+              "length": 24,
+              "filename_relative": "lib/openzeppelin-contracts/contracts/utils/Context.sol",
+              "filename_absolute": "/root/trr-defects/evm/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+              "filename_short": "lib/openzeppelin-contracts/contracts/utils/Context.sol",
+              "is_dependency": true,
+              "lines": [
+                4
+              ],
+              "starting_column": 1,
+              "ending_column": 25
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".20"
+              ]
+            }
+          },
+          {
+            "type": "pragma",
+            "name": "^0.8.20",
+            "source_mapping": {
+              "start": 102,
+              "length": 24,
+              "filename_relative": "lib/openzeppelin-contracts/contracts/utils/Pausable.sol",
+              "filename_absolute": "/root/trr-defects/evm/lib/openzeppelin-contracts/contracts/utils/Pausable.sol",
+              "filename_short": "lib/openzeppelin-contracts/contracts/utils/Pausable.sol",
+              "is_dependency": true,
+              "lines": [
+                4
+              ],
+              "starting_column": 1,
+              "ending_column": 25
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".20"
+              ]
+            }
+          },
+          {
+            "type": "pragma",
+            "name": "0.8.39",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "src/AssessmentRegistry.sol",
+              "filename_absolute": "/root/trr-defects/evm/src/AssessmentRegistry.sol",
+              "filename_short": "src/AssessmentRegistry.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "0.8",
+                ".39"
+              ]
+            }
+          }
+        ],
+        "description": "2 different versions of Solidity are used:\n\t- Version constraint ^0.8.20 is used by:\n\t\t-^0.8.20 (lib/openzeppelin-contracts/contracts/access/Ownable.sol#4)\n\t\t-^0.8.20 (lib/openzeppelin-contracts/contracts/access/Ownable2Step.sol#4)\n\t\t-^0.8.20 (lib/openzeppelin-contracts/contracts/utils/Context.sol#4)\n\t\t-^0.8.20 (lib/openzeppelin-contracts/contracts/utils/Pausable.sol#4)\n\t- Version constraint 0.8.39 is used by:\n\t\t-0.8.39 (src/AssessmentRegistry.sol#2)\n",
+        "markdown": "2 different versions of Solidity are used:\n\t- Version constraint ^0.8.20 is used by:\n\t\t-[^0.8.20](lib/openzeppelin-contracts/contracts/access/Ownable.sol#L4)\n\t\t-[^0.8.20](lib/openzeppelin-contracts/contracts/access/Ownable2Step.sol#L4)\n\t\t-[^0.8.20](lib/openzeppelin-contracts/contracts/utils/Context.sol#L4)\n\t\t-[^0.8.20](lib/openzeppelin-contracts/contracts/utils/Pausable.sol#L4)\n\t- Version constraint 0.8.39 is used by:\n\t\t-[0.8.39](src/AssessmentRegistry.sol#L2)\n",
+        "first_markdown_element": "lib/openzeppelin-contracts/contracts/access/Ownable.sol#L4",
+        "id": "731f38a6f63829576a656ca90e0bbcd903cdc7e20eed77eb5be657cba6f1c117",
+        "check": "pragma",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#different-pragma-directives-are-used"
+      }
+    ]
+  }
+}

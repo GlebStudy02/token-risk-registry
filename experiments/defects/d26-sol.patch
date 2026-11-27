@@ -1,0 +1,20 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..7246cc0 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -192,6 +192,15 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+         if (subject.count == type(uint32).max) {
+             revert ConflictCountOverflow();
+         }
++        uint32 activeCount;
++        for (uint32 i = 0; i < subject.count; i++) {
++            if (_assessments[key][i].revokeReason == 0) {
++                activeCount++;
++            }
++        }
++        if (activeCount == type(uint32).max) {
++            revert ConflictCountOverflow();
++        }
+ 
+         _assessments[key][expectedIndex] = Assessment({
+             reportHash: reportHash,

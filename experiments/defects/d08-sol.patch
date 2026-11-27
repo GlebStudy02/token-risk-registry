@@ -1,0 +1,13 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..9c1b7bd 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -193,7 +193,7 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+             revert ConflictCountOverflow();
+         }
+ 
+-        _assessments[key][expectedIndex] = Assessment({
++        _assessments[key][expectedIndex + 1] = Assessment({
+             reportHash: reportHash,
+             publisher: msg.sender,
+             observedBlock: observedBlock,

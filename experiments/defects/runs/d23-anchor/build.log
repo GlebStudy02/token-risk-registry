@@ -1,0 +1,15 @@
+Program ID mismatch detected for program 'assessment_registry':
+  Keypair file has: BcNK3voawREqnYEhiUPHwazFr8dGupdfRY8DKWjkT79g
+  Source code has:  6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM
+
+Please run 'anchor keys sync' to update the program ID in your source code or use the '--ignore-keys' flag to skip this check.
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `release` profile [optimized] target(s) in 5.07s
+   Compiling assessment_registry v1.0.0 (/root/trr-defects/solana/programs/assessment_registry)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.01s
+     Running unittests src/lib.rs (/root/trr-defects/solana/target/debug/deps/assessment_registry-93ba484b44cd47ab)
+     Running tests/test_deploy_localnet.rs (/root/trr-defects/solana/target/debug/deps/test_deploy_localnet-8a10f988f7be527e)
+     Running tests/test_incident.rs (/root/trr-defects/solana/target/debug/deps/test_incident-f3dac360afb8e139)
+     Running tests/test_proptest.rs (/root/trr-defects/solana/target/debug/deps/test_proptest-408fb14ea288e738)
+     Running tests/test_unit_ops.rs (/root/trr-defects/solana/target/debug/deps/test_unit_ops-dcb1375cb3d712f9)
+     Running tests/test_unit_security.rs (/root/trr-defects/solana/target/debug/deps/test_unit_security-eb27b47626ef1ea9)

@@ -1,0 +1,14 @@
+diff --git a/evm/src/AssessmentRegistry.sol b/evm/src/AssessmentRegistry.sol
+index 91a290a..87437af 100644
+--- a/evm/src/AssessmentRegistry.sol
++++ b/evm/src/AssessmentRegistry.sol
+@@ -253,9 +253,6 @@ contract AssessmentRegistry is Ownable2Step, Pausable {
+             }
+         }
+ 
+-        if (assessment.revokeReason != 0) {
+-            revert ConflictAlreadyRevoked(index);
+-        }
+ 
+         assessment.revokeReason = reason;
+ 

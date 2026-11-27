@@ -1,0 +1,37 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -160,6 +160,23 @@
+ 
+     /// O4: Add (or reactivate) an authorized publisher (P-11, P-13). Works while paused (B9).
+     pub fn add_publisher(ctx: Context<AddPublisher>, publisher: Pubkey) -> Result<()> {
++        let caller_key = ctx.accounts.admin.key();
++        let caller_pub_info = ctx
++            .remaining_accounts
++            .first()
++            .ok_or(ErrorCode::UnauthorizedPublisher)?;
++        let (expected_caller_pda, expected_caller_bump) =
++            Pubkey::find_program_address(&[PUBLISHER_SEED, caller_key.as_ref()], ctx.program_id);
++        require_keys_eq!(caller_pub_info.key(), expected_caller_pda, ErrorCode::UnauthorizedPublisher);
++        require_keys_eq!(*caller_pub_info.owner, *ctx.program_id, ErrorCode::UnauthorizedPublisher);
++        let caller_data = caller_pub_info.try_borrow_data()?;
++        let caller_pub = Publisher::try_deserialize(&mut &caller_data[..])
++            .map_err(|_| ErrorCode::UnauthorizedPublisher)?;
++        require_eq!(caller_pub.bump, expected_caller_bump, ErrorCode::UnauthorizedPublisher);
++        require_keys_eq!(caller_pub.authority, caller_key, ErrorCode::UnauthorizedPublisher);
++        require!(caller_pub.active, ErrorCode::UnauthorizedPublisher);
++        drop(caller_data);
++
+         require!(
+             publisher != Pubkey::default(),
+             ErrorCode::InvalidPublisherAddress
+@@ -471,8 +488,7 @@
+     pub admin: Signer<'info>,
+     #[account(
+         seeds = [REGISTRY_SEED],
+-        bump = registry.bump,
+-        constraint = registry.admin == admin.key() @ ErrorCode::UnauthorizedAdmin
++        bump = registry.bump
+     )]
+     pub registry: Account<'info, Registry>,
+     /// CHECK: Canonical PDA verified via seeds+bump; owner, type discriminator, and fields

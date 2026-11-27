@@ -1,0 +1,41 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -78,6 +78,10 @@
+         method_version: u16,
+         observed_slot: u64,
+     ) -> Result<()> {
++        let pub_data = ctx.accounts.publisher_account.try_borrow_data()?;
++        let pub_state = Publisher::try_deserialize_unchecked(&mut &pub_data[..])
++            .map_err(|_| ErrorCode::UnauthorizedPublisher)?;
++        require!(pub_state.active, ErrorCode::UnauthorizedPublisher);
+         let subject = &mut ctx.accounts.subject;
+         let assessment = &mut ctx.accounts.assessment;
+ 
+@@ -393,14 +397,7 @@
+     #[account(
+         seeds = [REGISTRY_SEED],
+         bump = registry.bump,
+-        constraint = !registry.paused @ ErrorCode::PausedEnforced
+-    )]
+-    pub registry: Account<'info, Registry>,
+-    #[account(
+-        seeds = [PUBLISHER_SEED, publisher.key().as_ref()],
+-        bump = publisher_account.bump,
+-        constraint = publisher_account.authority == publisher.key() @ ErrorCode::UnauthorizedPublisher,
+-        constraint = publisher_account.active @ ErrorCode::UnauthorizedPublisher,
++        constraint = !registry.paused @ ErrorCode::PausedEnforced,
+         constraint = chain_id == registry.chain_id @ ErrorCode::InvalidChainId,
+         constraint = token != Pubkey::default() @ ErrorCode::InvalidTokenAddress,
+         constraint = report_hash != [0u8; 32] @ ErrorCode::InvalidReportHash,
+@@ -408,7 +405,9 @@
+         constraint = risk_level <= MAX_RISK_LEVEL @ ErrorCode::InvalidRiskLevel,
+         constraint = observed_slot <= Clock::get()?.slot @ ErrorCode::InvalidObservedSlot
+     )]
+-    pub publisher_account: Account<'info, Publisher>,
++    pub registry: Account<'info, Registry>,
++    /// CHECK: intentional unchecked publisher account (D20)
++    pub publisher_account: UncheckedAccount<'info>,
+     #[account(
+         mut,
+         seeds = [SUBJECT_SEED, &chain_id.to_le_bytes(), token.as_ref()],

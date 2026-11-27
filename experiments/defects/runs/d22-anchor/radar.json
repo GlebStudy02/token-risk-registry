@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Unchecked Close Target",
+        "description": "Anchor close constraints that direct lamports to an unvalidated target can let attackers choose an arbitrary beneficiary when the close target is not proven to be the legitimate owner.",
+        "severity": "Medium",
+        "certainty": "Medium",
+        "locations": [
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:457:17-26"
+        ]
+    },
+    {
+        "name": "Missing has_one Constraint",
+        "description": "An account holding an authority Pubkey should be tied to the signer that claims it, either with a has_one constraint or an explicit key comparison. Without one, any signer can act on another account's behalf.",
+        "severity": "Low",
+        "certainty": "Low",
+        "locations": [
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:435:3-9",
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:468:3-9",
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:493:3-9",
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:513:3-9"
+        ]
+    },
+    {
+        "name": "Type Cosplay",
+        "description": "Type cosplay vulnerability occurs when a program fails to validate that an account is of the expected type, allowing malicious accounts to masquerade as legitimate program accounts.",
+        "severity": "Low",
+        "certainty": "Low",
+        "locations": [
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:231:40-55"
+        ]
+    }
+]

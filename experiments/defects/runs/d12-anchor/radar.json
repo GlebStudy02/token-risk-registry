@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Missing has_one Constraint",
+        "description": "An account holding an authority Pubkey should be tied to the signer that claims it, either with a has_one constraint or an explicit key comparison. Without one, any signer can act on another account's behalf.",
+        "severity": "Low",
+        "certainty": "Low",
+        "locations": [
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:434:3-9",
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:465:3-9",
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:490:3-9",
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:510:3-9"
+        ]
+    },
+    {
+        "name": "Type Cosplay",
+        "description": "Type cosplay vulnerability occurs when a program fails to validate that an account is of the expected type, allowing malicious accounts to masquerade as legitimate program accounts.",
+        "severity": "Low",
+        "certainty": "Low",
+        "locations": [
+            "/root/trr-defects/solana/programs/assessment_registry/src/lib.rs:230:40-55"
+        ]
+    }
+]

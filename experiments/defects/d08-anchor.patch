@@ -1,0 +1,12 @@
+diff --git a/solana/programs/assessment_registry/src/lib.rs b/solana/programs/assessment_registry/src/lib.rs
+--- a/solana/programs/assessment_registry/src/lib.rs
++++ b/solana/programs/assessment_registry/src/lib.rs
+@@ -82,7 +82,7 @@
+         let assessment = &mut ctx.accounts.assessment;
+ 
+         assessment.subject = subject.key();
+-        assessment.index = expected_index;
++        assessment.index = expected_index + 1;
+         assessment.report_hash = report_hash;
+         assessment.publisher = ctx.accounts.publisher.key();
+         assessment.observed_slot = observed_slot;
