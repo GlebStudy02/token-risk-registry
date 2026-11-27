@@ -3,12 +3,12 @@
   "chain": "solana:localnet",
   "family": "solana",
   "registryChainId": "104",
-  "genesisHash": "BHzohqt3ShMVecrgk3WEzvcKs8rNHFNosoU41zGuXCu6",
+  "genesisHash": "6MzSK79EsmEjuq4jxu36m39Rty6Lfz91PjUD8EZjy2Sn",
   "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
   "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
   "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
-  "deployTx": "36n1gd7J68BAGsdfCKoEzYFkSpJWJmoRwwGRaYWrpUAfp8onZLJJgb9jhmrnC9cMM8oJNoQtBYxhkqH1JnwtXJ6d",
-  "deploySlot": "73",
+  "deployTx": "4peCopXEv798N8QpnsFbTJLBm6Ran3cjGarKVgw2jU54uQopfoSB5wCcm2DpPEUzFxvkWvfUSKZw2qJS7pPHCPSJ",
+  "deploySlot": "55",
   "idlSha256": "452877690d5d1d79a165977cd2e5b569a8c17df7f149177bbc93bcd0b4170b2c",
   "contractVersion": "registry-v1.0.0"
 }

@@ -1,0 +1,22 @@
+[package]
+name = "decoy_emitter"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "decoy_emitter"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-log-ix-name = []
+
+[dependencies]
+anchor-lang = { version = "1.2.2", features = ["event-cpi"] }
+
+[profile.release]
+overflow-checks = true

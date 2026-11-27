@@ -1,0 +1,15 @@
+{
+  "accept": false,
+  "blockHash": "SURFNETxSAFEHASHxxxxxxxxxxxxxxxxxxxxxxxxx38",
+  "case": "13-reject-failed-tx",
+  "chain": "solana:localnet",
+  "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+  "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+  "expectedEvents": [],
+  "genesisHash": "6MzSK79EsmEjuq4jxu36m39Rty6Lfz91PjUD8EZjy2Sn",
+  "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+  "registryChainId": "104",
+  "rejectReason": "failed_transaction",
+  "signature": "3CWMm5TLTEcdvmoXCZQvZrqV5dHnwYGQFAGC9b4gWB8HyZfX9xecRN8thAqxnar72Wcjr9bJewqU6Zr8V2AC3EQc",
+  "slot": "86"
+}

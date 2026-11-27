@@ -1,0 +1,22 @@
+{
+  "accept": true,
+  "blockHash": "SURFNETxSAFEHASHxxxxxxxxxxxxxxxxxxxxxxxxx2f",
+  "case": "06-pause",
+  "chain": "solana:localnet",
+  "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+  "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+  "expectedEvents": [
+    {
+      "args": {
+        "account": "FBNFCxDyHM4WJthNy9EuZVGZ5Y4Yjxo1FgrUJEzDCDvR"
+      },
+      "name": "Paused"
+    }
+  ],
+  "genesisHash": "6MzSK79EsmEjuq4jxu36m39Rty6Lfz91PjUD8EZjy2Sn",
+  "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+  "registryChainId": "104",
+  "rejectReason": null,
+  "signature": "3bLroShffgNoEUJqZr8gvXvA1ceA1RyTMF3kdkNszKBqMXs8BhP9T3xTxKpnmsAQPWtCqFJaMBaAMQU9zHcbkbzU",
+  "slot": "77"
+}

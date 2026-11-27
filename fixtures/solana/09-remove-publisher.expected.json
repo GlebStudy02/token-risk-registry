@@ -1,0 +1,22 @@
+{
+  "accept": true,
+  "blockHash": "SURFNETxSAFEHASHxxxxxxxxxxxxxxxxxxxxxxxxx33",
+  "case": "09-remove-publisher",
+  "chain": "solana:localnet",
+  "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+  "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+  "expectedEvents": [
+    {
+      "args": {
+        "publisher": "GmF3H8dZp23kuWDiCLYvoE8UKJbkrRF2bpC8yzG7uifb"
+      },
+      "name": "PublisherRemoved"
+    }
+  ],
+  "genesisHash": "6MzSK79EsmEjuq4jxu36m39Rty6Lfz91PjUD8EZjy2Sn",
+  "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+  "registryChainId": "104",
+  "rejectReason": null,
+  "signature": "49Hg1cSQ53c8sgSEj6PeiDx68GysWpqHbgDTfgYy7ERQW7akoKb9G4NH7mwvtrZL7w447bo8m1V5Z93SYtqeEXYz",
+  "slot": "81"
+}

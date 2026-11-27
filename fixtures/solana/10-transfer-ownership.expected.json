@@ -1,0 +1,23 @@
+{
+  "accept": true,
+  "blockHash": "SURFNETxSAFEHASHxxxxxxxxxxxxxxxxxxxxxxxxx34",
+  "case": "10-transfer-ownership",
+  "chain": "solana:localnet",
+  "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+  "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+  "expectedEvents": [
+    {
+      "args": {
+        "newOwner": "AMiLNx6dip7wwM5YYiGFGe3hnHwxGJHFRjRy37PAVkuj",
+        "previousOwner": "FBNFCxDyHM4WJthNy9EuZVGZ5Y4Yjxo1FgrUJEzDCDvR"
+      },
+      "name": "OwnershipTransferStarted"
+    }
+  ],
+  "genesisHash": "6MzSK79EsmEjuq4jxu36m39Rty6Lfz91PjUD8EZjy2Sn",
+  "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+  "registryChainId": "104",
+  "rejectReason": null,
+  "signature": "35K8ELXbt25g9FeQAksZuRgWgHgbt1SDxiRmDxLmyDaMobQu5owzQMrSRvD3i2cQKKenkFv4SBaCey7pL885EMhz",
+  "slot": "82"
+}
