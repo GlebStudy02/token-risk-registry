@@ -24,6 +24,7 @@ cd "$DECOY_DIR"
 cargo build-sbf --manifest-path "$DECOY_DIR/Cargo.toml" --sbf-out-dir "$DECOY_DIR/target/deploy"
 
 # 2. Start offline Surfpool
+cd /tmp
 surfpool start --offline --no-tui --no-deploy --port "$PORT" --ws-port "$WS_PORT" --no-studio > /tmp/surfpool-fixtures.log 2>&1 &
 SURF_PID=$!
 trap 'kill "$SURF_PID" 2>/dev/null || true; wait "$SURF_PID" 2>/dev/null || true' EXIT
