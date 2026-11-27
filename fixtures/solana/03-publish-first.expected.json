@@ -1,0 +1,29 @@
+{
+  "accept": true,
+  "blockHash": "SURFNETxSAFEHASHxxxxxxxxxxxxxxxxxxxxxxxxx2c",
+  "case": "03-publish-first",
+  "chain": "solana:localnet",
+  "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+  "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+  "expectedEvents": [
+    {
+      "args": {
+        "chainId": "104",
+        "index": 0,
+        "methodVersion": 1,
+        "observedSlot": "72",
+        "publisher": "GmF3H8dZp23kuWDiCLYvoE8UKJbkrRF2bpC8yzG7uifb",
+        "reportHash": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "riskLevel": 2,
+        "token": "11157t3sqMV725NVRLrVQbAu98Jjfk1uCKehJnXXQs"
+      },
+      "name": "AssessmentPublished"
+    }
+  ],
+  "genesisHash": "6MzSK79EsmEjuq4jxu36m39Rty6Lfz91PjUD8EZjy2Sn",
+  "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+  "registryChainId": "104",
+  "rejectReason": null,
+  "signature": "3ZLdHttSvmrUVMnCAep9GA6ud8w9niwPkqgmfVdUSxtsdQ2DnSNmzLxkwgciPPkihNvWuFZA8HEuSRkojiWXczwM",
+  "slot": "74"
+}

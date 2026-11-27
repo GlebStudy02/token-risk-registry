@@ -1,0 +1,96 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "blockTime": null,
+    "meta": {
+      "computeUnitsConsumed": 6456,
+      "err": null,
+      "fee": 10000,
+      "innerInstructions": [
+        {
+          "index": 0,
+          "instructions": [
+            {
+              "accounts": [
+                3
+              ],
+              "data": "3VGsCXGULqTBQQWtuGuq2pBjCTfs755pkGaAcM5wuCVJA8EJKxGmJKTSEMJmv4ZxsQwxnK2QNwHZ878jju7ZbxpHhExRwLfwi259LNcvkNUpsP",
+              "programIdIndex": 4,
+              "stackHeight": 2
+            }
+          ]
+        }
+      ],
+      "loadedAddresses": {
+        "readonly": [],
+        "writable": []
+      },
+      "logMessages": [
+        "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]",
+        "Program log: Instruction: AcceptOwnership",
+        "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [2]",
+        "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 419 of 194488 compute units",
+        "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM success",
+        "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 6456 of 200000 compute units",
+        "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM success"
+      ],
+      "postBalances": [
+        9997960480760,
+        0,
+        1066800,
+        0,
+        833120
+      ],
+      "postTokenBalances": [],
+      "preBalances": [
+        9997960490760,
+        0,
+        1066800,
+        0,
+        833120
+      ],
+      "preTokenBalances": [],
+      "rewards": [],
+      "status": {
+        "Ok": null
+      }
+    },
+    "slot": 84,
+    "transaction": {
+      "message": {
+        "accountKeys": [
+          "FBNFCxDyHM4WJthNy9EuZVGZ5Y4Yjxo1FgrUJEzDCDvR",
+          "AMiLNx6dip7wwM5YYiGFGe3hnHwxGJHFRjRy37PAVkuj",
+          "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+          "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+          "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM"
+        ],
+        "header": {
+          "numReadonlySignedAccounts": 1,
+          "numReadonlyUnsignedAccounts": 2,
+          "numRequiredSignatures": 2
+        },
+        "instructions": [
+          {
+            "accounts": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "data": "VnVctNXAKG1",
+            "programIdIndex": 4,
+            "stackHeight": 1
+          }
+        ],
+        "recentBlockhash": "SURFNETxSAFEHASHxxxxxxxxxxxxxxxxxxxxxxxxx35"
+      },
+      "signatures": [
+        "5p5nsX53YbuNtehwskaXNESLZqfoCSyfSFVrMwuJQ1mTMD6vLbARqddaPri328BLxuy1SYttWw61WRG2m5Nzfw91",
+        "3gj85E6joeXNz8yYGixuGEiifRXSsbKG92E2uXfjrvxV2JavSPR5gZ7qYkBQyfui69jMUowZFVe7VCE3MWFGfuSm"
+      ]
+    },
+    "version": "legacy"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "accept": false,
+  "blockHash": "SURFNETxSAFEHASHxxxxxxxxxxxxxxxxxxxxxxxxx37",
+  "case": "12-reject-wrong-program",
+  "chain": "solana:localnet",
+  "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+  "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+  "expectedEvents": [],
+  "genesisHash": "6MzSK79EsmEjuq4jxu36m39Rty6Lfz91PjUD8EZjy2Sn",
+  "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+  "registryChainId": "104",
+  "rejectReason": "wrong_program",
+  "signature": "3tbaTC1iXTgiDoWsnx29Txz3W1Pq51RRDSzrjjDHpcY4ZrjhPyhsFcNxxyq26WhnTRgo7NJg9bz8YJmfwzEJY9os",
+  "slot": "85"
+}

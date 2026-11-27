@@ -1,0 +1,128 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "blockTime": null,
+    "meta": {
+      "computeUnitsConsumed": 21180,
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6002
+          }
+        ]
+      },
+      "fee": 10000,
+      "innerInstructions": [
+        {
+          "index": 0,
+          "instructions": [
+            {
+              "accounts": [
+                0,
+                3
+              ],
+              "data": "1111thkUQio7Bkcs1MrFtLRdVjDsLzgE8Nsk3SM9ZzvDxngrXYAhKLNNy7UWDiLPS8prR",
+              "programIdIndex": 4,
+              "stackHeight": 2
+            }
+          ]
+        }
+      ],
+      "loadedAddresses": {
+        "readonly": [],
+        "writable": []
+      },
+      "logMessages": [
+        "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM invoke [1]",
+        "Program log: Instruction: Publish",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: AnchorError caused by account: publisher_account. Error Code: UnauthorizedPublisher. Error Number: 6002. Error Message: Unauthorized: caller is not an active publisher.",
+        "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM consumed 21180 of 200000 compute units",
+        "Program 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM failed: custom program error: 0x1772"
+      ],
+      "postBalances": [
+        9997960465760,
+        0,
+        960120,
+        0,
+        1,
+        0,
+        833120,
+        1066800,
+        863600
+      ],
+      "postTokenBalances": [],
+      "preBalances": [
+        9997960475760,
+        0,
+        960120,
+        0,
+        1,
+        0,
+        833120,
+        1066800,
+        863600
+      ],
+      "preTokenBalances": [],
+      "rewards": [],
+      "status": {
+        "Err": {
+          "InstructionError": [
+            0,
+            {
+              "Custom": 6002
+            }
+          ]
+        }
+      }
+    },
+    "slot": 86,
+    "transaction": {
+      "message": {
+        "accountKeys": [
+          "FBNFCxDyHM4WJthNy9EuZVGZ5Y4Yjxo1FgrUJEzDCDvR",
+          "GmF3H8dZp23kuWDiCLYvoE8UKJbkrRF2bpC8yzG7uifb",
+          "4vNfz8DScijGytBKUASDqagNNJHvJgrxfxRqinFPLS4i",
+          "7hpv49n9Dog2oCeUj4RmVjNZ3yGG2zAtCvsVpbHMQbkV",
+          "11111111111111111111111111111111",
+          "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+          "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+          "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+          "H2N2YVcJAgQLGuge8Dhfw8iTbksuXmseZqRQfQd2rZek"
+        ],
+        "header": {
+          "numReadonlySignedAccounts": 1,
+          "numReadonlyUnsignedAccounts": 5,
+          "numRequiredSignatures": 2
+        },
+        "instructions": [
+          {
+            "accounts": [
+              0,
+              1,
+              7,
+              8,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "data": "B85PcEVs9rtdSTWavrK2PksGqxHZnqHk2jCcy8MTouRuUz5tcg6LTTsvuLe5av6ZGKwrr2DoTe9UcAsKXJFsGceJHQ4SMbrjynbWg8PEeUt1NhDmvEjX3SFwwbWEiNR6kX",
+            "programIdIndex": 6,
+            "stackHeight": 1
+          }
+        ],
+        "recentBlockhash": "SURFNETxSAFEHASHxxxxxxxxxxxxxxxxxxxxxxxxx37"
+      },
+      "signatures": [
+        "3CWMm5TLTEcdvmoXCZQvZrqV5dHnwYGQFAGC9b4gWB8HyZfX9xecRN8thAqxnar72Wcjr9bJewqU6Zr8V2AC3EQc",
+        "9g7PcSTMCq92XzN6vfpdsYdRpkjcaQfPTY9KWM3Wt3c1ULF6mW8LV7sZCxD4i92xc4bGn3HPDjosHDjapSZk5NZ"
+      ]
+    },
+    "version": "legacy"
+  }
+}

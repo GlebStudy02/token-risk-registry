@@ -1,0 +1,22 @@
+{
+  "accept": true,
+  "blockHash": "SURFNETxSAFEHASHxxxxxxxxxxxxxxxxxxxxxxxxx29",
+  "case": "01-add-publisher",
+  "chain": "solana:localnet",
+  "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+  "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+  "expectedEvents": [
+    {
+      "args": {
+        "publisher": "GmF3H8dZp23kuWDiCLYvoE8UKJbkrRF2bpC8yzG7uifb"
+      },
+      "name": "PublisherAdded"
+    }
+  ],
+  "genesisHash": "6MzSK79EsmEjuq4jxu36m39Rty6Lfz91PjUD8EZjy2Sn",
+  "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+  "registryChainId": "104",
+  "rejectReason": null,
+  "signature": "5zsEJ5HwxcxYqWQUDCy8BcKhiiLekwWQ4jnq4RrG3nzLer9NqGcXqZ3WFwZA2MKwntKQvKTETvgYfySa3vw7voJ8",
+  "slot": "71"
+}
