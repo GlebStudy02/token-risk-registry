@@ -90,3 +90,56 @@
 - `Subject` PDA: `HxZf4G3oJxMCrbpHf8CXa6jPw2ogwCbDNc9wdf9tH2xa` (токен `So11111111111111111111111111111111111111112`)
 - Индекс `0` (`61gn9tQWNx2yXra2wg5NXRwCrXKW5eQMuMuisrpVXxWL`, 121 Б): `report_hash = 0xa1a1...a1a1` - **совпал**, `publisher = 87bpazhUaVRUeLSEMgBv7q1Ug6EXSRrhZyLiQmcCa7wo`, `observed_slot = 528012768`, `method_version = 1`, `risk_level = 2`, `revoke_reason = 1`.
 - Индекс `1` (`Cwin1nAEzfjBVkn3LSmF6hhFez6JK4iBXHpWgtYff7R7`, 121 Б): `report_hash = 0xb2b2...b2b2` - **совпал**, `publisher = 87bpazhUaVRUeLSEMgBv7q1Ug6EXSRrhZyLiQmcCa7wo`, `observed_slot = 528012813`, `method_version = 1`, `risk_level = 3`, `revoke_reason = 0`.
+
+## 3. Воспроизводимая сборка и обновление Solana devnet (`solana-verify`)
+
+- Дата: 2026-11-30 (UTC 17:40-17:48, MSK 20:40-20:48)
+- Проверяемый коммит (база эксперимента с дефектами): `391c2aa6c0664ec528b814bcceaa66f6a631e0fe`
+- Код программы (`solana/programs/assessment_registry/src/lib.rs`), `Cargo.toml` и `Cargo.lock` не менялись (`git diff 391c2aa..HEAD -- solana/Cargo.toml solana/Cargo.lock solana/programs/assessment_registry/Cargo.toml solana/programs/assessment_registry/src/` пуст).
+- Официальный образ сборки (закреплён по digest, свой Dockerfile не потребовался):
+  - `solanafoundation/solana-verifiable-build@sha256:2e0b78f44ee76612e9260c7c988570c5e14de6fbd93e0ab07115ec7054473b4f` (тег `4.1.2`)
+  - Внутри образа: `rustc 1.95.0 (59807616e 2026-04-14)`, `cargo 1.95.0 (f2d3ce0bd 2026-03-21)`, `cargo-build-sbf 4.1.0`, `platform-tools v1.54`, sBPF `rustc 1.89.0`.
+- Инструменты на стенде: `solana-verify 0.5.2`, `solana-cli 4.1.2 (Agave)`, `docker 29.1.3`.
+- Выполненные команды:
+  1. Воспроизводимая сборка (`solana-verify-build-4.1.2.txt`):
+     ```bash
+     solana-verify build \
+       --base-image solanafoundation/solana-verifiable-build@sha256:2e0b78f44ee76612e9260c7c988570c5e14de6fbd93e0ab07115ec7054473b4f \
+       --library-name assessment_registry
+     ```
+     Размер бинарника `assessment_registry.so`: `341 752` байта; `solana-verify get-executable-hash`: `c4feb372791f72c098b9920c7337e2a4d8ebca8a1c9b11386e9d9ca57c56c092`.
+  2. Обновление программы в devnet (`solana-upgrade.txt`):
+     ```bash
+     solana program deploy solana/target/deploy/assessment_registry.so \
+       --program-id 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM \
+       --upgrade-authority <deployer.json> --keypair <deployer.json> \
+       --url https://api.devnet.solana.com --output json
+     ```
+  3. Сверка ончейн-хеша (`solana-verify-reproducible-hashes.txt`, `solana-program-show-post-upgrade.txt`):
+     - `solana-verify get-program-hash -u https://api.devnet.solana.com 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM`: `c4feb372791f72c098b9920c7337e2a4d8ebca8a1c9b11386e9d9ca57c56c092` (**совпал с хешем сборки**).
+     - `Last Deployed In Slot`: `528025033`, `Data Length`: `341 752` байта, `Authority`: `Hx7fXZxf2D6rja7RijwqYYk8e11FmEhZuH5VBFAMgja1`, баланс программы: `0.880456875 SOL`.
+  4. Локальная сверка из репозитория (`solana-verify-from-repo.txt`, без `--remote` и без отправки PDA в сеть):
+     ```bash
+     printf 'n\n' | solana-verify verify-from-repo \
+       -u https://api.devnet.solana.com \
+       --program-id 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM \
+       --commit-hash 391c2aa6c0664ec528b814bcceaa66f6a631e0fe \
+       --mount-path solana \
+       --library-name assessment_registry \
+       --base-image solanafoundation/solana-verifiable-build@sha256:2e0b78f44ee76612e9260c7c988570c5e14de6fbd93e0ab07115ec7054473b4f \
+       https://github.com/GlebStudy02/token-risk-registry
+     ```
+     Итог: `Executable Program Hash from repo: c4feb372791f72c098b9920c7337e2a4d8ebca8a1c9b11386e9d9ca57c56c092`, `On-chain Program Hash: c4feb372791f72c098b9920c7337e2a4d8ebca8a1c9b11386e9d9ca57c56c092`, **`Program hash matches ✅`**.
+
+### Транзакции обновления программы в Solana devnet
+
+| Операция | Подпись | Слот | CU | Комиссия (лампорты / SOL) | Время до `finalized`, с |
+| --- | --- | ---: | ---: | ---: | ---: |
+| `upgrade_extend_program` | [`4t1kiRA4nV...pm5XNA`](https://explorer.solana.com/tx/4t1kiRA4nVR8s45zrCSpgUB2nshWWw3ke5uX7RRc443rbGKh42Jc4rpud5H5xFpwzMGwKCw9TzdRans1YCpm5XNA?cluster=devnet) | 528025009 | 5040 | 10000 / 0.000010000 | 26.773 (от старта `deploy`) |
+| `upgrade_program` | [`o5FQKJJGw9...EQGaiz`](https://explorer.solana.com/tx/o5FQKJJGw9jWhKL1v1BuWH7jaBXrXcjWsLZNageoZQJMJRyotmxWeVu2XePgCAm49xE9jAZPB5YrnwSXVEQGaiz?cluster=devnet) | 528025033 | 2370 | 5000 / 0.000005000 | 29.435 (от старта `deploy`) |
+
+### Проверка сохранности состояния после обновления (`solana-post-upgrade-state.json`)
+
+- `Registry` (`FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD`, 82 Б): `admin = ExjaJU6YWvrwChhYtWdpAZLCWqDGWNhfjuC6JoKuRCdP`, `pending_admin = 11111111111111111111111111111111`, `paused = false`, `chain_id = 103`, `bump = 254` - **сохранено**.
+- `Assessment #0` (`61gn9tQWNx2yXra2wg5NXRwCrXKW5eQMuMuisrpVXxWL`, 121 Б): `report_hash = 0xa1...a1`, `risk_level = 2`, `revoke_reason = 1` - **сохранено**.
+- `Assessment #1` (`Cwin1nAEzfjBVkn3LSmF6hhFez6JK4iBXHpWgtYff7R7`, 121 Б): `report_hash = 0xb2...b2`, `risk_level = 3`, `revoke_reason = 0` - **сохранено**.
