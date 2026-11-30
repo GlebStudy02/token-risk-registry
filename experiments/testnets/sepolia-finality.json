@@ -1,0 +1,49 @@
+{
+  "targetBlocks": [
+    12244554,
+    12244559,
+    12244560,
+    12244565,
+    12244566,
+    12244567,
+    12244568
+  ],
+  "finalized": {
+    "12244554": {
+      "finalizedObservedEpochSec": 1796056039.636,
+      "finalizedHeadBlock": 12244554,
+      "finalizedHeadTimestamp": 1796055252
+    },
+    "12244559": {
+      "finalizedObservedEpochSec": 1796056421.929,
+      "finalizedHeadBlock": 12244584,
+      "finalizedHeadTimestamp": 1796055624
+    },
+    "12244560": {
+      "finalizedObservedEpochSec": 1796056421.929,
+      "finalizedHeadBlock": 12244584,
+      "finalizedHeadTimestamp": 1796055624
+    },
+    "12244565": {
+      "finalizedObservedEpochSec": 1796056421.929,
+      "finalizedHeadBlock": 12244584,
+      "finalizedHeadTimestamp": 1796055624
+    },
+    "12244566": {
+      "finalizedObservedEpochSec": 1796056421.929,
+      "finalizedHeadBlock": 12244584,
+      "finalizedHeadTimestamp": 1796055624
+    },
+    "12244567": {
+      "finalizedObservedEpochSec": 1796056421.929,
+      "finalizedHeadBlock": 12244584,
+      "finalizedHeadTimestamp": 1796055624
+    },
+    "12244568": {
+      "finalizedObservedEpochSec": 1796056421.929,
+      "finalizedHeadBlock": 12244584,
+      "finalizedHeadTimestamp": 1796055624
+    }
+  },
+  "done": true
+}

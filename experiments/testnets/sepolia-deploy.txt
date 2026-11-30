@@ -1,0 +1,52 @@
+=== Sepolia pre-flight (execute) ===
+deployer_account=sepolia-deployer
+deployer_address=0x9109b43E8c09E4061c8Bb104f3dA76F50F32C474
+initial_admin=0x2b4e587c7Ae3cdC5977d5397A83b37f64FeE9d5D
+abi_sha256=ffd2cb0d505791b4501f3b3f86c2df08ca4eb8ddd4190d3da48b36bdf5fb6c1c
+target_deployment_file=/root/trr-testnet-deploy/deployments/eip155-11155111.json
+chain_id=11155111
+deployer_balance_eth=0.024999999995908000
+Compiling 21 files with Solc 0.8.39
+Solc 0.8.39 finished in 1.25s
+Compiler run successful!
+Script ran successfully.
+
+== Return ==
+registry: contract AssessmentRegistry 0x48D705963a57F23071403eCbdfB423C7311a720b
+
+== Logs ==
+  chainId: 11155111
+  registry: 0x48D705963a57F23071403eCbdfB423C7311a720b
+  initialAdmin: 0x2b4e587c7Ae3cdC5977d5397A83b37f64FeE9d5D
+  paused: false
+  0xffd2cb0d505791b4501f3b3f86c2df08ca4eb8ddd4190d3da48b36bdf5fb6c1c
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 11155111
+
+Estimated max fee per gas: 0.000000018 gwei
+Estimated base fee per gas: 0.000000008 gwei
+Estimated max priority fee per gas: 0.000000002 gwei
+
+Estimated total gas used for script: 11153474
+
+Estimated amount required: 0.000000000200762532 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Deployed contracts (chain 11155111):
+  AssessmentRegistry  0x48D705963a57F23071403eCbdfB423C7311a720b
+
+Transactions saved to: /root/trr-testnet-deploy/evm/broadcast/DeployAssessmentRegistry.s.sol/11155111/run-latest.json
+
+Sensitive values saved to: /root/trr-testnet-deploy/evm/cache/DeployAssessmentRegistry.s.sol/11155111/run-latest.json
+
+Error: contract 0x48d705963a57f23071403ecbdfb423c7311a720b does not have any code

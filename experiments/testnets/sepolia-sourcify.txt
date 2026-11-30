@@ -1,0 +1,14 @@
+Start verifying contract `0x48D705963a57F23071403eCbdfB423C7311a720b` deployed on sepolia
+Constructor args: 0x0000000000000000000000002b4e587c7ae3cdc5977d5397a83b37f64fee9d5d
+
+Verifying on sourcify...
+Submitting verification for [AssessmentRegistry] 0x48D705963a57F23071403eCbdfB423C7311a720b.
+Submitted contract for verification:
+	Verification Job ID: `8e39ce71-c7aa-4c50-96f9-3534abb6bf9c`
+	URL: https://sourcify.dev/server/verify-ui/jobs/8e39ce71-c7aa-4c50-96f9-3534abb6bf9c
+8e39ce71-c7aa-4c50-96f9-3534abb6bf9c	https://sourcify.dev/server/verify-ui/jobs/8e39ce71-c7aa-4c50-96f9-3534abb6bf9c
+
+Waiting for sourcify verification result...
+Warning: Verification is still pending...; waiting 5 seconds before trying again (4 tries remaining)
+Contract successfully verified:
+Status: `exact_match`
