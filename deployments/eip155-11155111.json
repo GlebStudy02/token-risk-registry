@@ -1,0 +1,13 @@
+{
+  "format": "spectre.registry-deployment/1",
+  "chain": "eip155:11155111",
+  "family": "evm",
+  "registryChainId": "11155111",
+  "registry": "0x48d705963a57f23071403ecbdfb423c7311a720b",
+  "implementation": null,
+  "deployTx": "0xf4b941ddf43ab3eb9232f64917c7b7d4d81ab1ebf818c6c37b2286fd8b3d1a95",
+  "deployBlock": "12244560",
+  "deployBlockHash": "0x48a0b694bef5a522d4bd158a8f7dd7f451bac44d350d05e29bbb6312fb20d3e6",
+  "abiSha256": "ffd2cb0d505791b4501f3b3f86c2df08ca4eb8ddd4190d3da48b36bdf5fb6c1c",
+  "contractVersion": "registry-v1.0.0"
+}
