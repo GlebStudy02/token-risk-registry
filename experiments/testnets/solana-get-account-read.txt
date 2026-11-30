@@ -1,0 +1,14 @@
+rpc=https://api.devnet.solana.com
+program_id=6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM
+token=So11111111111111111111111111111111111111112
+subject_pda=HxZf4G3oJxMCrbpHf8CXa6jPw2ogwCbDNc9wdf9tH2xa
+assessment_0_pda=61gn9tQWNx2yXra2wg5NXRwCrXKW5eQMuMuisrpVXxWL
+assessment_0_raw={"jsonrpc":"2.0","result":{"context":{"apiVersion":"4.5.0-beta.0","slot":528012935},"value":{"data":["dXILq4V2yyH79twXwZPXc8z1Pyj3pf41UHTeY+CVqgszF74XoaPE6wAAAAChoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoWmyqjoBPPohwW3XxkVoAoK/YXK+4z7QSta/gYIGEJp64NV4HwAAAAABAAIB/g==","base64"],"executable":false,"lamports":641175,"owner":"6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM","rentEpoch":18446744073709551615,"space":121}},"id":1}
+
+assessment_0_decoded=hash=0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 publisher=87bpazhUaVRUeLSEMgBv7q1Ug6EXSRrhZyLiQmcCa7wo observed_slot=528012768 method_version=1 risk_level=2 revoke_reason=1
+assessment_1_pda=Cwin1nAEzfjBVkn3LSmF6hhFez6JK4iBXHpWgtYff7R7
+assessment_1_raw={"jsonrpc":"2.0","result":{"context":{"apiVersion":"4.5.0-beta.0","slot":528012941},"value":{"data":["dXILq4V2yyH79twXwZPXc8z1Pyj3pf41UHTeY+CVqgszF74XoaPE6wEAAACysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysmmyqjoBPPohwW3XxkVoAoK/YXK+4z7QSta/gYIGEJp6DdZ4HwAAAAABAAMA/w==","base64"],"executable":false,"lamports":641175,"owner":"6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM","rentEpoch":18446744073709551615,"space":121}},"id":1}
+
+assessment_1_decoded=hash=0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2 publisher=87bpazhUaVRUeLSEMgBv7q1Ug6EXSRrhZyLiQmcCa7wo observed_slot=528012813 method_version=1 risk_level=3 revoke_reason=0
+HASH_0_MATCH=OK
+HASH_1_MATCH=OK

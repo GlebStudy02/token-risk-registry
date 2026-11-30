@@ -1,0 +1,2 @@
+Program ID: 6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM
+Warning: IDL file not found at /root/trr-testnet-devnet/solana/target/idl/assessment_registry.json, skipping IDL deployment

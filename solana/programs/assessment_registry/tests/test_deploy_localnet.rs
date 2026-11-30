@@ -54,12 +54,26 @@ fn b64_decode(s: &str) -> Vec<u8> {
 }
 
 fn rpc_call(rpc_url: &str, body: &str) -> String {
-    let out = Command::new("curl")
-        .args(["-sSf", "-X", "POST", rpc_url, "-H", "Content-Type: application/json", "-d", body])
-        .output()
-        .expect("curl failed");
-    assert!(out.status.success(), "curl failed: {}", String::from_utf8_lossy(&out.stderr));
-    String::from_utf8(out.stdout).unwrap()
+    let pacing_ms: u64 = env::var("SOLANA_RPC_PACING_MS").ok().and_then(|v| v.parse().ok()).unwrap_or(0);
+    for attempt in 0..6 {
+        if pacing_ms > 0 {
+            thread::sleep(Duration::from_millis(pacing_ms));
+        }
+        let out = Command::new("curl")
+            .args(["-sS", "-w", "\n%{http_code}", "-X", "POST", rpc_url, "-H", "Content-Type: application/json", "-d", body])
+            .output()
+            .expect("curl failed");
+        let full = String::from_utf8(out.stdout).unwrap();
+        let (resp, code) = full.rsplit_once('\n').unwrap_or((&full, "000"));
+        if code == "429" && attempt < 5 {
+            eprintln!("HTTP 429 on RPC, sleeping 30s (retry {}/5)...", attempt + 1);
+            thread::sleep(Duration::from_secs(30));
+            continue;
+        }
+        assert!(out.status.success() && code.starts_with('2'), "curl failed (HTTP {}): {} {}", code, resp, String::from_utf8_lossy(&out.stderr));
+        return resp.to_string();
+    }
+    panic!("RPC failed after 5 retries on HTTP 429");
 }
 
 fn jq_extract(json: &str, expr: &str) -> String {
@@ -149,7 +163,7 @@ fn deploy_init_and_verify_live_rpc() {
             assert_eq!(err, "null", "initialize failed on-chain: {}", st);
             break;
         }
-        thread::sleep(Duration::from_millis(200));
+        let poll_ms: u64 = env::var("SOLANA_POLL_MS").ok().and_then(|v| v.parse().ok()).unwrap_or(200); thread::sleep(Duration::from_millis(poll_ms));
     }
 
     // Live post-init state verification (K10)

@@ -1,0 +1,61 @@
+Mounting path: /root/trr-testnet-devnet/solana
+Workspace path: /root/trr-testnet-devnet/solana
+Found docker image for Solana version 3.0.1
+Unable to find image 'solanafoundation/solana-verifiable-build@sha256:b970a392e4ad5170680f7d1b37b1f25c75675f095e8309b5cb0a7d18bc314eec' locally
+docker.io/solanafoundation/solana-verifiable-build@sha256:b970a392e4ad5170680f7d1b37b1f25c75675f095e8309b5cb0a7d18bc314eec: Pulling from solanafoundation/solana-verifiable-build
+8aac1194ebf0: Pulling fs layer
+ca513cad200b: Pulling fs layer
+ac1f5aa16bb5: Pulling fs layer
+d39273b2c0a2: Pulling fs layer
+c187b51b626e: Pulling fs layer
+700ab2b8f4b1: Pulling fs layer
+cf05a52c0235: Pulling fs layer
+8eedc0a3b3cf: Pulling fs layer
+63964a8518f5: Pulling fs layer
+8aac1194ebf0: Download complete
+63964a8518f5: Download complete
+ca513cad200b: Download complete
+8eedc0a3b3cf: Download complete
+c187b51b626e: Download complete
+700ab2b8f4b1: Download complete
+cf05a52c0235: Download complete
+ac1f5aa16bb5: Download complete
+cf05a52c0235: Pull complete
+d39273b2c0a2: Download complete
+63964a8518f5: Pull complete
+ca513cad200b: Pull complete
+c187b51b626e: Pull complete
+ac1f5aa16bb5: Pull complete
+700ab2b8f4b1: Pull complete
+8eedc0a3b3cf: Pull complete
+8aac1194ebf0: Pull complete
+d39273b2c0a2: Pull complete
+Digest: sha256:b970a392e4ad5170680f7d1b37b1f25c75675f095e8309b5cb0a7d18bc314eec
+Status: Downloaded newer image for solanafoundation/solana-verifiable-build@sha256:b970a392e4ad5170680f7d1b37b1f25c75675f095e8309b5cb0a7d18bc314eec
+Workdir: /build
+Building program at /build//programs/assessment_registry/
+Building manifest path: /build//programs/assessment_registry/Cargo.toml
+No Docker resource limits are set.
+You can set the SVB_DOCKER_MEMORY_LIMIT and SVB_DOCKER_CPU_LIMIT environment variables to limit Docker resources.
+For example: SVB_DOCKER_MEMORY_LIMIT=2g SVB_DOCKER_CPU_LIMIT=2.
+Using container Rust toolchain: 1.86.0-x86_64-unknown-linux-gnu
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded anchor-attribute-constant v1.2.2
+  Downloaded cpufeatures v0.2.17
+  Downloaded solana-instructions-sysvar v3.0.1
+  Downloaded solana-epoch-rewards v3.1.0
+  Downloaded solana-sanitize v3.0.1
+  Downloaded solana-sdk-macro v3.0.1
+  Downloaded solana-program-option v3.1.0
+  Downloaded solana-address v2.6.1
+  Downloaded toml_datetime v1.1.1+spec-1.1.0
+error: failed to parse manifest at `/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/toml_datetime-1.1.1+spec-1.1.0/Cargo.toml`
+
+Caused by:
+  feature `edition2024` is required
+
+  The package requires the Cargo feature called `edition2024`, but that feature is not stabilized in this version of Cargo (1.84.0 (12fe57a9d 2025-04-07)).
+  Consider trying a more recent nightly release.
+  See https://doc.rust-lang.org/nightly/cargo/reference/unstable.html#edition-2024 for more information about the status of this feature.
+Error: Failed to cargo build

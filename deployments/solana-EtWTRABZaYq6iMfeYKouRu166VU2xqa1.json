@@ -1,0 +1,14 @@
+{
+  "format": "spectre.registry-deployment/1",
+  "chain": "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1",
+  "family": "solana",
+  "registryChainId": "103",
+  "genesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+  "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+  "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+  "deployTx": "3sVag5KUF81Zrx7ZB2RBkVmTTcB9TeqtbeYuhurHo5Qt2i12LqAFm6tBDapZTbKtsfbBDhKyEG5GVgY76QcyLNC3",
+  "deploySlot": "528011974",
+  "idlSha256": "452877690d5d1d79a165977cd2e5b569a8c17df7f149177bbc93bcd0b4170b2c",
+  "contractVersion": "registry-v1.0.0"
+}
