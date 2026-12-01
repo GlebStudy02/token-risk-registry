@@ -1,0 +1,504 @@
+{
+  "runId": "fork-2026-12-01T08-00-03-098Z",
+  "mode": "fork",
+  "startedAt": "2026-12-01T08:00:03.370Z",
+  "finishedAt": "2026-12-01T08:02:58.008Z",
+  "status": "PASS",
+  "interfaceVersion": "1.0.0",
+  "abiSha256": "ffd2cb0d505791b4501f3b3f86c2df08ca4eb8ddd4190d3da48b36bdf5fb6c1c",
+  "idlSha256": "452877690d5d1d79a165977cd2e5b569a8c17df7f149177bbc93bcd0b4170b2c",
+  "upstreamAnchor": {
+    "ethFinalizedBlock": "26533852",
+    "ethFinalizedBlockHash": "0x56dffaa8d9389eb3deec62eda3b56d4560a71f2dd57a494aa17c6a919f63885b",
+    "solFinalizedSlot": "476090297",
+    "solFinalizedBlockHeight": "454102224",
+    "solGenesisHash": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d"
+  },
+  "upstreamStats": {
+    "evm": {
+      "totalRequests": 137,
+      "maxRequestsPerSecond": 9,
+      "byMethod": {
+        "eth_getBlockByNumber": 3,
+        "eth_chainId": 2,
+        "eth_gasPrice": 1,
+        "eth_getCode": 13,
+        "eth_getBalance": 13,
+        "eth_getTransactionCount": 13,
+        "eth_getStorageAt": 92
+      },
+      "localSynthesized": {
+        "eth_getAccountInfo(-32601)": 1
+      },
+      "refusedMethods": []
+    },
+    "solana": {
+      "totalRequests": 35,
+      "maxRequestsPerSecond": 4,
+      "byMethod": {
+        "getAccountInfo": 18,
+        "getBlock": 3,
+        "getGenesisHash": 2,
+        "getMultipleAccounts": 12
+      },
+      "localSynthesized": {
+        "getEpochInfo": 1,
+        "getEpochSchedule": 1,
+        "getSignaturesForAddress(localProgramId)": 1
+      },
+      "refusedMethods": []
+    }
+  },
+  "localCopies": {
+    "evmChainId": 31337,
+    "solGenesisHash": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+    "solInitialFinalizedSlot": "476090275",
+    "allowLocalForkGenesis": true
+  },
+  "deployments": {
+    "evm": {
+      "registry": "0x85deFAae4569f49cC1281C8bf112A5819774ED30",
+      "deployTx": "0xabb87c2fda6dcb9aa7c09cf44bcfc304bf4fc4881ad24ae47e911caaf9a41134",
+      "deployBlock": "26533853",
+      "addPublisherTx": "0x24e4575ab5cf16f0225a9a47b9706241c0f2e81ee7e757551597bb8791639da9",
+      "addPublisherBlock": "26533855",
+      "liveState": {
+        "owner": "0x621C8b863Edc322186C842541BB7b02718ba7536",
+        "paused": false,
+        "pendingOwner": "0x0000000000000000000000000000000000000000",
+        "publisherAuthorized": true
+      }
+    },
+    "solana": {
+      "programId": "6Uv51mww12FKkPqUCfzKDYSpyD9Y4N5ocQoMfUXJBQYM",
+      "configPda": "FJqA9wHLaBpm8Tm3QzfKNvDNmSMoS7UedmZwRVdLUsBD",
+      "eventAuthority": "8vU5Xz7ixFGeN3hzcRysYzxyXM1wJq6eaW6ZNarzQDw",
+      "executableSha256": "c4feb372791f72c098b9920c7337e2a4d8ebca8a1c9b11386e9d9ca57c56c092",
+      "initializeTx": "2wrvmVHtqGbgEuEdRGiqzZxdHDA7NtqEPXhJ5htuJvWyBYqcfDKJ6gMick9smWCo5cjBy9MNrVJTK8u8mhEoorE2",
+      "initializeSlot": "476090338",
+      "addPublisherTx": "2RpbFUHXjG4ytEFPPeMozXkJm3gqGv2QzQmD5TU3eV1nY5iLAVGj78QmCn826sBuW65a9axPXCRUHemshErhb35b",
+      "addPublisherSlot": "476090370",
+      "liveState": {
+        "admin": "55r7rv6UrgG1UsueVESFpw2Xihzrj9F89mmukxJTyb6e",
+        "pendingAdmin": "11111111111111111111111111111111",
+        "chainId": "104",
+        "paused": false,
+        "upgradeAuthority": "FLjByQTS1SDa8635GbtK6ehM6EsuWwYs7QyKQePVawZM",
+        "publisherActive": true
+      }
+    }
+  },
+  "assessments": {
+    "evm": [
+      {
+        "label": "USDC",
+        "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "level": 0,
+        "levelRow": "R1",
+        "observedBlock": "26533855",
+        "reportHash": "60842095f7bd7546d40d3e25cde154d10b11f4662af1666511006f0e5e6461e5",
+        "signals": {
+          "codeUpgradeable": false,
+          "holderTokensSeizable": false,
+          "supplyOrFeeMutable": false,
+          "transfersBlockable": false,
+          "transfersHaltedNow": false,
+          "unreadable": true,
+          "unsupportedExtension": false
+        }
+      },
+      {
+        "label": "USDT",
+        "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "level": 0,
+        "levelRow": "R1",
+        "observedBlock": "26533855",
+        "reportHash": "c7b2a5ee800520dfae99c9144a9770714899723baa5d102fa149b09d51bd571b",
+        "signals": {
+          "codeUpgradeable": false,
+          "holderTokensSeizable": true,
+          "supplyOrFeeMutable": true,
+          "transfersBlockable": true,
+          "transfersHaltedNow": false,
+          "unreadable": false,
+          "unsupportedExtension": false
+        }
+      },
+      {
+        "label": "WETH",
+        "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "level": 0,
+        "levelRow": "R1",
+        "observedBlock": "26533855",
+        "reportHash": "562d80bf2b19cb15fe4a8ef50108059091adcd0da4df07554c064582d583ff32",
+        "signals": {
+          "codeUpgradeable": false,
+          "holderTokensSeizable": false,
+          "supplyOrFeeMutable": false,
+          "transfersBlockable": false,
+          "transfersHaltedNow": false,
+          "unreadable": true,
+          "unsupportedExtension": false
+        }
+      },
+      {
+        "label": "DAI",
+        "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
+        "level": 0,
+        "levelRow": "R1",
+        "observedBlock": "26533855",
+        "reportHash": "130d87566b1586101a382150f437ed63dcf23085359ab91161a5da648d9093d6",
+        "signals": {
+          "codeUpgradeable": false,
+          "holderTokensSeizable": false,
+          "supplyOrFeeMutable": true,
+          "transfersBlockable": false,
+          "transfersHaltedNow": false,
+          "unreadable": false,
+          "unsupportedExtension": false
+        }
+      }
+    ],
+    "solana": [
+      {
+        "label": "USDC",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "level": 0,
+        "levelRow": "R1",
+        "observedSlot": "476090383",
+        "reportHash": "3cfe54bce3f69c3b659f924446583821c6fff719d5ffebdaf8e2c85f19a0bdea",
+        "signals": {
+          "codeUpgradeable": false,
+          "holderTokensSeizable": false,
+          "supplyOrFeeMutable": true,
+          "transfersBlockable": true,
+          "transfersHaltedNow": false,
+          "unreadable": false,
+          "unsupportedExtension": false
+        }
+      },
+      {
+        "label": "wSOL",
+        "mint": "So11111111111111111111111111111111111111112",
+        "level": 0,
+        "levelRow": "R1",
+        "observedSlot": "476090388",
+        "reportHash": "3939504ef6253b1870f27656457efb7cbc31f0036e4f8f23d321ce83a880eb24",
+        "signals": {
+          "codeUpgradeable": false,
+          "holderTokensSeizable": false,
+          "supplyOrFeeMutable": false,
+          "transfersBlockable": false,
+          "transfersHaltedNow": false,
+          "unreadable": false,
+          "unsupportedExtension": false
+        }
+      },
+      {
+        "label": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "level": 0,
+        "levelRow": "R1",
+        "observedSlot": "476090388",
+        "reportHash": "8dddc0033b942a639f27466a0d040364b3f811edc42d219923a49817276d013e",
+        "signals": {
+          "codeUpgradeable": false,
+          "holderTokensSeizable": false,
+          "supplyOrFeeMutable": false,
+          "transfersBlockable": false,
+          "transfersHaltedNow": false,
+          "unreadable": false,
+          "unsupportedExtension": false
+        }
+      },
+      {
+        "label": "PYUSD",
+        "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+        "level": 0,
+        "levelRow": "R1",
+        "observedSlot": "476090390",
+        "reportHash": "27ab36423e4a9b86212aa2dbb28983edac392990b82d06c0a4aa88868231ba5f",
+        "signals": {
+          "codeUpgradeable": true,
+          "holderTokensSeizable": true,
+          "supplyOrFeeMutable": true,
+          "transfersBlockable": true,
+          "transfersHaltedNow": false,
+          "unreadable": false,
+          "unsupportedExtension": false
+        }
+      }
+    ]
+  },
+  "publish": {
+    "evm": [
+      {
+        "label": "USDC",
+        "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "index": 0,
+        "txHash": "0xfb83375ca7868fdc4b3777393c30b22352b37df1b415a03df17d89c20ddb5f25",
+        "blockNumber": "26533858",
+        "gasUsed": "100455",
+        "reportHash": "0x60842095f7bd7546d40d3e25cde154d10b11f4662af1666511006f0e5e6461e5",
+        "state": "FINALIZED"
+      },
+      {
+        "label": "USDT",
+        "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "index": 0,
+        "txHash": "0x37d6f2247cd35774899af2a5b5bbdf50def66dc90d4870083a4ceed8f151fcb0",
+        "blockNumber": "26533861",
+        "gasUsed": "100467",
+        "reportHash": "0xc7b2a5ee800520dfae99c9144a9770714899723baa5d102fa149b09d51bd571b",
+        "state": "FINALIZED"
+      },
+      {
+        "label": "WETH",
+        "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "index": 0,
+        "txHash": "0xb03eb284b5f96b36728bebb98a602df36191aa58441005bd657ea86cd0e2a237",
+        "blockNumber": "26533864",
+        "gasUsed": "100467",
+        "reportHash": "0x562d80bf2b19cb15fe4a8ef50108059091adcd0da4df07554c064582d583ff32",
+        "state": "FINALIZED"
+      },
+      {
+        "label": "DAI",
+        "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
+        "index": 0,
+        "txHash": "0xa0f6875d60d353b113c84c14d1dc9aa2e34f1486deb16600c3b962a3a05dd9a1",
+        "blockNumber": "26533867",
+        "gasUsed": "100467",
+        "reportHash": "0x130d87566b1586101a382150f437ed63dcf23085359ab91161a5da648d9093d6",
+        "state": "FINALIZED"
+      }
+    ],
+    "solana": [
+      {
+        "label": "USDC",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "index": 0,
+        "signature": "5PNCXuBkFzohm6YydJWF8Hkt6hkQfLXVRUUvnoTQLSmfZ2NMWgbv6DkkkgUVwaBFWKdWmAjEjCDNAWadvD7hVrzK",
+        "cuLimit": "49989",
+        "feeLamports": "10001",
+        "rentLamports": "2225040",
+        "reportHash": "0x3cfe54bce3f69c3b659f924446583821c6fff719d5ffebdaf8e2c85f19a0bdea",
+        "state": "FINALIZED"
+      },
+      {
+        "label": "wSOL",
+        "mint": "So11111111111111111111111111111111111111112",
+        "index": 0,
+        "signature": "3Q52wdCemtL6ZhBBjYgQnXmh1meB99sGG2gaTHkUVwroNj3LiXUmb9uPPt5AqwoJ1cLyeTJNbrZbDGu6f1ZppTmV",
+        "cuLimit": "40614",
+        "feeLamports": "10001",
+        "rentLamports": "2225040",
+        "reportHash": "0x3939504ef6253b1870f27656457efb7cbc31f0036e4f8f23d321ce83a880eb24",
+        "state": "FINALIZED"
+      },
+      {
+        "label": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "index": 0,
+        "signature": "47KxPxeMWRJJ6dyMkPju2Sk4zYT9vzhUmSkkbqA4za9sXtFS9AaC7qMyWHaHzKSWhm8AadCeXVyNCr5aXQJdYDkW",
+        "cuLimit": "53739",
+        "feeLamports": "10001",
+        "rentLamports": "2225040",
+        "reportHash": "0x8dddc0033b942a639f27466a0d040364b3f811edc42d219923a49817276d013e",
+        "state": "FINALIZED"
+      },
+      {
+        "label": "PYUSD",
+        "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+        "index": 0,
+        "signature": "2YVgbDFcykHKd8oMH9E7xsoyKLReNAmbihgokmykCYPPqbDojmM9RWp868GuLSN5zHdtQKoioKsPbZBFonpZadUB",
+        "cuLimit": "40614",
+        "feeLamports": "10001",
+        "rentLamports": "2225040",
+        "reportHash": "0x27ab36423e4a9b86212aa2dbb28983edac392990b82d06c0a4aa88868231ba5f",
+        "state": "FINALIZED"
+      }
+    ]
+  },
+  "decode": {
+    "evm": {
+      "totalRows": 7,
+      "counts": {
+        "PublisherAdded": 1,
+        "AssessmentPublished": 4,
+        "Paused": 1,
+        "Unpaused": 1
+      },
+      "refusals": 0
+    },
+    "solana": {
+      "totalEvents": 11,
+      "counts": {
+        "PublisherAdded": 1,
+        "SubjectRegistered": 4,
+        "AssessmentPublished": 4,
+        "Paused": 1,
+        "Unpaused": 1
+      }
+    }
+  },
+  "verify": {
+    "evm": [
+      {
+        "label": "USDC",
+        "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "index": 0,
+        "getValid": true,
+        "postValid": true,
+        "level": 0,
+        "readAt": {
+          "block": "26533871",
+          "blockHash": "0x2c59fcae9793a3947e9b8d470deb92d1f55528a9cda123e12d3b2d7658b524ba",
+          "finality": "finalized"
+        }
+      },
+      {
+        "label": "USDT",
+        "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "index": 0,
+        "getValid": true,
+        "postValid": true,
+        "level": 0,
+        "readAt": {
+          "block": "26533871",
+          "blockHash": "0x2c59fcae9793a3947e9b8d470deb92d1f55528a9cda123e12d3b2d7658b524ba",
+          "finality": "finalized"
+        }
+      },
+      {
+        "label": "WETH",
+        "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "index": 0,
+        "getValid": true,
+        "postValid": true,
+        "level": 0,
+        "readAt": {
+          "block": "26533871",
+          "blockHash": "0x2c59fcae9793a3947e9b8d470deb92d1f55528a9cda123e12d3b2d7658b524ba",
+          "finality": "finalized"
+        }
+      },
+      {
+        "label": "DAI",
+        "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
+        "index": 0,
+        "getValid": true,
+        "postValid": true,
+        "level": 0,
+        "readAt": {
+          "block": "26533871",
+          "blockHash": "0x2c59fcae9793a3947e9b8d470deb92d1f55528a9cda123e12d3b2d7658b524ba",
+          "finality": "finalized"
+        }
+      }
+    ],
+    "solana": [
+      {
+        "label": "USDC",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "index": 0,
+        "getValid": true,
+        "postValid": true,
+        "level": 0,
+        "readAt": {
+          "slot": "476090885",
+          "commitment": "finalized"
+        }
+      },
+      {
+        "label": "wSOL",
+        "mint": "So11111111111111111111111111111111111111112",
+        "index": 0,
+        "getValid": true,
+        "postValid": true,
+        "level": 0,
+        "readAt": {
+          "slot": "476090885",
+          "commitment": "finalized"
+        }
+      },
+      {
+        "label": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "index": 0,
+        "getValid": true,
+        "postValid": true,
+        "level": 0,
+        "readAt": {
+          "slot": "476090885",
+          "commitment": "finalized"
+        }
+      },
+      {
+        "label": "PYUSD",
+        "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+        "index": 0,
+        "getValid": true,
+        "postValid": true,
+        "level": 0,
+        "readAt": {
+          "slot": "476090885",
+          "commitment": "finalized"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "evm": {
+      "pauseTx": "0xdf1b4989b466cc6de22c7a4609592af8aa785e6df7bb025b52662f4f71240edb",
+      "pauseBlock": "26533870",
+      "unpauseTx": "0x83f7b75ff81293e35540ba777340339d72118529326d0038d745b8c2d314b1ab",
+      "unpauseBlock": "26533871"
+    },
+    "solana": {
+      "pauseTx": "2hfKTnSWJLMJHPmZcK5TgwJo4jxduaPmqv5DVGnEtwWo9fYA7mRqP27oE2cnLUY1tbHhoRZFBonCmWzsNSsMtEzR",
+      "pauseSlot": "476090793",
+      "unpauseTx": "2vQWbUZsvrvAgK5KcsFnrumhysA6LQdGdX1PCEzfm2ewmJGmS6aqLm6BZ1KZ9pDBVzuv5T5WzTfAZBRF2weGTnej",
+      "unpauseSlot": "476090824"
+    }
+  },
+  "watch": {
+    "evm": {
+      "poll": {
+        "advanced": true,
+        "from": "26533853",
+        "to": "26533871",
+        "logs": 8,
+        "alerts": 4,
+        "ignored": {
+          "wrongEmitter": 0
+        }
+      },
+      "alerts": [
+        "governance:OwnershipTransferred",
+        "governance:PublisherAdded",
+        "governance:Paused",
+        "governance:Unpaused"
+      ]
+    },
+    "solana": {
+      "poll": {
+        "advanced": true,
+        "transactions": 8,
+        "alerts": 4,
+        "ignored": {
+          "otherProgram": 0,
+          "wrongAuthority": 0,
+          "wrongInvoker": 0,
+          "failedTx": 0
+        }
+      },
+      "alerts": [
+        "governance:OwnershipTransferred",
+        "governance:PublisherAdded",
+        "governance:Paused",
+        "governance:Unpaused"
+      ]
+    }
+  }
+}
